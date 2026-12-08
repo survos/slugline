@@ -1,0 +1,71 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+// Usage: slugline-lint [--catalog=assets.yaml] [--known=kind:dir ...] script.fountain ...
+// Each script is checked against its project's catalog: --catalog, else the title page's Assets:, else
+// assets.yaml or the one *.assets.yaml beside it. Scripts sharing a catalog are linted together, so
+// catalog entries no script uses are reported. Without a catalog, --known=voice:data/voices treats each
+// file name in data/voices (without extension) as a known voice ID.
+
+foreach ([__DIR__.'/../vendor/autoload.php', __DIR__.'/../../../autoload.php', __DIR__.'/../../../vendor/autoload.php'] as $autoload) {
+    if (is_file($autoload)) {
+        require $autoload;
+        break;
+    }
+}
+
+use Survos\Slugline\Catalog;
+use Survos\Slugline\Linter;
+use Survos\Slugline\Parser;
+use Survos\Slugline\Problem;
+
+$known = [];
+$files = [];
+$catalogPath = null;
+foreach (array_slice($argv, 1) as $arg) {
+    if (preg_match('/^--known=([a-z]+):(.+)$/', $arg, $m)) {
+        foreach (glob(rtrim($m[2], '/').'/*') ?: [] as $file) {
+            $known[$m[1]][] = pathinfo($file, PATHINFO_FILENAME);
+        }
+        $known[$m[1]] = array_values(array_unique($known[$m[1]] ?? []));
+    } elseif (preg_match('/^--catalog=(.+)$/', $arg, $m)) {
+        $catalogPath = $m[1];
+    } else {
+        $files[] = $arg;
+    }
+}
+if ([] === $files) {
+    fwrite(STDERR, "Usage: slugline-lint [--catalog=assets.yaml] [--known=kind:dir ...] script.fountain ...\n");
+    exit(2);
+}
+
+$linter = new Linter();
+$results = [];
+$projects = [];
+foreach ($files as $file) {
+    $script = (new Parser())->parseFile($file);
+    $catalog = null !== $catalogPath ? Catalog::load($catalogPath) : Catalog::forScript($file, $script);
+    if (null === $catalog) {
+        $results[$file] = $linter->lint($script, $known);
+    } else {
+        $projects[(string) $catalog->path]['catalog'] = $catalog;
+        $projects[(string) $catalog->path]['scripts'][$file] = $script;
+    }
+}
+foreach ($projects as $project) {
+    $results += $linter->lintProject($project['catalog'], $project['scripts']);
+}
+
+$errors = 0;
+foreach ($results as $name => $problems) {
+    foreach ($problems as $problem) {
+        echo $name, ':', $problem, "\n";
+        $errors += Problem::ERROR === $problem->severity ? 1 : 0;
+    }
+    if ([] === $problems) {
+        echo $name, ": ok\n";
+    }
+}
+exit($errors > 0 ? 1 : 0);

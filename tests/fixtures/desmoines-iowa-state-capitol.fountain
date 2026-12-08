@@ -1,0 +1,123 @@
+Title: Iowa's State Capitol
+Credit: A narrated stop, Des Moines walking tours
+Author: Claude Opus 5.5 (draft, reviewed: false)
+Source: https://projectdesmoines.dmpl.org/items/show/9
+Draft date: 2026-12-07
+Vocabulary: rph-annotations/1, rutado-documentary/0
+Notes: How the capital came to Des Moines, told by the newspapers that argued about it
+
+/*
+Each fact comes from a cited source: the Project Des Moines story and newspaper clippings read from the page images (not the OCR). The Des Moines Courier was printed in Ottumwa; the North Iowa Times in McGregor. Neither was a Des Moines paper.
+DISPUTED: Project Des Moines gives the Capitol's cost both as $2.9 million and as "close to 375 million dollars" (apparently in today's money); the narration uses $2.9 million.
+DISPUTED: The second commissioner added in 1870 is printed "H. ?. Wilson" (the middle initial is blotted); the narration says "a Mr. Wilson".
+
+Rights: Photographs via Project Des Moines (projectdesmoines.dmpl.org); the dome photograph is CC BY-SA 3.0 (Stephen Matthew Milligan, Wikimedia Commons). Newspaper images are public domain, from the Library of Congress.
+*/
+
+[[def char:NARRATOR voice=narrator "The narrator of every Rutado film; data/voices/narrator."]]
+[[def char:STONE voice=stone wikidata=Q2579829 portrait="https://upload.wikimedia.org/wikipedia/commons/b/b3/Willstone.gif" credit="State Library of Iowa, via Wikimedia Commons" rights="Public domain" "William M. Stone, Governor of Iowa, 1864–1868"]]
+
+[[def src:C url=https://projectdesmoines.dmpl.org/items/show/9 license="CC BY-NC" "DMPL Team, 'Iowa's State Capitol,' Project Des Moines"]]
+[[def src:T url=https://en.wikipedia.org/w/index.php?title=Terrace_Hill&oldid=1383750315 license="CC BY-SA 4.0" "Wikipedia, 'Terrace Hill', revision 1383750315 (2026-11-04)"]]
+[[def src:I1 url=https://chroniclingamerica.loc.gov/lccn/sn86081965/1850-12-13/ed-1/seq-3/ license="Public domain" "Des Moines Courier (Ottumwa, Iowa), December 13, 1850, page 3"]]
+[[def src:I2 url=https://chroniclingamerica.loc.gov/lccn/sn86081965/1853-01-13/ed-1/seq-3/ license="Public domain" "Des Moines Courier (Ottumwa, Iowa), January 13, 1853, page 3"]]
+[[def src:I4 url=https://chroniclingamerica.loc.gov/lccn/sn84027239/1868-01-29/ed-1/seq-3/ license="Public domain" "North Iowa Times (McGregor, Iowa), January 29, 1868, page 3"]]
+[[def src:I5 url=https://chroniclingamerica.loc.gov/lccn/sn84027239/1870-02-02/ed-1/seq-3/ license="Public domain" "North Iowa Times (McGregor, Iowa), February 2, 1870, page 3"]]
+[[def src:I6 url=https://chroniclingamerica.loc.gov/lccn/sn84027239/1870-04-20/ed-1/seq-2/ license="Public domain" "North Iowa Times (McGregor, Iowa), April 20, 1870, page 2"]]
+[[def src:S url=https://archive.org/details/messagesproclama03iowaiala license="Public domain" "William M. Stone, Second Biennial Message, January 14, 1868, in Benjamin F. Shambaugh, ed., The Messages and Proclamations of the Governors of Iowa, vol. 3 (1903), p. 112"]]
+[[def src:P url=https://commons.wikimedia.org/wiki/File:Willstone.gif license="Public domain" "Portrait of William M. Stone, State Library of Iowa, via Wikimedia Commons (File:Willstone.gif)"]]
+
+[[def img:cs01 url=https://www.projectdesmoines.curatescape4.reclaim.hosting/files/fullsize/92afda0785110efc8363c06a53745285.jpg credit="Stephen Matthew Milligan, CC BY-SA 3.0, via Wikimedia Commons and Project Des Moines" "The gilded dome of the Iowa State Capitol"]]
+[[def img:cs07 url=https://www.projectdesmoines.curatescape4.reclaim.hosting/files/fullsize/36ca7b691a3b88179d166c1c94d4dbce.jpg year=1895 credit="Des Moines Illustrated Souvenir, Iowa Historical Illustrated Co., 1895, via Project Des Moines" "West side of the Iowa State Capitol, with its fountain"]]
+[[def img:cs03 url=https://www.projectdesmoines.curatescape4.reclaim.hosting/files/fullsize/4e7e3ef55d113f17d844d01d465b2e43.jpg year=1880 credit="Historic Tour #2, Des Moines Public Library, 1982, via Project Des Moines" "The Iowa State Capitol under construction, 1880"]]
+[[def img:cs04 url=https://www.projectdesmoines.curatescape4.reclaim.hosting/files/fullsize/ae4a5250268294e8280867c2731bdd62.jpg year=1895 credit="Des Moines Illustrated Souvenir, Iowa Historical Illustrated Co., 1895, via Project Des Moines" "The Iowa Senate, seen from the back balcony"]]
+[[def img:in01 url=https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn86081965:00279528554:1850121301:0248/pct:2.3,24.6,14.0,15.0/full/0/default.jpg year=1850 credit="Des Moines Courier (Ottumwa), December 13, 1850, page 3. Library of Congress, Chronicling America" rights="Public domain" "'Iowa City, however, is an out-of-the-way place', Des Moines Courier, 1850"]]
+[[def img:in02 url=https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn86081965:00279528554:1853011301:0693/pct:16.0,20.2,13.8,16.6/full/0/default.jpg year=1853 credit="Des Moines Courier (Ottumwa), January 13, 1853, page 3. Library of Congress, Chronicling America" rights="Public domain" "The Senate debates removing the seat of government to Fort Des Moines, Des Moines Courier, 1853"]]
+[[def img:in03 url=https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn86081965:00279528554:1853011301:0693/pct:16.0,42.9,13.8,8.3/full/0/default.jpg year=1853 credit="Des Moines Courier (Ottumwa), January 13, 1853, page 3. Library of Congress, Chronicling America" rights="Public domain" "'Lot speculators in the Des Moines Valley', Des Moines Courier, 1853"]]
+[[def img:in04 url=https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1868012901:0452/pct:3.5,52.7,13.0,4.3/full/0/default.jpg year=1868 credit="North Iowa Times (McGregor), January 29, 1868, page 3. Library of Congress, Chronicling America" rights="Public domain" "'State Buildings', from the message of Governor Stone, North Iowa Times, 1868"]]
+[[def img:in05 url=https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870020201:0879/pct:3.3,54.0,12.2,6.6/full/0/default.jpg year=1870 credit="North Iowa Times (McGregor), February 2, 1870, page 3. Library of Congress, Chronicling America" rights="Public domain" "'A new State Capitol is recommended', North Iowa Times, 1870"]]
+[[def img:in06 url=https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870042001:0923/pct:15.3,75.7,11.5,9.9/full/0/default.jpg year=1870 credit="North Iowa Times (McGregor), April 20, 1870, page 2. Library of Congress, Chronicling America" rights="Public domain" "'The Capitol Bill was voted upon in the House', North Iowa Times, 1870"]]
+
+.IOWA'S STATE CAPITOL #01#[[audio=/narration/desmoines-iowa-state-capitol/01-036129795b5d.mp3 dur=13.85]]
+
+West side of the Iowa State Capitol, with its fountain.[[id=01a img=cs07 move=push-in/slow]]
+
+NARRATOR (V.O.)
+On a hill east of the Des Moines River stands Iowa's State Capitol, built between 1871 and 1886. Getting the capital here took a long fight, and the newspapers of the day followed it.[[id=01b cite=C]]
+
+.OUT OF THE WAY #02#[[audio=/narration/desmoines-iowa-state-capitol/02-7b3cde1459a2.mp3 dur=20.71]]
+
+"Iowa City, however, is an out-of-the-way place", Des Moines Courier, 1850. The quote is marked whole, then lifted out as a pull quote.[[id=02a img=in01 shot=INSERT(clipping) quote="Iowa City, however, is an out-of-the-way place" attribution="Des Moines Courier, December 13, 1850"]]
+
+NARRATOR (V.O.)
+In December 1850 the Des Moines Courier complained that news from Iowa City, only seventy miles off, came no sooner than news from Washington. "Iowa City, however, is an out-of-the-way place," it said. It had heard of a strong feeling in the Legislature for moving the capital, and hoped it would be done.[[id=02b cite=I1]]
+
+.GRAVE CLOTHES #03#[[audio=/narration/desmoines-iowa-state-capitol/03-683fef99b152.mp3 dur=18.17]]
+
+The Senate debates removing the seat of government to Fort Des Moines, Des Moines Courier, 1853. The quote is marked whole, then lifted out as a pull quote.[[id=03a img=in02 shot=INSERT(clipping) quote="if the bill was to be killed he wanted it to have its grave clothes on" attribution="Des Moines Courier, January 13, 1853"]]
+
+NARRATOR (V.O.)
+In January 1853 the Senate took up a bill to remove the seat of government to Fort Des Moines. Mr. Hull moved that the State should not pay for the move, or for temporary buildings. "If the bill was to be killed," he said, "he wanted it to have its grave clothes on."[[id=03b cite=I2]]
+
+.LOT SPECULATORS #04#[[audio=/narration/desmoines-iowa-state-capitol/04-162f5542806c.mp3 dur=22.09]]
+
+"Lot speculators in the Des Moines Valley", Des Moines Courier, 1853. The quote is marked whole, then lifted out as a pull quote.[[id=04a img=in03 shot=INSERT(clipping) quote="lot speculators in the towns and villages in the Des Moines Valley, who were making all kinds of bids for the Capitol." attribution="Des Moines Courier, January 13, 1853"]]
+
+NARRATOR (V.O.)
+Mr. Leffingwell spoke for putting the bill off. Two thirds of Iowa's people, he said, lived in the counties along the Mississippi, so Iowa City was already as far west as the center of population. Others cared about the question besides "lot speculators in the towns and villages in the Des Moines Valley, who were making all kinds of bids for the Capitol."[[id=04b cite=I2]]
+
+.TWO MILES FROM THE RIVERS #05#[[audio=/narration/desmoines-iowa-state-capitol/05-68ecd42a8af5.mp3 dur=29.04]]
+
+West side of the Iowa State Capitol, with its fountain.[[id=05a img=cs07 move=push-in/slow]]
+
+NARRATOR (V.O.)
+The rivalry ran on for years. In the end the Legislature, with Governor Grimes's approval, placed the capital within two miles of where the Des Moines and Raccoon Rivers meet. Willson Alexander Scott and Harrison Logan gave the land, and Scott paid most of the cost of a temporary capitol and of hauling the state's papers and books from Iowa City. It stood for thirty years, where the Soldiers and Sailors Monument is now.[[id=05b cite=C]]
+
+.STATE BUILDINGS #06#[[audio=/narration/desmoines-iowa-state-capitol/06-88027be8ec13.mp3 dur=28.44]]
+
+"State Buildings", from the message of Governor Stone, North Iowa Times, 1868. The quote is marked whole, then lifted out as a pull quote.[[id=06a img=in04 shot=INSERT(clipping) quote="The necessity of a new State House, and of a Governor's Mansion, is set forth." attribution="North Iowa Times, January 29, 1868"]]
+
+NARRATOR (V.O.)
+By 1868 a temporary building would not do. The North Iowa Times summed up Governor Stone's farewell message under "State Buildings": "The necessity of a new State House, and of a Governor's Mansion, is set forth." Stone himself put it this way:[[id=06b cite=I4,S,P,T]]
+
+STONE (V.O.)
+In my judgment every year's delay in the erection of a new Capitol, is unwisely jeopardizing the best interests of the State.[[id=06c attribution="Gov. William M. Stone, January 14, 1868" portrait=yes]]
+
+NARRATOR (V.O.)
+He also asked for a governor's residence. Today Iowa's governors live at Terrace Hill.[[id=06d]]
+
+.HARDLY JUSTIFY #07#[[audio=/narration/desmoines-iowa-state-capitol/07-377ee8ae8bc3.mp3 dur=11.59]]
+
+"A new State Capitol is recommended", North Iowa Times, 1870. The quote is marked whole, then lifted out as a pull quote.[[id=07a img=in05 shot=INSERT(clipping) quote="We guess the times will hardly justify any more public debt." attribution="North Iowa Times, February 2, 1870"]]
+
+NARRATOR (V.O.)
+Two years later Griffith, chairman of Public Buildings, recommended a new State Capitol. The Times was not convinced: "We guess the times will hardly justify any more public debt."[[id=07b cite=I5]]
+
+.FIFTY-TWO TO FORTY-SIX #08#[[audio=/narration/desmoines-iowa-state-capitol/08-7abe52e8f41c.mp3 dur=14.08]]
+
+"The Capitol Bill was voted upon in the House", North Iowa Times, 1870. The quote is marked whole, then lifted out as a pull quote.[[id=08a img=in06 shot=INSERT(clipping) quote="all of whom, we believe, are republicans, of course." attribution="North Iowa Times, April 20, 1870"]]
+
+NARRATOR (V.O.)
+That April the Capitol Bill passed the House, 52 to 46. General G. M. Dodge and a Mr. Wilson were added to the commissioners already appointed, "all of whom, we believe, are republicans, of course."[[id=08b cite=I6]]
+
+.SEVENTEEN YEARS #09#[[audio=/narration/desmoines-iowa-state-capitol/09-4e55c1512e95.mp3 dur=19.92]]
+
+The Iowa State Capitol under construction, 1880.[[id=09a img=cs03 move=push-in/slow]]
+
+NARRATOR (V.O.)
+Building took seventeen years, from 1871 to 1886. Alfred Piquenard designed the Capitol, and it cost $2.9 million. When the money ran out it was still unfinished: steps on two sides, frescoes, furniture, plaster and woodwork. But the daily business of the state could go on.[[id=09b cite=C]]
+
+.STILL AT THEIR DESKS #10#[[audio=/narration/desmoines-iowa-state-capitol/10-5a67c138d628.mp3 dur=9.53]]
+
+The Iowa Senate, seen from the back balcony.[[id=10a img=cs04 move=push-in/slow]]
+
+NARRATOR (V.O.)
+L. Harbach of Des Moines furnished 150 desks for the legislators, for $6,750. They are still in use.[[id=10b cite=C]]
+
+.THE DOME #11#[[audio=/narration/desmoines-iowa-state-capitol/11-c18df9534374.mp3 dur=13.75]]
+
+The gilded dome of the Iowa State Capitol.[[id=11a img=cs01 move=push-in/slow]]
+
+NARRATOR (V.O.)
+Twenty-nine kinds of marble, fourteen million bricks, 109 rooms. The dome has been gilded five times, in gold leaf of 23¾ karats. Not bad for a bill that one senator expected to bury.[[id=11b cite=C]]
+

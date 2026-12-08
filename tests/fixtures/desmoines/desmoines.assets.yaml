@@ -1,0 +1,135 @@
+catalog: slugline-assets/1
+project: desmoines
+assets:
+  cs01:
+    kind: image
+    source: 'https://www.projectdesmoines.curatescape4.reclaim.hosting/files/fullsize/92afda0785110efc8363c06a53745285.jpg'
+    label: 'The gilded dome of the Iowa State Capitol'
+    credit: 'Stephen Matthew Milligan, CC BY-SA 3.0, via Wikimedia Commons and Project Des Moines'
+  cs07:
+    kind: image
+    source: 'https://www.projectdesmoines.curatescape4.reclaim.hosting/files/fullsize/36ca7b691a3b88179d166c1c94d4dbce.jpg'
+    label: 'West side of the Iowa State Capitol, with its fountain'
+    credit: 'Des Moines Illustrated Souvenir, Iowa Historical Illustrated Co., 1895, via Project Des Moines'
+    year: 1895
+  cs03:
+    kind: image
+    source: 'https://www.projectdesmoines.curatescape4.reclaim.hosting/files/fullsize/4e7e3ef55d113f17d844d01d465b2e43.jpg'
+    label: 'The Iowa State Capitol under construction, 1880'
+    credit: 'Historic Tour #2, Des Moines Public Library, 1982, via Project Des Moines'
+    year: 1880
+  cs04:
+    kind: image
+    source: 'https://www.projectdesmoines.curatescape4.reclaim.hosting/files/fullsize/ae4a5250268294e8280867c2731bdd62.jpg'
+    label: 'The Iowa Senate, seen from the back balcony'
+    credit: 'Des Moines Illustrated Souvenir, Iowa Historical Illustrated Co., 1895, via Project Des Moines'
+    year: 1895
+  in01:
+    kind: image
+    source: 'https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn86081965:00279528554:1850121301:0248/pct:2.3,24.6,14.0,15.0/full/0/default.jpg'
+    label: '"Iowa City, however, is an out-of-the-way place", Des Moines Courier, 1850'
+    credit: 'Des Moines Courier (Ottumwa), December 13, 1850, page 3. Library of Congress, Chronicling America'
+    rights: 'Public domain'
+    year: 1850
+  in02:
+    kind: image
+    source: 'https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn86081965:00279528554:1853011301:0693/pct:16.0,20.2,13.8,16.6/full/0/default.jpg'
+    label: 'The Senate debates removing the seat of government to Fort Des Moines, Des Moines Courier, 1853'
+    credit: 'Des Moines Courier (Ottumwa), January 13, 1853, page 3. Library of Congress, Chronicling America'
+    rights: 'Public domain'
+    year: 1853
+  in03:
+    kind: image
+    source: 'https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bellsprout_ver01:data:sn86081965:00279528554:1853011301:0693/pct:16.0,42.9,13.8,8.3/full/0/default.jpg'
+    label: '"Lot speculators in the Des Moines Valley", Des Moines Courier, 1853'
+    credit: 'Des Moines Courier (Ottumwa), January 13, 1853, page 3. Library of Congress, Chronicling America'
+    rights: 'Public domain'
+    year: 1853
+  stone-portrait:
+    kind: image
+    source: 'https://upload.wikimedia.org/wikipedia/commons/b/b3/Willstone.gif'
+    label: 'William M. Stone'
+    credit: 'State Library of Iowa, via Wikimedia Commons'
+    rights: 'Public domain'
+  nit-1868-p3:
+    kind: page
+    source: 'https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1868012901:0452/full/full/0/default.jpg'
+    label: 'North Iowa Times (McGregor), January 29, 1868, page 3'
+    credit: 'Library of Congress, Chronicling America'
+    rights: 'Public domain'
+    year: 1868
+  nit-1870-feb-p3:
+    kind: page
+    source: 'https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870020201:0879/full/full/0/default.jpg'
+    label: 'North Iowa Times (McGregor), February 2, 1870, page 3'
+    credit: 'Library of Congress, Chronicling America'
+    rights: 'Public domain'
+    year: 1870
+  nit-1870-apr-p2:
+    kind: page
+    source: 'https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027239:00279529443:1870042001:0923/full/full/0/default.jpg'
+    label: 'North Iowa Times (McGregor), April 20, 1870, page 2'
+    credit: 'Library of Congress, Chronicling America'
+    rights: 'Public domain'
+    year: 1870
+  narrator:
+    kind: voice
+    label: 'The Rutado narrator'
+    draft:
+      engine: mlx-audio
+      voice: af_heart
+    final: 'voice:narrator'
+  stone:
+    kind: voice
+    label: 'William M. Stone, a designed voice (no recording exists)'
+    draft:
+      engine: mlx-audio
+      voice: am_michael
+    final: 'voice:stone'
+characters:
+  NARRATOR:
+    voice: narrator
+    description: 'The narrator of every Rutado film; data/voices/narrator.'
+  STONE:
+    name: 'William M. Stone'
+    role: 'Governor of Iowa, 1864–1868'
+    wikidata: Q2579829
+    voice: stone
+    portrait: stone-portrait
+sources:
+  C:
+    label: 'DMPL Team, "Iowa''s State Capitol," Project Des Moines'
+    url: 'https://projectdesmoines.dmpl.org/items/show/9'
+    license: 'CC BY-NC'
+  T:
+    label: 'Wikipedia, "Terrace Hill", revision 1383750315 (2026-11-04)'
+    url: 'https://en.wikipedia.org/w/index.php?title=Terrace_Hill&oldid=1383750315'
+    license: 'CC BY-SA 4.0'
+  I1:
+    label: 'Des Moines Courier (Ottumwa, Iowa), December 13, 1850, page 3'
+    url: 'https://chroniclingamerica.loc.gov/lccn/sn86081965/1850-12-13/ed-1/seq-3/'
+    license: 'Public domain'
+  I2:
+    label: 'Des Moines Courier (Ottumwa, Iowa), January 13, 1853, page 3'
+    url: 'https://chroniclingamerica.loc.gov/lccn/sn86081965/1853-01-13/ed-1/seq-3/'
+    license: 'Public domain'
+  I4:
+    label: 'North Iowa Times (McGregor, Iowa), January 29, 1868, page 3'
+    url: 'https://chroniclingamerica.loc.gov/lccn/sn84027239/1868-01-29/ed-1/seq-3/'
+    license: 'Public domain'
+  I5:
+    label: 'North Iowa Times (McGregor, Iowa), February 2, 1870, page 3'
+    url: 'https://chroniclingamerica.loc.gov/lccn/sn84027239/1870-02-02/ed-1/seq-3/'
+    license: 'Public domain'
+  I6:
+    label: 'North Iowa Times (McGregor, Iowa), April 20, 1870, page 2'
+    url: 'https://chroniclingamerica.loc.gov/lccn/sn84027239/1870-04-20/ed-1/seq-2/'
+    license: 'Public domain'
+  S:
+    label: 'William M. Stone, Second Biennial Message, January 14, 1868, in Benjamin F. Shambaugh, ed., The Messages and Proclamations of the Governors of Iowa, vol. 3 (1903), p. 112'
+    url: 'https://archive.org/details/messagesproclama03iowaiala'
+    license: 'Public domain'
+  P:
+    label: 'Portrait of William M. Stone, State Library of Iowa, via Wikimedia Commons (File:Willstone.gif)'
+    url: 'https://commons.wikimedia.org/wiki/File:Willstone.gif'
+    license: 'Public domain'

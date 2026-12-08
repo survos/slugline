@@ -1,0 +1,508 @@
+{
+  "id": "slugline/1",
+  "aliases": [
+    "rph-annotations/1",
+    "rutado-documentary/0"
+  ],
+  "description": "Vocabulary for [[key=value]] Fountain notes shared by rph (fiction) and rut (documentary). Performance nuance stays in natural-language parentheticals; these keys keep the machine-readable signals consistent. See lib/slugline/README.md.",
+  "sources": {
+    "emotion": "https://www.w3.org/TR/emotion-voc/ (EmotionML everyday-categories, Cowie et al. 1999)",
+    "shot": "Prose Storyboard Language shot sizes; aliases as proposed in docs/production-and-shot-language.md",
+    "fountain": "https://fountain.io/syntax/",
+    "prosody": "https://www.w3.org/TR/speech-synthesis11/ (SSML 1.1 prosody rate/volume, break time)"
+  },
+  "directives": [
+    "def"
+  ],
+  "keys": {
+    "act": {
+      "pattern": "^[a-z][a-z-]*$"
+    },
+    "amb": {
+      "type": "beds"
+    },
+    "at": {
+      "pattern": "^\\d+:\\d{2}(\\.\\d+)?$",
+      "description": "Planned start time, m:ss."
+    },
+    "attribution": {
+      "type": "text",
+      "description": "Who said or printed the quote, and when."
+    },
+    "audio": {
+      "type": "ref",
+      "kind": "audio",
+      "scope": [
+        "scene",
+        "element"
+      ],
+      "description": "A cataloged recording (audio, interview, music, sfx), optionally a part of it: audio=stone-msg#t=1.5,6. Generated narration is not referenced: a line's recording is found by its line ID at build time."
+    },
+    "block": {
+      "pattern": "^\\S+$",
+      "scope": [
+        "scene",
+        "element"
+      ],
+      "description": "story.v1 block ID when it cannot be a Fountain scene number (block:stop-1), or a section block ID."
+    },
+    "bridge": {
+      "pattern": "^(sfx|mus|amb):[\\w.-]+>(sfx|mus|amb):[\\w.-]+$"
+    },
+    "card": {
+      "enum": [
+        "title",
+        "lower-third",
+        "credits"
+      ]
+    },
+    "cite": {
+      "type": "ref",
+      "kind": "src",
+      "list": true,
+      "description": "Sources (def src:) the line rests on."
+    },
+    "cut": {
+      "enum": [
+        "hard",
+        "black",
+        "fade",
+        "crossfade"
+      ]
+    },
+    "dur": {
+      "type": "seconds",
+      "description": "Planned seconds on screen (scene or element)."
+    },
+    "emo": {
+      "type": "emotions"
+    },
+    "end": {
+      "enum": [
+        "full",
+        "trail",
+        "cutoff"
+      ]
+    },
+    "fx": {
+      "enum": [
+        "none",
+        "phone",
+        "car-speaker",
+        "pa",
+        "radio"
+      ]
+    },
+    "id": {
+      "pattern": "^\\d{2}[a-z][\\w-]*$",
+      "scope": [
+        "element"
+      ],
+      "description": "Stable element ID: scene number, a letter, optional suffix (01c, 02drive-a)."
+    },
+    "img": {
+      "type": "ref",
+      "kind": "img",
+      "list": true,
+      "description": "Picture asset key(s), optionally cropped with a media fragment: img=nit-1868-p3#xywh=percent:3.5,52.7,13,4.3."
+    },
+    "move": {
+      "pattern": "^(hold|push-in|pull-out|pan-left|pan-right|tilt-up|tilt-down)(/(slow|med|fast))?$"
+    },
+    "mus": {
+      "type": "music"
+    },
+    "note": {
+      "type": "text",
+      "description": "Free-text production note."
+    },
+    "ovl": {
+      "type": "seconds"
+    },
+    "pace": {
+      "enum": [
+        "x-slow",
+        "slow",
+        "medium",
+        "fast",
+        "x-fast"
+      ],
+      "source": "SSML prosody rate"
+    },
+    "portrait": {
+      "enum": [
+        "yes",
+        "no"
+      ],
+      "description": "Show the speaker's portrait (def char: portrait=) during the line."
+    },
+    "post": {
+      "type": "seconds"
+    },
+    "pre": {
+      "type": "seconds"
+    },
+    "quote": {
+      "type": "text",
+      "description": "Exact words quoted from a source; highlighted whole, never word by word."
+    },
+    "say": {
+      "type": "text"
+    },
+    "sfx": {
+      "type": "sounds"
+    },
+    "shot": {
+      "pattern": "^(ECU|CU|MCU|MS|MLS|LS|ELS|TWO|OTS|INSERT|POV|BLACK)(\\([^)]*\\))?$"
+    },
+    "spoken": {
+      "type": "text",
+      "scope": [
+        "element"
+      ],
+      "description": "What the voice says when it differs from the written line (numbers and abbreviations spelled out, wording smoothed for the ear). The written line stays the caption and the citation text."
+    },
+    "stress": {
+      "pattern": "^[\\w'-]+(,[\\w'-]+)*$"
+    },
+    "take": {
+      "pattern": "^[\\w.-]+$"
+    },
+    "to": {
+      "pattern": "^[A-Z][A-Z .'-]*$"
+    },
+    "type": {
+      "pattern": "^[a-z][a-z_]*$",
+      "scope": [
+        "scene"
+      ],
+      "description": "story.v1 block type when it is not the default (media_text)."
+    },
+    "vol": {
+      "enum": [
+        "x-soft",
+        "soft",
+        "medium",
+        "loud",
+        "x-loud"
+      ],
+      "source": "SSML prosody volume"
+    }
+  },
+  "defs": {
+    "char": {
+      "description": "A cast member (story.v1 cast[CUE]). The cue is the ID; the quoted text is the description.",
+      "keys": {
+        "voice": {
+          "type": "ref",
+          "kind": "voice",
+          "description": "Voice ID; in rut, data/voices/{id}.json with its frozen reference recording."
+        },
+        "look": {
+          "type": "text",
+          "description": "Visual description for image generation."
+        },
+        "wikidata": {
+          "pattern": "^Q\\d+$"
+        },
+        "portrait": {
+          "type": "image",
+          "description": "Portrait: a def img: ID (its credit and rights travel with it) or a URL."
+        },
+        "credit": {
+          "type": "text"
+        },
+        "rights": {
+          "type": "text"
+        },
+        "name": {
+          "type": "text",
+          "description": "Full name of a real person."
+        },
+        "role": {
+          "type": "text"
+        }
+      }
+    },
+    "mus": {
+      "description": "A music cue used by mus= (story.v1 resource of type music).",
+      "keys": {
+        "kind": {
+          "enum": [
+            "score",
+            "diegetic"
+          ]
+        },
+        "url": {
+          "type": "location"
+        },
+        "source": {
+          "type": "location"
+        },
+        "credit": {
+          "type": "text"
+        },
+        "rights": {
+          "type": "text"
+        },
+        "license": {
+          "type": "text"
+        }
+      }
+    },
+    "src": {
+      "description": "A credit or cited source (story.v1 credits[] with id). The quoted text is its label.",
+      "text": "required",
+      "keys": {
+        "url": {
+          "type": "location"
+        },
+        "license": {
+          "type": "text"
+        },
+        "role": {
+          "type": "text"
+        }
+      }
+    },
+    "img": {
+      "description": "A resource (story.v1 resources[ID]); an image unless type= says otherwise. Public archival media carries url=; generated media has no URL and a media manifest maps the ID to a file. The quoted text is its title.",
+      "keys": {
+        "type": {
+          "pattern": "^[a-z][a-z_]*$"
+        },
+        "url": {
+          "type": "location"
+        },
+        "thumb": {
+          "type": "location"
+        },
+        "source": {
+          "type": "location"
+        },
+        "credit": {
+          "type": "text"
+        },
+        "rights": {
+          "type": "text"
+        },
+        "license": {
+          "type": "text"
+        },
+        "alt": {
+          "type": "text"
+        },
+        "year": {
+          "pattern": "^\\d{4}$",
+          "description": "Shorthand for when={start: YYYY, precision: year}."
+        },
+        "when": {
+          "pattern": "^[^/\\s]+(/[^/\\s]+)?$",
+          "description": "start[/end], story.v1 when."
+        },
+        "when-label": {
+          "type": "text"
+        },
+        "precision": {
+          "enum": [
+            "year",
+            "month",
+            "day",
+            "time",
+            "decade",
+            "century",
+            "unknown"
+          ]
+        },
+        "circa": {
+          "enum": [
+            "yes",
+            "no"
+          ]
+        }
+      }
+    }
+  },
+  "refs": {
+    "src": "required",
+    "mus": "required",
+    "img": "declared-or-manifest",
+    "voice": "external",
+    "audio": "declared-or-manifest"
+  },
+  "emotions": {
+    "everyday": [
+      "affectionate",
+      "afraid",
+      "amused",
+      "angry",
+      "bored",
+      "confident",
+      "content",
+      "disappointed",
+      "excited",
+      "happy",
+      "interested",
+      "loving",
+      "pleased",
+      "relaxed",
+      "sad",
+      "satisfied",
+      "worried"
+    ],
+    "extensions": [
+      "embarrassed",
+      "guilty",
+      "hopeful",
+      "hurt",
+      "incredulous",
+      "mischievous",
+      "nervous",
+      "surprised",
+      "vulnerable",
+      "wistful"
+    ],
+    "intensity": {
+      "1": "slight",
+      "2": "moderate",
+      "3": "strong"
+    }
+  },
+  "bedActions": [
+    "in",
+    "out"
+  ],
+  "musicActions": [
+    "in",
+    "out",
+    "play",
+    "hold",
+    "drop",
+    "swell",
+    "duck",
+    "sting",
+    "stop",
+    "resolve"
+  ],
+  "compile": {
+    "vrmExpression": {
+      "affectionate": "happy",
+      "amused": "happy",
+      "excited": "happy",
+      "happy": "happy",
+      "loving": "happy",
+      "pleased": "happy",
+      "mischievous": "happy",
+      "angry": "angry",
+      "sad": "sad",
+      "disappointed": "sad",
+      "worried": "sad",
+      "guilty": "sad",
+      "hurt": "sad",
+      "wistful": "sad",
+      "afraid": "surprised",
+      "surprised": "surprised",
+      "incredulous": "surprised",
+      "nervous": "surprised",
+      "relaxed": "relaxed",
+      "content": "relaxed",
+      "confident": "relaxed",
+      "satisfied": "relaxed",
+      "bored": "relaxed",
+      "interested": null,
+      "embarrassed": null,
+      "hopeful": "happy",
+      "vulnerable": "sad"
+    },
+    "otioMotion": {
+      "hold": {
+        "fromScale": 1,
+        "toScale": 1
+      },
+      "push-in": {
+        "slow": {
+          "fromScale": 1,
+          "toScale": 1.08
+        },
+        "med": {
+          "fromScale": 1,
+          "toScale": 1.15
+        },
+        "fast": {
+          "fromScale": 1,
+          "toScale": 1.3
+        }
+      },
+      "pull-out": {
+        "slow": {
+          "fromScale": 1.08,
+          "toScale": 1
+        },
+        "med": {
+          "fromScale": 1.15,
+          "toScale": 1
+        },
+        "fast": {
+          "fromScale": 1.3,
+          "toScale": 1
+        }
+      },
+      "pan-left": {
+        "slow": {
+          "fromScale": 1.1,
+          "toScale": 1.1,
+          "fromX": 53,
+          "toX": 47
+        }
+      },
+      "pan-right": {
+        "slow": {
+          "fromScale": 1.1,
+          "toScale": 1.1,
+          "fromX": 47,
+          "toX": 53
+        }
+      },
+      "tilt-up": {
+        "slow": {
+          "fromScale": 1.1,
+          "toScale": 1.1,
+          "fromY": 53,
+          "toY": 47
+        }
+      },
+      "tilt-down": {
+        "slow": {
+          "fromScale": 1.1,
+          "toScale": 1.1,
+          "fromY": 47,
+          "toY": 53
+        }
+      }
+    },
+    "otioLayout": {
+      "title": "title",
+      "lower-third": "lower-third",
+      "credits": "credits"
+    },
+    "otioMotionNote": "Positions are absolute percentages of the frame (50 is centered), as survos/otio-bundle expects; omitted positions default to 50."
+  },
+  "catalogKinds": {
+    "img": [
+      "image",
+      "page"
+    ],
+    "audio": [
+      "audio",
+      "interview",
+      "music",
+      "sfx"
+    ],
+    "mus": [
+      "music"
+    ],
+    "voice": [
+      "voice"
+    ]
+  }
+}

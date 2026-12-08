@@ -1,0 +1,472 @@
+Title: Christmas, Facing West
+Credit: Written and directed by
+Author: Michael Tacelosky
+Notes: Story concept by Elizabeth Crowley and Kathleen Tacelosky. Director's script, reverse-engineered from the film.
+Source: rph xmas catalog revision 145 and its current cut (9506 frames at 30 fps)
+Draft date: 2026-12-08
+Format: Short film, about 5 minutes
+Vocabulary: rph-annotations/1
+
+/*
+HOW TO READ THIS SCRIPT
+
+This is the whole film written back out of the edit, with no pictures. Each shot is one action paragraph: the prose describes the picture, and the note at the end of the paragraph says how it is framed:
+
+    Jess at her desk at nine at night.[[id=01b shot=MS(JESS) move=push-in/fast dur=6.3]]
+
+- shot=  ECU CU MCU MS MLS LS ELS, TWO(A,B,size=MS), OTS(from=A,to=B,size=MCU), INSERT(thing), POV(A), BLACK
+- move=  hold push-in pull-out pan-left pan-right tilt-up tilt-down, with /slow /med /fast
+- dur=   planned seconds on screen (taken from the cut where the shot exists)
+- id=    stable element ID. Dialogue keeps the catalog's line IDs (02drive-a, 06recognition and the 05g/05h lines now in scene 06 included), so voices and takes still match.
+
+A paragraph with shot= starts a new picture, which holds until the next one. Dialogue plays over whatever picture is current. Sound is annotated where it starts (sfx= one-shots, amb= beds with :in/:out, mus= cues with an action). The full vocabulary is in docs/fountain-annotations.md.
+
+Scene order follows the cut, not revision 145: the cut plays 09 (the overheard remark) before 08 (the Quittie at sunset), which is the better story. Scenes 11, 12 and 13 are in the script but not in the cut; they are written here as the film should have them. Scene 15 (the family chat) is in the cut but not in the script.
+
+Each scene ends with a boneyard block of DIRECTOR notes: what the scene is for, what the cut gets right, and what to redo.
+*/
+
+[[def char:JESS look="woman of 28, wavy dark brown hair in a loose messy updo, warm brown eyes, camel wool coat, chunky red knit scarf" "Late 20s. Bright, articulate, slightly breathless. Speeds up when defensive, slows down when honest."]]
+
+[[def char:CAROL look="woman of 58, short silver-blonde bob, reading glasses on a beaded chain, red cardigan" "Late 50s. Central Pennsylvania warmth, no caricature. Unflappable; delivers bombshells like a weather report."]]
+
+[[def char:BEN look="man about 30, tousled curly brown hair, stubble, blue mechanic's shirt with a BEN name patch, shop rag" "About 30. Low, unhurried, dry. Never pushes a joke; wins by waiting."]]
+
+[[def char:RAY look="man in his sixties, blue mechanic's shirt with a RAY name patch, reading glasses pushed up" "Ben's uncle and coworker. Listens; says nothing; leaves at the right moment."]]
+
+[[def char:PA-VOLUNTEER "Small-town civic dad, mic too close."]]
+
+[[def char:CROWD "Annville neighbors at the creek, all ages."]]
+
+[[def mus:theme kind=score "Original piano motif, five rising notes. Only four play until the end."]]
+
+[[def mus:arrival-underscore kind=score "Warm strings under the drive into Annville."]]
+
+[[def mus:comedy kind=score "Upright bass, brushed snare and celesta; light swing."]]
+
+[[def mus:store-carol kind=diegetic "Tinny holiday tune on a convenience-store speaker. Original or cleared."]]
+
+[[def mus:tannenbaum kind=diegetic "Community brass band playing O Tannenbaum. Record fresh; the composition is public domain."]]
+
+# Act One: She can't come home, then she has to
+
+INT. MANHATTAN OFFICE - NIGHT #01#[[at=0:00 dur=21.7]]
+
+= Jess turns down Christmas; a siren on her mother's end answers for her.
+
+Black.[[id=01a shot=BLACK dur=2]]
+
+Jess at her desk at nine at night, coat over her chair, laptop glow on her face. Her only window faces a brick airshaft lit by someone else's fluorescent light. She types while she talks.[[id=01b shot=MS(JESS) move=push-in/fast dur=6.3 amb=office-hvac:in,keyboard:in]]
+
+JESS
+(still typing, apologizing)
+Mom, I'm sorry. I can't come home for Christmas this year. Work is crazy.[[id=01c to=CAROL emo=worried:2,guilty:1 act=placate]]
+
+Carol at home in Annville, the phone to her ear, settled and cheerful. Her stockinged foot is up on a kitchen chair, an ice pack sliding off it. Behind her, through the front window, a red light begins to pulse.[[id=01i shot=MS(CAROL) move=push-in/slow dur=5.4]]
+
+CAROL
+(on the phone; warm, unhurried, a woman who has never once raised her voice to win)
+Oh, honey. I understand.[[id=01d to=JESS fx=phone emo=affectionate:2 act=disarm pace=slow]]
+
+A siren rises on Carol's end of the line only.[[id=01e sfx=vehicle.siren-approach fx=phone]]
+
+Jess stops typing. She turns from the screen toward the phone.[[id=01j shot=CU(JESS) move=push-in/slow dur=8.0]]
+
+JESS
+(typing stops)
+Mom? Is that a siren?[[id=01f emo=worried:2 act=probe pre=0.6 amb=keyboard:out]]
+
+CAROL
+(pleasant, as if it's the mailman)
+Don't worry, sweetheart. I think it's for me.[[id=01g fx=phone emo=content:2 act=reassure]]
+
+The siren bends down in pitch and becomes a single piano note.[[id=01h bridge=sfx:vehicle.siren-approach>mus:theme mus=theme:in amb=office-hvac:out]]
+
+/*
+DIRECTOR
+- For: the promise ("I can't come home") and the joke that breaks it. The siren is the inciting incident, heard, not seen.
+- Keep: typing stops on "Mom? Is that a siren?"; the siren carried on Carol's line only; the siren becoming the theme.
+- Redo: the cut puts the title over 01b with a 1x to 2.1x push. The title belongs to scene 12, the push is too strong for a quiet room, and the title card sits over Jess's first line. Make 01b a slow push and move the title.
+- Redo: the cut's Carol shot is a generic phone pose. Show the foot up and the red light in the window, so the siren lands as a picture too and "a tiny fracture" pays off in scene 03.
+- Picture rule (kept from the teaser): don't hold a speaker's close-up through her own line when a listener's face is better. 01j plays Jess hearing the siren, not saying the line.
+*/
+
+INT./EXT. JESS'S TESLA, ROUTE 422 - NIGHT #02#[[at=0:21.7 dur=20.8]]
+
+= She drives home bargaining: two days, then back. Route 422 becomes Annville's Main Street.
+
+Sleet in the headlights. Jess grips the wheel with both hands, still in her office clothes, seat belt on.[[id=02a shot=MCU(JESS) move=push-in/slow dur=6.2 mus=theme:play]]
+
+The man she is casually seeing in New York is a faint murmur over the car speaker. Only Jess is heard.[[id=02b sfx=voice.murmur-indistinct fx=car-speaker]]
+
+JESS
+(hiding the panic)
+My mom's in the hospital. Two days. I'll be back in two days, I promise.[[id=02c emo=worried:2,confident:1 act=bargain]]
+
+The road becomes a small town. Route 422 turns into Annville's Main Street: Lebanon Valley College, the Allen Theatre, Salamander, Turkey Hill, lights strung across the street. The car turns toward the Christmas house.[[id=02d shot=ELS move=push-in/slow dur=14.6 mus=arrival-underscore:in note="Cut: a Unity/CityGen3D drive through Annville, with real street layout from OpenStreetMap."]]
+
+>ANNVILLE, PENNSYLVANIA<[[id=02e card=lower-third]]
+
+JESS
+(Confiding, slightly self-conscious. A small rueful smile on seventeen.)
+I don't really fit here anymore. Everyone still thinks I'm seventeen.[[id=02drive-a to=ALEX emo=wistful:1,embarrassed:1 act=confide]]
+
+JESS
+(An intimate hands-free phone conversation with the man she is casually dating in New York. Warm but distracted; lightly defensive on I know, Alex. A brief listening pause after finishes. Reassuring, slightly overconfident emphasis on Of course, then a warm New Year's Eve. Natural conversational pace, no announcer cadence.)
+I know, Alex. Things will be better when this project finishes. Of course I'll be back for New Year's Eve.[[id=02drive-b to=ALEX emo=affectionate:1,confident:1 act=reassure stress=course]]
+
+/*
+DIRECTOR
+- For: the deadline (two days, New Year's Eve) and the man she is promising it to. Both pay off later: "December twenty-ninth" and "a guy in New York".
+- Keep: the drive is the only real place in the film. Route 422 is Annville's Main Street; it earns the lower third.
+- Redo: 02drive-a and 02drive-b have no emo/act keys in the catalog; the ones above are proposed.
+- Redo: Alex is never seen or heard. Fine, but give him one murmur in 02b so the "guy in New York" in scene 09 is a person, not a plot device.
+*/
+
+INT./EXT. HOSTETTER HOUSE, ANNVILLE - NIGHT #03#[[at=0:42.5 dur=11.1]]
+
+= She comes home. The injury is real, small and a little funny.
+
+In the yard, an inflatable snowman lies half-deflated beside a fallen ladder.[[id=03c shot=LS move=hold dur=2.5 note="Not in the cut; a photo exists (yard-snowman-ladder). This is how Carol fell."]]
+
+The storm door bangs open and lets snow in. Carol beams from a teal recliner, her white leg cast propped on a footstool, a sparse undecorated tree behind her. Jess comes in from the left, coat on, bag in hand.[[id=03d shot=MS(CAROL) move=hold dur=10.1 sfx=door.storm-door-bang amb=tv-low:in]]
+
+CAROL
+(lighting up, completely casual)
+You came home![[id=03e to=JESS emo=happy:3 act=welcome pace=medium]]
+
+JESS
+(breathless, four hours of driving in her voice)
+Mom, you were in an ambulance![[id=03f emo=afraid:2,angry:1 act=scold stress=ambulance]]
+
+CAROL
+(Warm, matter-of-fact reassurance to her worried daughter. Downplaying a minor fracture, not a joke.)
+A tiny fracture. The neighbors called an ambulance.[[id=03g emo=content:2 act=dismiss]]
+
+Jess kneels beside the cast. Carol's hand goes to her cheek.[[id=03h shot=TWO(JESS,CAROL,size=MCU) move=hold dur=2.5 mus=theme:play]]
+
+/*
+DIRECTOR
+- For: home, and the first warmth. The undecorated tree is the film's quiet question: who will decorate it?
+- Keep: the blocking video (Jess enters, Carol turns) and the theme on the hand-on-cheek.
+- Redo: the cut holds the hand on the cheek for 1.0 s. It is the emotional peak of the act and needs 2.5 s.
+- Redo: put the yard shot back before the door bang (2.5 s); the cut skips it, and the fallen ladder explains the fracture with no dialogue.
+*/
+
+# Act Two: She tries to leave and gets stuck
+
+EXT. TURKEY HILL CHARGING AREA - DAWN #04#[[at=0:55.1 dur=27.8]]
+
+= She leaves on schedule. A snowplow blade stops her.
+
+Dawn at Turkey Hill. Sodium lights, slush, the EV charger. Jess's roller bag is on the back seat.[[id=04a shot=LS move=hold dur=5.0 sfx=door.store-chime,vehicle.ev-pedestrian-hum mus=theme:stop,store-carol:in note="Keep store signage soft-focus unless cleared."]]
+
+On a work call, Jess reverses slowly across the forecourt toward the charger without looking where she is going.[[id=04b shot=MS(JESS) move=hold dur=12.8]]
+
+JESS
+(Distracted work call, brisk and conversational.)
+I'm charging now. Send me the revisions. I'll look at them on the way.[[id=04c emo=confident:2 act=assure end=cutoff]]
+
+Crunch. The rear bumper meets the yellow blade of a parked snowplow. A little ice falls. The car jolts and stops.[[id=04d sfx=impact.bumper-plow,debris.ice-fall]]
+
+One full second of nothing but the store carol.[[id=04e dur=1]]
+
+JESS
+(Quietly stunned after a bump. A little embarrassed.)
+I'll call you back.[[id=04g emo=embarrassed:2,surprised:1 act=retreat pace=slow pre=0.3 note="Catalog still has the teaser's keys (interested:1, appraise) from when Dot said this line."]]
+
+The dashboard: a red warning light and SERVICE REQUIRED.[[id=04h shot=INSERT(dashboard) move=hold dur=3.0]]
+
+Jess walks across the snowy forecourt toward Kreider's Auto next door, coat pulled tight.[[id=04i shot=LS move=pan-right/slow dur=7.0 sfx=foley.footsteps-snow]]
+
+/*
+DIRECTOR
+- For: the trap. She is still on the clock when the town stops her.
+- Keep: the reverse in one shot (the bump happens in frame); the one second of carol after the crunch.
+- Redo: the cut's opening shot (Turkey Hill, charging stop) has no shot record in the catalog; 04a above is its intended framing.
+- Redo: 04g keys are stale (see the note); the line is Jess's now.
+- The teaser had Dot here ("Well, honey. You're not going anywhere today."). That line moved to Ben in 06f. Dot only survives as the person Carol phones in scene 13. Either bring Dot back at the pumps (a silent witness, blaze-orange cap) or drop "Dot" from 13b.
+*/
+
+INT. KREIDER'S AUTO - DAY #05#[[at=1:22.9 dur=5.9]]
+
+= She asks for help at the only garage in town.
+
+Wide exterior of Kreider's Auto. Snow borders the service bays; Jess's car waits by the open bay. An impact wrench rips inside.[[id=05a shot=LS move=hold dur=4.0 sfx=tool.impact-wrench amb=shop-radio:in,space-heater:in mus=store-carol:out,comedy:in]]
+
+The creeper rolls out from under a car. Ben, in the bay doorway, wiping his hands.[[id=05b shot=MS(BEN) move=hold dur=1.9 sfx=foley.creeper-roll]]
+
+JESS
+(Hopeful, slightly embarrassed, speaking to the mechanic in the doorway.)
+Please tell me you’re open.[[id=05c to=BEN emo=hopeful:2,embarrassed:1 act=plead pre=0.4 note="Catalog: to=JESS, emo=interested:2,amused:1, act=greet (stale teaser keys from Ben's old line)."]]
+
+BEN
+(Warm, grounded concern for a worried customer. An attentive mechanic asking a sincere question; relaxed natural delivery, no teasing or flirtation.)
+What happened?[[id=05e to=JESS emo=interested:2 act=ask note="Catalog: emo=embarrassed:3 act=deflect (stale: that was Jess's old line)."]]
+
+/*
+DIRECTOR
+- For: the meeting, before either of them knows. He is a mechanic; she is a customer.
+- Keep: the impact wrench as the cut into the garage; the comedy cue starting here.
+- Redo: Jess's thin city coat (the teaser's 05d) is gone. Put it back as a 1.5 s MCU(JESS) before "Please tell me you're open": it tells us she didn't pack for staying.
+- Redo: the catalog files several of scene 06's shots under scene 05; the shots belong to 06.
+*/
+
+INT. KREIDER'S AUTO / JESS'S CHILDHOOD BEDROOM - DAY #06#[[at=1:28.8 dur=28.2]]
+
+= The forced stay, and the recognition: the mechanic is her high-school crush.
+
+Ben crouches at the rear wheel and points to a bent suspension arm.[[id=06a shot=INSERT(suspension) move=hold dur=3.9]]
+
+BEN
+(Calm, competent mechanic explaining the damage clearly. Warm low male voice, straightforward concern. Do not speculate about what she hit.)
+Your rear suspension's bent. You can't drive it like this.[[id=06b emo=content:1 act=inform]]
+
+Jess in the doorway, cold, phone still in her hand.[[id=06g shot=CU(JESS) move=hold dur=1.3]]
+
+JESS
+(urgent)
+How long?[[id=06c emo=worried:3 act=demand]]
+
+A parts invoice on the counter: ETA 12/29.[[id=06h shot=INSERT(invoice) move=hold dur=3.4 note="Cut has a still here with no shot record (part-arrives-december-29); get_shot fails on it."]]
+
+BEN
+(Matter-of-fact, reassuring. Normal conversation, not a punchline.)
+The part gets here December twenty-ninth.[[id=06d emo=content:1 act=inform]]
+
+Jess, doing the math against her promise.[[id=06i shot=CU(JESS) move=push-in/slow dur=4.9]]
+
+JESS
+(Brief surprise, then worried about the promise she made. Natural conversational emphasis.)
+The twenty-ninth? I promised I'd be back for New Year's Eve.[[id=06e emo=incredulous:3 act=plead stress=twenty-ninth note="Catalog stresses December, which the line no longer says."]]
+
+Ben, a small smile he doesn't show her yet.[[id=06j shot=MCU(BEN) move=hold dur=3.3]]
+
+BEN
+(Warm, low male voice. Matter-of-fact but gently amused, not parental or patronizing.)
+Well, you’re not going anywhere today.[[id=06f emo=amused:1,affectionate:1 act=console pace=slow pre=0.8]]
+
+Jess looks at him properly for the first time.[[id=06k shot=CU(JESS) move=hold dur=2.3]]
+
+JESS
+(Sudden recognition. Curious and warm, a small pause after Wait.)
+Wait. Do I know you?[[id=06recognition emo=surprised:2,interested:1 act=probe]]
+
+Ben, over her shoulder, enjoying it.[[id=06l shot=OTS(from=JESS,to=BEN,size=MCU) move=hold dur=4.7]]
+
+BEN
+(Relaxed, grounded confidence. A small amused smile, not eager or awkward.)
+Ben Kreider. You borrowed my truck for the homecoming parade.[[id=05g emo=amused:1 act=needle pre=0.8]]
+
+Jess, caught.[[id=06m shot=CU(JESS) move=hold dur=3.3]]
+
+JESS
+(caught)
+Ben. Of course. Hi.[[id=05h emo=embarrassed:2 act=concede pace=slow]]
+
+The roller bag back on Jess's childhood bed, under a high-school pennant.[[id=06n shot=MS move=hold dur=2.5 mus=comedy:resolve]]
+
+/*
+DIRECTOR
+- For: the stay is forced, and the person forcing it is someone she should remember.
+- Keep: the order of beats (damage, how long, the date, "not going anywhere", recognition).
+- Redo: too many single close-ups in a row (06g, 06i, 06k, 06m are all CU(JESS)). Shoot the exchange as OTS pairs and save her clean close-up for "Wait. Do I know you?"
+- Redo: the cut holds the bag on the bed for 1.0 s. It is the act's button; 2.5 s.
+- Redo: 06recognition has no keys in the catalog; proposed above.
+*/
+
+INT. KREIDER'S AUTO - DAYS LATER (SERIES OF SHOTS) #07#[[at=1:57.0 dur=4.4]]
+
+= Days pass. She still asks, out of habit.
+
+One steady two-shot of the garage doorway, three times: Jess on the left, Ben on the right. Her coat changes, the snow outside deepens.[[id=07a shot=TWO(JESS,BEN,size=MS) move=hold dur=4.4 mus=comedy:sting note="Three stills, one celesta note each."]]
+
+JESS
+(leaning in the doorway, by rote)
+Any news on the part?[[id=07b emo=bored:2 act=check]]
+
+BEN
+(doesn't look up)
+Not yet.[[id=07c emo=content:1 act=dismiss]]
+
+/*
+DIRECTOR
+- For: time passing, and the setup for Carol's "her car's been ready since Tuesday".
+- Redo: 4.4 s is too short for three days. Give each still 2 s (6 s total); the joke needs the repetition.
+- Redo: "Not yet" means the part has not come, but Carol's tag says the car has been ready since Tuesday. That only works if Ben is lying in scene 07, or if days pass after scene 09. Decide which; the teaser had it as Ben quietly not mentioning it.
+*/
+
+# Act Three: She chooses to stay
+
+INT. KREIDER'S AUTO - DECEMBER 29, AFTERNOON #09#[[at=2:01.4 dur=23.0 note="Scene number kept from revision 145; the cut plays it before 08."]]
+
+= The overheard remark. It hurts because she was starting to stay.
+
+Over Ray's shoulder toward Ben. Both in blue mechanic's shirts with readable BEN and RAY name patches. Ben is moody; Ray listens without judging. In the background, Jess appears outside the doorway and stops.[[id=09a shot=OTS(from=RAY,to=BEN,size=MS) move=hold dur=7.0 amb=space-heater:in]]
+
+BEN
+(Speaking to Ray, not Jess. Defensive and moody, trying to sound indifferent; hurt beneath the certainty.)
+She's gonna leave as soon as the car's ready. She's got a guy in New York.[[id=09b to=RAY emo=hurt:1,angry:1 act=dismiss note="Catalog: to=UNCLE, emo=content:1 act=assess (stale)."]]
+
+Garage wide. Ray at the far right, Ben center-right. Jess enters from the left; Ben turns toward her. Ray quietly gives them space.[[id=09c shot=LS move=hold dur=9.0]]
+
+JESS
+(Jess has overheard him. Hurt, controlled, direct; no shouting.)
+You could've asked me what I wanted, Ben.[[id=09d emo=hurt:2,angry:2 act=challenge pace=slow]]
+
+Over Jess's shoulder toward Ben. He looks hurt, then honest. Neither of them closes the distance yet.[[id=09e shot=OTS(from=JESS,to=BEN,size=MCU) move=hold dur=7.0]]
+
+BEN
+(Ben turns to Jess. His defensive tone falls away into an honest admission.)
+You said New York was home. I didn't think there was room for me.[[id=09f emo=hurt:1,vulnerable:2 act=admit pre=0.5 note="Catalog: emo=embarrassed:2 act=backpedal (stale: from 'That's not what I meant')."]]
+
+Silence. Hold it.[[id=09g dur=1.5]]
+
+/*
+DIRECTOR
+- For: the misunderstanding the sisters' chat promised "around the 1:20 mark". Here it lands at 2:01; at five minutes, that's the right proportion.
+- Keep: the coverage (OTS, wide, reverse OTS) is the best-designed sequence in the film.
+- Redo: the shot slugs (jess-coffee-tray, jess-tray-crunch, ben-caught) are left from the teaser's coffee-tray version, and the script now says no coffee. Rename them.
+- Redo: "vulnerable" is not in the EmotionML list or our extensions; add it, or use wistful.
+*/
+
+EXT. QUITTIE CREEK NATURE PARK, ANNVILLE - NEW YEAR’S EVE, SUNSET #08#[[at=2:24.4 dur=16.0]]
+
+= The turn. She says it out loud: she may have a reason to stay.
+
+Jess and Ben from behind, on the snowy streamside path above Quittapahilla Creek. Bare trees frame the sunset reflected in the water. A bench, the park sign. The camera and background never move; only the two of them do.[[id=08a shot=TWO(BEN,JESS,size=LS) move=hold dur=5.0 amb=wind-field:in mus=theme:drop]]
+
+BEN
+(Quiet and vulnerable, an invitation rather than an accusation.)
+I thought you had somewhere to be.[[id=08f to=JESS emo=affectionate:2 act=invite vol=soft pace=slow pre=1.0]]
+
+Jess moves gently closer to him, then holds still.[[id=08b shot=TWO(BEN,JESS,size=LS) move=hold dur=5.0]]
+
+JESS
+(Soft, sincere; a small smile. Let the first sentence land before naming the place she missed.)
+Maybe I have a reason to stay. I missed the Quittie.[[id=08c to=BEN emo=wistful:2,amused:1 act=confide vol=soft pace=slow]]
+
+Ben closes the remaining space. They look toward the sunset together.[[id=08d shot=TWO(BEN,JESS,size=LS) move=hold dur=6.0 mus=theme:play note="Four notes. The fifth is held back."]]
+
+/*
+DIRECTOR
+- For: the reconciliation, made with almost no words, in a real Annville place.
+- Keep: the fixed camera, with only the actors moving. It is the right idea and the blocking videos already do it.
+- Keep: the cut's order (Ben asks, then Jess answers) is better than revision 145's (08c before 08f).
+- Redo: slugs truck-rear-window and phone-tyler are left from the teaser (truck at a field, WORK on the phone), and the script says "No phone, coffee or cutaway". Rename them.
+- Redo: the cut has no sound under this scene at all. Wind, the creek, one held string note, then the theme's four notes.
+*/
+
+EXT. QUITTAPAHILLA CREEK, THE QUITTIE - NEW YEAR’S EVE, MIDNIGHT #10#[[at=2:40.4 dur=16.0]]
+
+= The town counts down together, and she is part of it.
+
+The same wooded riverbank, now blue with night. Neighbors gather by the creek with breath steam and kids on shoulders; a PA on a pole.[[id=10a shot=ELS move=hold dur=3.0 amb=crowd-murmur:in mus=tannenbaum:in]]
+
+PA VOLUNTEER
+(Welcoming outdoor New Year’s Eve announcer.)
+Annville, are you ready?[[id=10d fx=pa emo=excited:2 act=rally vol=loud note="Voice take is stale (audioStatus=stale)."]]
+
+Jess and Ben side by side in the crowd, turning toward the sky.[[id=10b shot=MS(JESS) move=hold dur=5.0]]
+
+CROWD
+(A joyful group countdown, one full beat per number, then a shared cheer.)
+Four! Three! Two! One! Happy New Year![[id=10e emo=excited:3 vol=x-loud pace=medium mus=tannenbaum:out,theme:swell note="Voice take is stale. The teaser cut this line off at 'Two--'; the film plays it through. Drop end=cutoff."]]
+
+Fireworks over the creek and in its reflection. Jess and Ben from behind, holding hands.[[id=10c shot=TWO(JESS,BEN,size=LS) move=hold dur=8.0 sfx=fireworks.distant]]
+
+SMASH CUT TO:[[cut=hard]]
+
+/*
+DIRECTOR
+- For: belonging. The crowd is the town she said she didn't fit.
+- Redo: the cut has no sound effects or music in this scene; the countdown plays over silence. Add the crowd bed, the brass band and the fireworks.
+- Redo: slugs square-crowd and truck-empty are from the teaser's town-square version (Ben's empty truck). The film now resolves at the creek.
+- Redo: 10b is framed MS(JESS) but the action says Jess and Ben; make it TWO(JESS,BEN,size=MS).
+*/
+
+.BLACK #11#[[at=2:56.4 dur=3]]
+
+Total silence, longer than is comfortable.[[id=11a shot=BLACK dur=3 mus=theme:stop amb=crowd-murmur:out]]
+
+.TITLE #12#[[at=2:59.4 dur=5]]
+
+A field at the last edge of sunset, the horizon low in the frame. The window of a farmhouse office catches the last light: facing west.[[id=12a shot=ELS move=hold dur=5 mus=theme:hold note="Not in the cut; no picture exists."]]
+
+>CHRISTMAS, FACING WEST<[[id=12b card=title]]
+
+INT. HOSTETTER HOUSE - NIGHT #13#[[at=3:04.4 dur=6]]
+
+= The button: the car has been ready for days, and she still hasn't left.
+
+Carol in the recliner, the landline cord around one finger, eating pie straight from the tin. The tree behind her is decorated now.[[id=13a shot=MS(CAROL) move=hold dur=6 note="Not in the cut; no picture and no voice takes for 13b and 13c."]]
+
+CAROL
+(low, conspiratorial, delighted)
+Dot, her car's been ready since Tuesday.[[id=13b to=DOT emo=mischievous:2 act=confide vol=soft pace=medium]]
+(beat)
+And she still hasn't left.[[id=13c to=DOT emo=mischievous:3,pleased:2 act=reveal vol=soft pace=slow pre=0.6]]
+
+/*
+DIRECTOR
+- For: the joke that tells us the ending without showing it. Without it the film just stops at the fireworks.
+- Redo: voice both lines; draw the panel. The decorated tree answers the undecorated one in scene 03.
+- Redo: the title now sits on its own, after the black, where the theme's held note can carry it.
+*/
+
+.THE FAMILY CHAT #15#[[at=3:10.4 dur=97.0 note="In the cut, not in the script: insert_message_cards before the credits."]]
+
+= Where the film came from: the sisters' messages, then Michael's reply.
+
+The family chat, one message at a time.[[id=15a shot=INSERT(phone) move=hold dur=8.0]]
+
+>ELIZABETH CROWLEY: Annville is a Hallmark town.<[[id=15b card=title dur=8.0]]
+
+>KATHLEEN TACELOSKY: What if it had all the trappings of a Hallmark movie? What would we need next year?<[[id=15c card=title dur=12.0]]
+
+>ELIZABETH CROWLEY: One of the local young adults gets a job in the big city and says they won’t be home for Christmas because there’s too much work.<[[id=15d card=title dur=15.0]]
+
+>ELIZABETH CROWLEY: Then a family emergency brings them home to Annville…<[[id=15e card=title dur=20.0]]
+
+>KATHLEEN TACELOSKY: They get rid of the Tesla, jump into a Prius and drive into the sunset. Then they realize Annville’s sunsets really are amazing—and decide to work from home, as long as the office window faces west.<[[id=15f card=title dur=20.0]]
+
+>ELIZABETH CROWLEY: Except they don’t drive into the sunset. They ALWAYS stay in the small town.<[[id=15g card=title dur=16.0]]
+
+>MICHAEL TACELOSKY: LOVE IT!!<[[id=15h card=title dur=6.0]]
+
+/*
+DIRECTOR
+- For: the reveal that the plot was written in a group chat. It is the film's best idea.
+- Redo: 97 s of chat is a second film. Keep it as one animated thread of about 25 s: messages arrive at reading speed (0.5 s plus 0.3 s a word), and the earlier ones scroll up.
+- Redo: card text 15e is abbreviated here; use the full message from the catalog.
+- Consider opening with the first message too (the trailer did: the chat writes the movie), and closing with "LOVE IT!!".
+*/
+
+.LIGHTS #14#[[at=4:47.4 dur=45]]
+
+= The lighting we were denied, and the theme's fifth note.
+
+The heavy clunk of the tree lights switching on. The crowd goes "Ohhh!" and cheers. Sleigh bells.[[id=14a shot=BLACK dur=0.6 sfx=electric.relay-clunk,crowd.cheer-ooh,bells.sleigh mus=theme:resolve note="None of these sounds is in the cut."]]
+
+Black blooms into warm, out-of-focus tree lights. We never see the tree or the couple.[[id=14b shot=ECU(lights) move=pull-out/slow dur=44.4]]
+
+>END CREDITS<[[id=14c card=credits]]
+
+/*
+DIRECTOR
+- Keep: the out-of-focus lights under the credits.
+- Redo: the cut runs 45 s of credits over silence. Score them with the theme's full five notes, once.
+
+PRODUCTION NOTES (kept from the teaser, still true)
+- Dialogue rule: every line must make sense heard once, out of context, over a phone speaker.
+- Look: Jess always in the camel coat and red scarf; Ben in the blue mechanic's shirt. Red scarf red marks one thing per shot.
+- Payoffs to protect: "I can't come home for Christmas" → "you're not going anywhere today" → the decorated tree; "two days" and "New Year's Eve" → "December twenty-ninth"; "Any news on the part?" "Not yet." → "her car's been ready since Tuesday"; the theme's fifth note held back until scene 14.
+- Voices: every line on its own track. Build pauses and overlaps in the edit.
+
+WHAT THE REVERSE ENGINEERING FOUND (for the redo)
+- Direction keys: 05c, 05e, 04g, 06e, 09b and 09f still carry the teaser's keys from before the dialogue was rewritten. 02drive-a, 02drive-b and 06recognition carry none.
+- Line IDs: 02drive-a, 02drive-b and 06recognition don't match the vocabulary's id pattern; 05g and 05h now live in scene 06.
+- Shot slugs: the teaser's slugs survive with new pictures (jess-coffee-tray, phone-tyler, square-crowd, truck-empty). Eight cut shots have only display names and no shot record.
+- Missing from the cut: the yard shot (03c), the title field (12a), Carol's tag (13), every sound in scenes 08, 10 and 14.
+- Running time: the film is 2:56 to the fireworks, then 97 s of chat and 45 s of credits. The story is short and the tail is long; the redo should balance them.
+*/
