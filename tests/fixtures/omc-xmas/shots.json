@@ -1,0 +1,4309 @@
+[
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/office-airshaft"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:office-airshaft"
+      }
+    ],
+    "description": "Jess at her desk at nine at night. Her window faces a brick airshaft lit by someone else's fluorescent light.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-01"
+          }
+        ]
+      }
+    ],
+    "name": "office-airshaft",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "push-in/dramatic",
+          "promptTemplate": "medium shot of {JESS}, coat over her chair, alone at a desk in a dim city office at nine at night, laptop glow on her face, the window behind her faces a brick airshaft lit by cold fluorescent light from another building, cool blue-green tones",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3001,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:office-airshaft",
+            "editorialNote": "Opening title over a 1x to 2.1x push toward Jess; the city office closes in around her."
+          },
+          "storyboard": {
+            "backdrop": "office",
+            "layers": [
+              {
+                "prop": "chair",
+                "box": [
+                  460,
+                  320,
+                  330,
+                  330
+                ]
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "sitting-left",
+                "box": [
+                  440,
+                  170,
+                  380,
+                  520
+                ],
+                "expression": "concerned"
+              },
+              {
+                "prop": "desk",
+                "box": [
+                  180,
+                  350,
+                  650,
+                  370
+                ]
+              }
+            ],
+            "description": "Jess alone at her desk at nine at night, coat over the chair, laptop glow on her face. The window behind her looks onto a brick airshaft lit by another building. The title rides a slow push toward her."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/01"
+              }
+            ]
+          },
+          "elementId": "01b",
+          "sequence": 1,
+          "framing": "MS(JESS)",
+          "startFrame": 60,
+          "durationFrames": 188,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/0442a0b2a7beeaf7"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/carol-phone-opening"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:carol-phone-opening"
+      }
+    ],
+    "description": "Jess at her desk at nine at night. Her window faces a brick airshaft lit by someone else's fluorescent light.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-01"
+          }
+        ]
+      }
+    ],
+    "name": "carol-phone-opening",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Carol at home on the phone, settled and cheerful in the teal recliner, her stockinged foot up on the footstool. The siren on her end of the line is heard, not seen.",
+          "castBindings": {
+            "CAROL": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/carol"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3001,
+            "steps": 8
+          },
+          "extras": {
+            "editorialNote": "Cutaway within opening dialogue; voice timing unchanged."
+          },
+          "storyboard": {
+            "backdrop": "living-room",
+            "layers": [
+              {
+                "prop": "christmas-tree-bare",
+                "box": [
+                  920,
+                  90,
+                  330,
+                  500
+                ]
+              },
+              {
+                "prop": "chair-teal",
+                "box": [
+                  370,
+                  270,
+                  490,
+                  420
+                ]
+              },
+              {
+                "prop": "phone",
+                "box": [
+                  730,
+                  210,
+                  65,
+                  100
+                ]
+              },
+              {
+                "prop": "footstool",
+                "box": [
+                  600,
+                  470,
+                  250,
+                  130
+                ]
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/carol"
+                    }
+                  ]
+                },
+                "pose": "sitting-right",
+                "box": [
+                  410,
+                  110,
+                  460,
+                  600
+                ],
+                "expression": "amused"
+              }
+            ],
+            "description": "Carol at home on the phone, settled and cheerful in the teal recliner, her stockinged foot up on the footstool. The siren on her end of the line is heard, not seen."
+          },
+          "motionLayers": null,
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/01"
+              }
+            ]
+          },
+          "elementId": "01b",
+          "sequence": 2,
+          "framing": "MS(CAROL)",
+          "startFrame": 248,
+          "durationFrames": 162,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/carol-phone-opening"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-hears-siren"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:jess-hears-siren"
+      }
+    ],
+    "description": "Jess at her desk at nine at night. Her window faces a brick airshaft lit by someone else's fluorescent light.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-01"
+          }
+        ]
+      }
+    ],
+    "name": "jess-hears-siren",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "push-in/slow",
+          "promptTemplate": "Phone conversation: JESS reacts to the sound of the siren.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3001,
+            "steps": 8
+          },
+          "extras": {
+            "editorialNote": "Cutaway within opening dialogue; voice timing unchanged."
+          },
+          "storyboard": {
+            "backdrop": "office",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "closeup-left",
+                "box": [
+                  280,
+                  60,
+                  720,
+                  650
+                ],
+                "expression": "surprised"
+              }
+            ],
+            "description": "Close on Jess in the office as the siren rises on her mother's line. She stops typing."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/01"
+              }
+            ]
+          },
+          "elementId": "01b",
+          "sequence": 3,
+          "framing": "CU(JESS)",
+          "startFrame": 410,
+          "durationFrames": 241,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/jess-hears-siren"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/tesla-422-sleet"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:tesla-422-sleet"
+      }
+    ],
+    "description": "Jess drives her Tesla, seat belt on and both hands at the wheel, bargaining with her boss over the hands-free speaker. Snowy roadside trees and an Annville — 200 miles sign pass the window.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-02"
+          }
+        ]
+      }
+    ],
+    "name": "tesla-422-sleet",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "passing-roadside",
+          "promptTemplate": "Jess drives her Tesla, seat belt on and both hands at the wheel, bargaining with her boss over the hands-free speaker. Snowy roadside trees and an Annville — 200 miles sign pass the window.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3002,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:tesla-422-sleet"
+          },
+          "storyboard": {
+            "backdrop": "car",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "closeup-left",
+                "box": [
+                  360,
+                  60,
+                  570,
+                  620
+                ],
+                "expression": "concerned"
+              }
+            ],
+            "description": "Jess drives home on Route 422 in sleet, seat belt on, both hands on the wheel, bargaining with her boss on the hands-free call. The roadside passes; a sign gives Annville 200 miles."
+          },
+          "motionLayers": {
+            "background": "data/storyboards/motion/jess-driving-cabin.svg",
+            "foreground": "data/storyboards/motion/highway-passing-sign.svg",
+            "keyframes": [
+              {
+                "frame": 0,
+                "x": -140,
+                "y": 0
+              },
+              {
+                "frame": 185,
+                "x": -390,
+                "y": 0
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/02"
+              }
+            ]
+          },
+          "elementId": "02a",
+          "sequence": 4,
+          "framing": "MCU(JESS, driving)",
+          "startFrame": 651,
+          "durationFrames": 186,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/335619953e261dd1"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/annville-main-street"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:annville-main-street"
+      }
+    ],
+    "description": "Drive through Annville: LVC, Turkey Hill, Allen Theatre and Salamander, then turn toward the Christmas house. Carol’s greeting bridges the arrival into the interior.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-03"
+          }
+        ]
+      }
+    ],
+    "name": "annville-main-street",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Drive through Annville: LVC, Turkey Hill, Allen Theatre and Salamander, then turn toward the Christmas house. Carol’s greeting bridges the arrival into the interior.",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3003,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:annville-main-street"
+          },
+          "storyboard": {
+            "backdrop": "street",
+            "layers": [],
+            "description": "The drive into Annville: Main Street past Lebanon Valley College, the Allen Theatre, Salamander and Turkey Hill, then the turn toward the house. Carol's greeting carries over the cut inside."
+          },
+          "sourceMedia": {
+            "renderer": "unity/1",
+            "sourceStartFrame": 0,
+            "durationFrames": 840,
+            "fps": 30,
+            "houseTurnFrame": 270,
+            "editorialCutsSeconds": [
+              [
+                0,
+                3
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                15,
+                18
+              ],
+              [
+                23.5,
+                25.5
+              ]
+            ],
+            "visualChanges": [
+              {
+                "offsetFrame": 0,
+                "name": "LVC approach",
+                "image": "/media/imported/xmas/arrival-review-451-0.jpg"
+              },
+              {
+                "offsetFrame": 123,
+                "name": "Turkey Hill and the turn onto Main Street",
+                "image": "/media/imported/xmas/arrival-review-451-1.jpg"
+              },
+              {
+                "offsetFrame": 246,
+                "name": "Allen Theatre and Salamander",
+                "image": "/media/imported/xmas/arrival-review-451-2.jpg"
+              },
+              {
+                "offsetFrame": 369,
+                "name": "Turning toward the Christmas house",
+                "image": "/media/imported/xmas/arrival-review-451-3.jpg"
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/03"
+              }
+            ]
+          },
+          "elementId": "03a",
+          "sequence": 5,
+          "framing": "ELS",
+          "startFrame": 837,
+          "durationFrames": 439,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/8ad857b6c5a6287a"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/carol-recliner"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:carol-recliner"
+      }
+    ],
+    "description": "Carol welcomes Jess with a delighted smile from a teal recliner, her white leg cast propped on a footstool, red cardigan distinct against the chair, a lit Christmas tree behind her.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-03"
+          }
+        ]
+      }
+    ],
+    "name": "carol-recliner",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium shot of {CAROL} sitting in a recliner in a cozy cluttered living room, one foot in a black orthopedic walking boot propped up, side tables crowded with foil-covered casserole dishes, a television glowing off screen, the storm door open behind with snow blowing in, unbothered cheerful expression",
+          "castBindings": {
+            "CAROL": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/carol"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3005,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:carol-recliner"
+          },
+          "storyboard": {
+            "backdrop": "living-room",
+            "layers": [
+              {
+                "prop": "christmas-tree-bare",
+                "box": [
+                  920,
+                  90,
+                  330,
+                  500
+                ]
+              },
+              {
+                "prop": "chair-teal",
+                "box": [
+                  650,
+                  280,
+                  490,
+                  400
+                ]
+              },
+              {
+                "prop": "footstool",
+                "box": [
+                  420,
+                  520,
+                  300,
+                  140
+                ]
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/carol"
+                    }
+                  ]
+                },
+                "pose": "sitting-left",
+                "box": [
+                  630,
+                  100,
+                  470,
+                  610
+                ],
+                "expression": "amused"
+              },
+              {
+                "prop": "leg-cast",
+                "box": [
+                  470,
+                  430,
+                  320,
+                  160
+                ],
+                "mirror": true
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "standing-right",
+                "expression": "concerned",
+                "box": [
+                  140,
+                  100,
+                  420,
+                  610
+                ],
+                "entrance": {
+                  "fromX": -360,
+                  "frames": 48
+                }
+              }
+            ],
+            "description": "The storm door bangs open. Jess walks in from the left and stops by the window. Carol beams from the teal recliner, her white leg cast up on the footstool; the tree behind her is bare."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/03"
+              }
+            ]
+          },
+          "elementId": "03d",
+          "sequence": 7,
+          "framing": "MS(CAROL)",
+          "startFrame": 1276,
+          "durationFrames": 302,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/8ba62523fd0f776a"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/hand-on-cheek"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:hand-on-cheek"
+      }
+    ],
+    "description": "Jess kneels by the boot. Carol's hand goes to her cheek.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-03"
+          }
+        ]
+      }
+    ],
+    "name": "hand-on-cheek",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Jess gets down beside the cast; Carol faces her from the recliner and touches her cheek. Same two-shot as the arrival, no cut in.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            },
+            "CAROL": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/carol"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3006,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:hand-on-cheek"
+          },
+          "storyboard": {
+            "backdrop": "living-room",
+            "layers": [
+              {
+                "prop": "christmas-tree-bare",
+                "box": [
+                  920,
+                  90,
+                  330,
+                  500
+                ]
+              },
+              {
+                "prop": "chair-teal",
+                "box": [
+                  650,
+                  280,
+                  490,
+                  400
+                ]
+              },
+              {
+                "prop": "footstool",
+                "box": [
+                  420,
+                  520,
+                  300,
+                  140
+                ]
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/carol"
+                    }
+                  ]
+                },
+                "pose": "sitting-left",
+                "box": [
+                  630,
+                  100,
+                  470,
+                  610
+                ],
+                "expression": "amused"
+              },
+              {
+                "prop": "leg-cast",
+                "box": [
+                  470,
+                  430,
+                  320,
+                  160
+                ],
+                "mirror": true
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "sitting-right",
+                "expression": "concerned",
+                "box": [
+                  230,
+                  250,
+                  380,
+                  500
+                ]
+              }
+            ],
+            "description": "Jess gets down beside the cast; Carol faces her from the recliner and touches her cheek. Same two-shot as the arrival, no cut in."
+          },
+          "motionLayers": null,
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/03"
+              }
+            ]
+          },
+          "elementId": "03h",
+          "sequence": 8,
+          "framing": "TWO(JESS,CAROL,size=MCU)",
+          "startFrame": 1578,
+          "durationFrames": 30,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/bf712fbe806a60d2"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/turkey-hill-dawn"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:Turkey Hill · charging stop"
+      }
+    ],
+    "description": "Sodium lights and slush. Jess's roller bag sits in the Tesla's back seat.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-04"
+          }
+        ]
+      }
+    ],
+    "name": "Turkey Hill · charging stop",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "long shot of a small-town convenience store parking lot before dawn, orange sodium lights, gray slush, a white electric sedan parked with a roller suitcase visible on its back seat, store windows glowing, signage out of focus and unreadable",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3007,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:turkey-hill-dawn"
+          },
+          "storyboard": {
+            "backdrop": "store",
+            "layers": [
+              {
+                "prop": "charger",
+                "box": [
+                  540,
+                  350,
+                  150,
+                  280
+                ]
+              },
+              {
+                "prop": "car",
+                "box": [
+                  650,
+                  380,
+                  450,
+                  300
+                ]
+              },
+              {
+                "prop": "plow",
+                "box": [
+                  1040,
+                  480,
+                  210,
+                  160
+                ]
+              }
+            ],
+            "description": "Turkey Hill at dawn: Jess pulls in with a low battery. Chargers beside the parking spaces, a snowplow parked nearby."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/04"
+              }
+            ]
+          },
+          "elementId": "04a",
+          "sequence": 9,
+          "framing": "LS",
+          "startFrame": 1608,
+          "durationFrames": 150,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/3d66d129cb57d157"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-backing-out"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:jess-backing-out"
+      }
+    ],
+    "description": "The Tesla backs out with its soft low-speed hum. Jess has a coffee in one hand, her phone at her ear.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-04"
+          }
+        ]
+      }
+    ],
+    "name": "jess-backing-out",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium shot through the driver's side window of a white electric sedan in a slushy convenience store lot before dawn, {JESS} in the driver's seat looking over her shoulder while reversing, a coffee cup in one hand and a phone pressed to her ear, distracted",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3008,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-backing-out"
+          },
+          "storyboard": {
+            "backdrop": "car",
+            "layers": [
+              {
+                "prop": "charger",
+                "box": [
+                  980,
+                  160,
+                  160,
+                  280
+                ]
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "closeup-right",
+                "box": [
+                  340,
+                  80,
+                  600,
+                  600
+                ],
+                "expression": "concerned"
+              },
+              {
+                "prop": "cup",
+                "box": [
+                  880,
+                  420,
+                  130,
+                  170
+                ]
+              },
+              {
+                "prop": "phone",
+                "box": [
+                  760,
+                  220,
+                  90,
+                  150
+                ]
+              }
+            ],
+            "description": "On a work call, Jess reverses slowly across the Turkey Hill forecourt toward the charger without looking. Hold until the rear bumper meets the parked snowplow's blade and the car stops."
+          },
+          "motionLayers": {
+            "background": "data/storyboards/motion/turkey-hill-lot.svg",
+            "foreground": "data/storyboards/motion/jess-car.svg",
+            "keyframes": [
+              {
+                "frame": 0,
+                "x": 530,
+                "y": 380
+              },
+              {
+                "frame": 87,
+                "x": 530,
+                "y": 380
+              },
+              {
+                "frame": 222,
+                "x": 230,
+                "y": 380
+              },
+              {
+                "frame": 226,
+                "x": 234,
+                "y": 383
+              },
+              {
+                "frame": 232,
+                "x": 232,
+                "y": 380
+              },
+              {
+                "frame": 382,
+                "x": 232,
+                "y": 380
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/04"
+              }
+            ]
+          },
+          "elementId": "04b",
+          "sequence": 10,
+          "framing": "MS(JESS)",
+          "startFrame": 1758,
+          "durationFrames": 383,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/48ce02db1577d9e8"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/dashboard-warning"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:dashboard-warning"
+      }
+    ],
+    "description": "Dot, seventies, blaze-orange cap, coffee in hand by the door. Unmoved.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-04"
+          }
+        ]
+      }
+    ],
+    "name": "dashboard-warning",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium shot of {DOT} standing beside the door of a convenience store before dawn, holding a paper coffee cup, deadpan unimpressed expression, sodium light, slush, an old pickup with a yellow plow blade behind her",
+          "castBindings": {
+            "DOT": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/dot"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3010,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:dot-blaze-cap"
+          },
+          "storyboard": {
+            "backdrop": "car",
+            "layers": [
+              {
+                "prop": "dashboard-warning",
+                "box": [
+                  240,
+                  100,
+                  800,
+                  500
+                ]
+              }
+            ],
+            "description": "Insert: the dashboard after the bump, a warning light and SERVICE REQUIRED. The car isn't going anywhere."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/04"
+              }
+            ]
+          },
+          "elementId": "04f",
+          "sequence": 11,
+          "framing": "INSERT(dashboard)",
+          "startFrame": 2141,
+          "durationFrames": 90,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/dashboard-warning"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/dot-blaze-cap"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:Jess walks to Kreider’s Auto"
+      }
+    ],
+    "description": "Dot, seventies, blaze-orange cap, coffee in hand by the door. Unmoved.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-04"
+          }
+        ]
+      }
+    ],
+    "name": "Jess walks to Kreider’s Auto",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Jess walks right in side profile across the snowy forecourt, at human scale beside the garage office door. Alternating steps take 4.8 seconds; she stops facing the CLOSED door. Boot crunches stop; the latch and hinge creak lead into the interior cut.",
+          "castBindings": {
+            "DOT": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/dot"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3010,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:dot-blaze-cap"
+          },
+          "storyboard": {
+            "backdrop": "garage-closed",
+            "description": "Jess walks right in side profile across the snowy forecourt, at human scale beside the garage office door. Alternating steps take 4.8 seconds; she stops facing the CLOSED door. Boot crunches stop; the latch and hinge creak lead into the interior cut.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "walk-0-right",
+                "box": [
+                  880,
+                  310,
+                  140,
+                  220
+                ],
+                "expression": "concerned",
+                "entrance": {
+                  "fromX": 390,
+                  "frames": 144,
+                  "stepFrames": 18
+                }
+              }
+            ]
+          },
+          "motionLayers": null,
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/04"
+              }
+            ]
+          },
+          "elementId": "04f",
+          "sequence": 12,
+          "framing": "WIDE · WALK TO GARAGE",
+          "startFrame": 2231,
+          "durationFrames": 210,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/d89c41cf8ed60ee9"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/garage-boots"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:Kreider’s Auto · exterior"
+      }
+    ],
+    "description": "An impact wrench rips. One bay, the space heater glowing orange. Ben's boots stick out from under the Tesla.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-05"
+          }
+        ]
+      }
+    ],
+    "name": "Kreider’s Auto · exterior",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Cut directly inside the garage. Jess has entered through the office; Ben turns from his work to hear her. Service doors remain closed; no second exterior establishing shot.",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3011,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:garage-boots"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "description": "Cut directly inside the garage. Jess has entered through the office; Ben turns from his work to hear her. Service doors remain closed; no second exterior establishing shot.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "standing-right",
+                "box": [
+                  170,
+                  160,
+                  350,
+                  550
+                ],
+                "expression": "concerned"
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "standing-left",
+                "box": [
+                  720,
+                  160,
+                  350,
+                  550
+                ],
+                "expression": "concerned",
+                "appearance": {
+                  "uniform": "mechanic",
+                  "namePatch": "BEN"
+                }
+              }
+            ]
+          },
+          "motionLayers": null,
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/05"
+              }
+            ]
+          },
+          "elementId": "05a",
+          "sequence": 13,
+          "framing": "WIDE · ESTABLISHING",
+          "startFrame": 2441,
+          "durationFrames": 120,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/003bffb7e2eaf107"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-thin-coat"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:Ben · doorway reply"
+      }
+    ],
+    "description": "Jess, in a city coat too thin for the weather.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-05"
+          }
+        ]
+      }
+    ],
+    "name": "Ben · doorway reply",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium close-up of {BEN} in a small auto repair garage, wiping grease off his hands with a red shop rag, looking at someone off camera, dry and not smiling yet, space heater glow on one side of his face",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3012,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-thin-coat"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "closeup-left",
+                "box": [
+                  320,
+                  70,
+                  650,
+                  620
+                ],
+                "expression": "amused"
+              },
+              {
+                "prop": "rag",
+                "box": [
+                  570,
+                  490,
+                  150,
+                  170
+                ]
+              }
+            ],
+            "description": "Ben in the garage doorway, wiping his hands on a shop rag, answers her: what happened?"
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/05"
+              }
+            ]
+          },
+          "elementId": "05d",
+          "sequence": 14,
+          "framing": "MCU(BEN)",
+          "startFrame": 2561,
+          "durationFrames": 58,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/b5951b32709ae1e4"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/cracked-sensor"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:Bent rear suspension"
+      }
+    ],
+    "description": "Ben holds a cracked bumper sensor up to the light.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-06"
+          }
+        ]
+      }
+    ],
+    "name": "Bent rear suspension",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Ben shows Jess the bent rear suspension arm and the wheel it connects to. The collision damage must be repaired before she can leave.",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3014,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:cracked-sensor"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "layers": [
+              {
+                "prop": "bent-suspension",
+                "box": [
+                  220,
+                  110,
+                  840,
+                  560
+                ]
+              }
+            ],
+            "description": "Insert: Ben shows Jess the bent rear suspension arm. The car can't be driven like this."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/06"
+              }
+            ]
+          },
+          "elementId": "06a",
+          "sequence": 15,
+          "framing": "INSERT(suspension)",
+          "startFrame": 2619,
+          "durationFrames": 118,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/e3f6ddfeab228b58"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-how-long"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:jess-how-long"
+      }
+    ],
+    "description": "Jess, in a city coat too thin for the weather.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-05"
+          }
+        ]
+      }
+    ],
+    "name": "jess-how-long",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium close-up of {JESS} standing in the open doorway of a cold small-town auto garage, snow outside behind her, arms crossed against the cold in a coat too thin for the weather, impatient and trying to look in charge",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3012,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-thin-coat"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "closeup-right",
+                "box": [
+                  320,
+                  70,
+                  650,
+                  620
+                ],
+                "expression": "concerned"
+              }
+            ],
+            "description": "Close on Jess in the garage, cold in a coat too thin for the weather, asking how long."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/05"
+              }
+            ]
+          },
+          "elementId": "05d",
+          "sequence": 16,
+          "framing": "CU(JESS)",
+          "startFrame": 2737,
+          "durationFrames": 40,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/jess-how-long"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/part-arrives-december-26"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:part-arrives-december-29"
+      }
+    ],
+    "description": "Ben holds a cracked bumper sensor up to the light.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-06"
+          }
+        ]
+      }
+    ],
+    "name": "part-arrives-december-29",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "close insert shot of a man's greasy fingers holding a small round cracked car bumper parking sensor up to the light of a garage window, shallow depth of field, dust in the air",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3014,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:cracked-sensor"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "layers": [
+              {
+                "prop": "delivery-date",
+                "box": [
+                  330,
+                  70,
+                  620,
+                  580
+                ]
+              }
+            ],
+            "description": "Insert: the parts order, December 29. The car will be ready before New Year's Eve; staying past it is Jess's choice."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/06"
+              }
+            ]
+          },
+          "elementId": "06a",
+          "sequence": 17,
+          "framing": "INSERT(delivery-date)",
+          "startFrame": 2777,
+          "durationFrames": 103,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/part-arrives-december-26"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-after-christmas"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:jess-after-christmas"
+      }
+    ],
+    "description": "Jess, in a city coat too thin for the weather.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-05"
+          }
+        ]
+      }
+    ],
+    "name": "jess-after-christmas",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium close-up of {JESS} standing in the open doorway of a cold small-town auto garage, snow outside behind her, arms crossed against the cold in a coat too thin for the weather, impatient and trying to look in charge",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3012,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-thin-coat"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "closeup-right",
+                "box": [
+                  320,
+                  70,
+                  650,
+                  620
+                ],
+                "expression": "concerned"
+              }
+            ],
+            "description": "Same close-up on Jess as she takes in the date: the part arrives after Christmas."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/05"
+              }
+            ]
+          },
+          "elementId": "05d",
+          "sequence": 18,
+          "framing": "CU(JESS)",
+          "startFrame": 2880,
+          "durationFrames": 147,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/jess-after-christmas"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/ben-home-for-christmas"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:ben-home-for-christmas"
+      }
+    ],
+    "description": "Ben wipes his hands. Not smiling yet.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-05"
+          }
+        ]
+      }
+    ],
+    "name": "ben-home-for-christmas",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium close-up of {BEN} in a small auto repair garage, wiping grease off his hands with a red shop rag, looking at someone off camera, dry and not smiling yet, space heater glow on one side of his face",
+          "castBindings": {
+            "BEN": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/ben"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3013,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:ben-wiping-hands"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "closeup-left",
+                "box": [
+                  320,
+                  70,
+                  650,
+                  620
+                ],
+                "expression": "amused"
+              },
+              {
+                "prop": "rag",
+                "box": [
+                  570,
+                  490,
+                  150,
+                  170
+                ]
+              }
+            ],
+            "description": "Close on Ben at the bench, wiping his hands on a shop rag, dry, not smiling yet."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/05"
+              }
+            ]
+          },
+          "elementId": "05f",
+          "sequence": 19,
+          "framing": "MCU(BEN)",
+          "startFrame": 3027,
+          "durationFrames": 99,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/ben-home-for-christmas"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-recognizes-ben"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:Jess recognizes Ben"
+      }
+    ],
+    "description": "Jess, in a city coat too thin for the weather.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-05"
+          }
+        ]
+      }
+    ],
+    "name": "Jess recognizes Ben",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium close-up of {JESS} standing in the open doorway of a cold small-town auto garage, snow outside behind her, arms crossed against the cold in a coat too thin for the weather, impatient and trying to look in charge",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3012,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-thin-coat"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "closeup-right",
+                "box": [
+                  320,
+                  70,
+                  650,
+                  620
+                ],
+                "expression": "concerned"
+              }
+            ],
+            "description": "Close on Jess in the garage doorway as it lands: she knows him."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/05"
+              }
+            ]
+          },
+          "elementId": "05d",
+          "sequence": 20,
+          "framing": "CU(JESS)",
+          "startFrame": 3126,
+          "durationFrames": 69,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/jess-recognizes-ben"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/ben-remembers-the-parade"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:Ben remembers the parade"
+      }
+    ],
+    "description": "Ben wipes his hands. Not smiling yet.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-05"
+          }
+        ]
+      }
+    ],
+    "name": "Ben remembers the parade",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium close-up of {BEN} in a small auto repair garage, wiping grease off his hands with a red shop rag, looking at someone off camera, dry and not smiling yet, space heater glow on one side of his face",
+          "castBindings": {
+            "BEN": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/ben"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3013,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:ben-wiping-hands"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "closeup-left",
+                "box": [
+                  320,
+                  70,
+                  650,
+                  620
+                ],
+                "expression": "amused"
+              },
+              {
+                "prop": "rag",
+                "box": [
+                  570,
+                  490,
+                  150,
+                  170
+                ]
+              }
+            ],
+            "description": "Close on Ben, dry, rag in hand: she borrowed his truck for the homecoming parade."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/05"
+              }
+            ]
+          },
+          "elementId": "05f",
+          "sequence": 21,
+          "framing": "MCU(BEN)",
+          "startFrame": 3195,
+          "durationFrames": 142,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/ben-remembers-the-parade"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-remembers"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:Jess remembers"
+      }
+    ],
+    "description": "Jess, in a city coat too thin for the weather.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-05"
+          }
+        ]
+      }
+    ],
+    "name": "Jess remembers",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium close-up of {JESS} standing in the open doorway of a cold small-town auto garage, snow outside behind her, arms crossed against the cold in a coat too thin for the weather, impatient and trying to look in charge",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3012,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-thin-coat"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "closeup-right",
+                "box": [
+                  320,
+                  70,
+                  650,
+                  620
+                ],
+                "expression": "concerned"
+              }
+            ],
+            "description": "Close on Jess remembering the parade, the cold forgotten for a second."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/05"
+              }
+            ]
+          },
+          "elementId": "05d",
+          "sequence": 22,
+          "framing": "CU(JESS)",
+          "startFrame": 3337,
+          "durationFrames": 98,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/jess-remembers"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/bag-on-bed"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:bag-on-bed"
+      }
+    ],
+    "description": "The roller bag back on Jess's childhood bed, under a high-school pennant.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-06"
+          }
+        ]
+      }
+    ],
+    "name": "bag-on-bed",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium shot of a modern black roller suitcase lying on a narrow childhood bed with a quilted bedspread, a faded high-school pennant on the wallpapered wall above it, small-town bedroom, a little absurd, soft lamp light",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3015,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:bag-on-bed"
+          },
+          "storyboard": {
+            "backdrop": "bedroom",
+            "layers": [
+              {
+                "prop": "suitcase",
+                "box": [
+                  700,
+                  360,
+                  300,
+                  300
+                ]
+              }
+            ],
+            "description": "The roller bag back on Jess's childhood bed, under the high-school pennant. Hold it: it is the act's button."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/06"
+              }
+            ]
+          },
+          "elementId": "06g",
+          "sequence": 23,
+          "framing": "MS",
+          "startFrame": 3435,
+          "durationFrames": 30,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/6f3e132791d6d578"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/doorway-1"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:doorway-1"
+      }
+    ],
+    "description": "The same garage doorway three times. Her coat changes, the snow deepens, one coffee becomes two.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-07"
+          }
+        ]
+      }
+    ],
+    "name": "doorway-1",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "A later garage check-in. Jess stands on the left facing Ben on the right. Ben wears a blue mechanic shirt marked BEN. Both are grounded on the garage floor; no floating coffees or tray. The framing stays identical through the exchange.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3016,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:doorway-1"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "description": "A later garage check-in. Jess stands on the left facing Ben on the right. Ben wears a blue mechanic shirt marked BEN. Both are grounded on the garage floor; no floating coffees or tray. The framing stays identical through the exchange.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "standing-right",
+                "expression": "concerned",
+                "box": [
+                  130,
+                  145,
+                  410,
+                  610
+                ]
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "standing-left",
+                "expression": "neutral",
+                "box": [
+                  650,
+                  145,
+                  410,
+                  610
+                ],
+                "appearance": {
+                  "uniform": "mechanic",
+                  "namePatch": "BEN",
+                  "clothing": "#567c94"
+                }
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/07"
+              }
+            ]
+          },
+          "elementId": "07a",
+          "sequence": 24,
+          "framing": "MS(JESS)",
+          "startFrame": 3465,
+          "durationFrames": 30,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/d235af14453f60e5"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/doorway-2"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:doorway-2"
+      }
+    ],
+    "description": "The same garage doorway three times. Her coat changes, the snow deepens, one coffee becomes two.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-07"
+          }
+        ]
+      }
+    ],
+    "name": "doorway-2",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "A later garage check-in. Jess stands on the left facing Ben on the right. Ben wears a blue mechanic shirt marked BEN. Both are grounded on the garage floor; no floating coffees or tray. The framing stays identical through the exchange.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3016,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:doorway-2"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "description": "A later garage check-in. Jess stands on the left facing Ben on the right. Ben wears a blue mechanic shirt marked BEN. Both are grounded on the garage floor; no floating coffees or tray. The framing stays identical through the exchange.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "standing-right",
+                "expression": "concerned",
+                "box": [
+                  130,
+                  145,
+                  410,
+                  610
+                ]
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "standing-left",
+                "expression": "neutral",
+                "box": [
+                  650,
+                  145,
+                  410,
+                  610
+                ],
+                "appearance": {
+                  "uniform": "mechanic",
+                  "namePatch": "BEN",
+                  "clothing": "#567c94"
+                }
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/07"
+              }
+            ]
+          },
+          "elementId": "07a",
+          "sequence": 25,
+          "framing": "MS(JESS)",
+          "startFrame": 3495,
+          "durationFrames": 44,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/e56f00ce2780e573"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/doorway-3"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:doorway-3"
+      }
+    ],
+    "description": "The same garage doorway three times. Her coat changes, the snow deepens, one coffee becomes two.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-07"
+          }
+        ]
+      }
+    ],
+    "name": "doorway-3",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "A later garage check-in. Jess stands on the left facing Ben on the right. Ben wears a blue mechanic shirt marked BEN. Both are grounded on the garage floor; no floating coffees or tray. The framing stays identical through the exchange.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3016,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:doorway-3"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "description": "A later garage check-in. Jess stands on the left facing Ben on the right. Ben wears a blue mechanic shirt marked BEN. Both are grounded on the garage floor; no floating coffees or tray. The framing stays identical through the exchange.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "standing-right",
+                "expression": "concerned",
+                "box": [
+                  130,
+                  145,
+                  410,
+                  610
+                ]
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "standing-left",
+                "expression": "neutral",
+                "box": [
+                  650,
+                  145,
+                  410,
+                  610
+                ],
+                "appearance": {
+                  "uniform": "mechanic",
+                  "namePatch": "BEN",
+                  "clothing": "#567c94"
+                }
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/07"
+              }
+            ]
+          },
+          "elementId": "07a",
+          "sequence": 26,
+          "framing": "MS(JESS)",
+          "startFrame": 3539,
+          "durationFrames": 57,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/7b2c808e7a6645a4"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/truck-rear-window"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:truck-rear-window"
+      }
+    ],
+    "description": "Ben's truck faces a wide field and the low sun. Two silhouettes, a bench seat of space between them.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-08"
+          }
+        ]
+      }
+    ],
+    "name": "truck-rear-window",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Sunset reconciliation beat 1. Fixed camera and background; only jess moves gently toward the other. They face the sunset at Quittie Creek Nature Park, Jess on the left, Ben on the right. A stylized Annville streamside setting: Quittapahilla Creek, snowy trail, bare trees, park sign and bench. The landscape stays fixed. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3019,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:truck-rear-window"
+          },
+          "storyboard": {
+            "backdrop": "quittie-sunset",
+            "description": "Sunset reconciliation beat 1. Fixed camera and background; only jess moves gently toward the other. They face the sunset at Quittie Creek Nature Park, Jess on the left, Ben on the right. A stylized Annville streamside setting: Quittapahilla Creek, snowy trail, bare trees, park sign and bench. The landscape stays fixed. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  550,
+                  170,
+                  360,
+                  550
+                ],
+                "expression": "neutral"
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  295,
+                  170,
+                  360,
+                  550
+                ],
+                "expression": "neutral",
+                "entrance": {
+                  "fromX": 250,
+                  "frames": 149
+                }
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/08"
+              }
+            ]
+          },
+          "elementId": "08a",
+          "sequence": 27,
+          "framing": "TWO(BEN,JESS,size=MS)",
+          "startFrame": 4286,
+          "durationFrames": 150,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/90a89ff59b12022e"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-profile-sunset"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:jess-profile-sunset"
+      }
+    ],
+    "description": "Jess in profile, lit orange. A few flakes drift.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-08"
+          }
+        ]
+      }
+    ],
+    "name": "jess-profile-sunset",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Sunset reconciliation beat 2. Fixed camera and background; only ben moves gently toward the other. They face the sunset at Quittie Creek Nature Park, Jess on the left, Ben on the right. A stylized Annville streamside setting: Quittapahilla Creek, snowy trail, bare trees, park sign and bench. The landscape stays fixed. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3020,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-profile-sunset"
+          },
+          "storyboard": {
+            "backdrop": "quittie-sunset",
+            "description": "Sunset reconciliation beat 2. Fixed camera and background; only ben moves gently toward the other. They face the sunset at Quittie Creek Nature Park, Jess on the left, Ben on the right. A stylized Annville streamside setting: Quittapahilla Creek, snowy trail, bare trees, park sign and bench. The landscape stays fixed. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  295,
+                  170,
+                  360,
+                  550
+                ],
+                "expression": "neutral"
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  505,
+                  170,
+                  360,
+                  550
+                ],
+                "expression": "neutral",
+                "entrance": {
+                  "fromX": 550,
+                  "frames": 149
+                }
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/08"
+              }
+            ]
+          },
+          "elementId": "08b",
+          "sequence": 28,
+          "framing": "CU(JESS)",
+          "startFrame": 4436,
+          "durationFrames": 150,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/ae98478fab7e2185"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/phone-tyler"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:phone-tyler"
+      }
+    ],
+    "description": "Her phone lights up on the dash: WORK. It buzzes. Her hand turns it face-down. The buzzing stops.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-08"
+          }
+        ]
+      }
+    ],
+    "name": "phone-tyler",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Sunset reconciliation beat 3. Fixed camera and background; only jess moves gently toward the other. They face the sunset at Quittie Creek Nature Park, Jess on the left, Ben on the right. A stylized Annville streamside setting: Quittapahilla Creek, snowy trail, bare trees, park sign and bench. The landscape stays fixed. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3021,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:phone-tyler"
+          },
+          "storyboard": {
+            "backdrop": "quittie-sunset",
+            "description": "Sunset reconciliation beat 3. Fixed camera and background; only jess moves gently toward the other. They face the sunset at Quittie Creek Nature Park, Jess on the left, Ben on the right. A stylized Annville streamside setting: Quittapahilla Creek, snowy trail, bare trees, park sign and bench. The landscape stays fixed. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  505,
+                  170,
+                  360,
+                  550
+                ],
+                "expression": "neutral"
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  340,
+                  170,
+                  360,
+                  550
+                ],
+                "expression": "neutral",
+                "entrance": {
+                  "fromX": 295,
+                  "frames": 179
+                }
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/08"
+              }
+            ]
+          },
+          "elementId": "08d",
+          "sequence": 29,
+          "framing": "INSERT(phone)",
+          "startFrame": 4586,
+          "durationFrames": 180,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/93a8cea1907c51ba"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-coffee-tray"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:jess-coffee-tray"
+      }
+    ],
+    "description": "Jess in the office doorway with a cardboard tray of two coffees.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-09"
+          }
+        ]
+      }
+    ],
+    "name": "jess-coffee-tray",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Over Ray’s shoulder toward Ben. Both in matching blue mechanic shirts, BEN visible on his chest. Ben is moody and defensive; Ray listens passively. Jess has not entered.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3022,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-coffee-tray"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "description": "Over Ray’s shoulder toward Ben. Both in matching blue mechanic shirts, BEN visible on his chest. Ben is moody and defensive; Ray listens passively. Jess has not entered.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "standing-left",
+                "box": [
+                  650,
+                  110,
+                  440,
+                  650
+                ],
+                "expression": "skeptical",
+                "appearance": {
+                  "uniform": "mechanic",
+                  "namePatch": "BEN",
+                  "clothing": "#567c94"
+                }
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/uncle"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  -310,
+                  65,
+                  950,
+                  1400
+                ],
+                "expression": "neutral",
+                "appearance": {
+                  "uniform": "mechanic",
+                  "namePatch": "RAY",
+                  "clothing": "#567c94"
+                }
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/09"
+              }
+            ]
+          },
+          "elementId": "09a",
+          "sequence": 30,
+          "framing": "MS(JESS)",
+          "startFrame": 3596,
+          "durationFrames": 210,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/66bb9a3bd4615e90"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-tray-crunch"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:jess-tray-crunch"
+      }
+    ],
+    "description": "The cardboard tray crunches in her hand.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-09"
+          }
+        ]
+      }
+    ],
+    "name": "jess-tray-crunch",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Garage wide: passive Ray at the far right, Ben center-right, Jess enters from the left only after overhearing his remark. Her hurt interrupts their conversation. Name patches identify both mechanics.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3023,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-tray-crunch"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "description": "Garage wide: passive Ray at the far right, Ben center-right, Jess enters from the left only after overhearing his remark. Her hurt interrupts their conversation. Name patches identify both mechanics.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/uncle"
+                    }
+                  ]
+                },
+                "pose": "standing-left",
+                "box": [
+                  900,
+                  165,
+                  340,
+                  560
+                ],
+                "expression": "neutral",
+                "appearance": {
+                  "uniform": "mechanic",
+                  "namePatch": "RAY",
+                  "clothing": "#567c94"
+                }
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "standing-left",
+                "box": [
+                  580,
+                  145,
+                  410,
+                  610
+                ],
+                "expression": "skeptical",
+                "appearance": {
+                  "uniform": "mechanic",
+                  "namePatch": "BEN",
+                  "clothing": "#567c94"
+                }
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "standing-right",
+                "box": [
+                  100,
+                  145,
+                  410,
+                  610
+                ],
+                "expression": "concerned",
+                "entrance": {
+                  "fromX": -350,
+                  "frames": 65
+                }
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/09"
+              }
+            ]
+          },
+          "elementId": "09c",
+          "sequence": 31,
+          "framing": "CU(JESS)",
+          "startFrame": 3806,
+          "durationFrames": 270,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/02b53a51b213acaa"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/ben-caught"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:ben-caught"
+      }
+    ],
+    "description": "Ben turns around, caught.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-09"
+          }
+        ]
+      }
+    ],
+    "name": "ben-caught",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Over Jess’s shoulder toward Ben. Ben looks hurt and admits he thought there was no room for him. Ray has stepped out of the conversation. Hold the distance between them.",
+          "castBindings": {
+            "BEN": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/ben"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3024,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:ben-caught"
+          },
+          "storyboard": {
+            "backdrop": "garage",
+            "description": "Over Jess’s shoulder toward Ben. Ben looks hurt and admits he thought there was no room for him. Ray has stepped out of the conversation. Hold the distance between them.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "standing-left",
+                "box": [
+                  650,
+                  110,
+                  440,
+                  650
+                ],
+                "expression": "concerned",
+                "appearance": {
+                  "uniform": "mechanic",
+                  "namePatch": "BEN",
+                  "clothing": "#567c94"
+                }
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  -310,
+                  65,
+                  950,
+                  1400
+                ],
+                "expression": "neutral"
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/09"
+              }
+            ]
+          },
+          "elementId": "09e",
+          "sequence": 32,
+          "framing": "MCU(BEN)",
+          "startFrame": 4076,
+          "durationFrames": 210,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/f86cb01d552ef9e1"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/square-crowd"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:square-crowd"
+      }
+    ],
+    "description": "Crowd, breath steam, kids on shoulders. The tree is still dark.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-10"
+          }
+        ]
+      }
+    ],
+    "name": "square-crowd",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "New Year’s Eve in Annville, later that night. Jess and Ben together beneath string lights; neighbors gather around them. No Christmas tree-lighting announcement. The midnight fireworks have not started yet. No Christmas tree. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3025,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:square-crowd"
+          },
+          "storyboard": {
+            "backdrop": "quittie-night",
+            "description": "New Year’s Eve in Annville, later that night. Jess and Ben together beneath string lights; neighbors gather around them. No Christmas tree-lighting announcement. The midnight fireworks have not started yet. No Christmas tree. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/carol"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  100,
+                  300,
+                  220,
+                  390
+                ],
+                "expression": "neutral"
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/uncle"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  950,
+                  300,
+                  220,
+                  390
+                ],
+                "expression": "neutral"
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  390,
+                  210,
+                  270,
+                  480
+                ],
+                "expression": "neutral"
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  620,
+                  210,
+                  270,
+                  480
+                ],
+                "expression": "neutral"
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/10"
+              }
+            ]
+          },
+          "elementId": "10a",
+          "sequence": 33,
+          "framing": "ELS",
+          "startFrame": 4766,
+          "durationFrames": 90,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/f475321012dced89"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/jess-in-crowd"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:jess-in-crowd"
+      }
+    ],
+    "description": "Jess alone in the crowd, scanning.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-10"
+          }
+        ]
+      }
+    ],
+    "name": "jess-in-crowd",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "Jess and Ben face the night sky together as Annville counts down to midnight. Rear two-shot, no lonely search or empty truck. The midnight fireworks have not started yet. No Christmas tree. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+          "castBindings": {
+            "JESS": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/jess"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3026,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:jess-in-crowd"
+          },
+          "storyboard": {
+            "backdrop": "quittie-night",
+            "description": "Jess and Ben face the night sky together as Annville counts down to midnight. Rear two-shot, no lonely search or empty truck. The midnight fireworks have not started yet. No Christmas tree. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  390,
+                  180,
+                  300,
+                  520
+                ],
+                "expression": "neutral"
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "back",
+                "box": [
+                  610,
+                  180,
+                  300,
+                  520
+                ],
+                "expression": "neutral"
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/10"
+              }
+            ]
+          },
+          "elementId": "10b",
+          "sequence": 34,
+          "framing": "MS(JESS)",
+          "startFrame": 4856,
+          "durationFrames": 150,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/4c7687adabc1d1d3"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/truck-empty"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:truck-empty"
+      }
+    ],
+    "description": "Ben's truck parked at the edge of the square, empty.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-10"
+          }
+        ]
+      }
+    ],
+    "name": "truck-empty",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "The final rear two-shot: Jess left and Ben right, visibly holding hands at a shared anchor while fireworks light the Quittapahilla Creek. Hold eight seconds, fading over the last two seconds. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3027,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:truck-empty"
+          },
+          "storyboard": {
+            "backdrop": "quittie-fireworks",
+            "description": "The final rear two-shot: Jess left and Ben right, visibly holding hands at a shared anchor while fireworks light the Quittapahilla Creek. Hold eight seconds, fading over the last two seconds. A richly layered, stylized Quittapahilla Creek setting: wooded banks, water reflections, snowy streamside trail, bench and clear park sign. Camera and scenery remain fixed.",
+            "layers": [
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/jess"
+                    }
+                  ]
+                },
+                "pose": "holding-hands-back-left",
+                "box": [
+                  390,
+                  170,
+                  250,
+                  550
+                ],
+                "expression": "neutral"
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/ben"
+                    }
+                  ]
+                },
+                "pose": "holding-hands-back-right",
+                "box": [
+                  640,
+                  170,
+                  250,
+                  550
+                ],
+                "expression": "neutral"
+              }
+            ]
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/10"
+              }
+            ]
+          },
+          "elementId": "10c",
+          "sequence": 35,
+          "framing": "LS",
+          "startFrame": 5006,
+          "durationFrames": 240,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/7a94590e453f1298"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/field-last-light"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:field-last-light"
+      }
+    ],
+    "description": "A field at the last edge of sunset, the horizon low in the frame.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-12"
+          }
+        ]
+      }
+    ],
+    "name": "field-last-light",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "extreme long shot of a wide snowy Pennsylvania farm field at the last edge of sunset, horizon very low in the frame, a huge pale violet sky, a distant line of bare trees and a single farmhouse light, still and quiet",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3028,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:field-last-light"
+          },
+          "storyboard": {
+            "backdrop": "field",
+            "layers": [],
+            "description": "extreme long shot of a wide snowy Pennsylvania farm field at the last edge of sunset, horizon very low in the frame, a huge pale violet sky, a distant line of bare trees and a single farmhouse light, still and quiet",
+            "provisional": true
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/12"
+              }
+            ]
+          },
+          "elementId": "12a",
+          "sequence": 36,
+          "framing": "ELS",
+          "startFrame": 3666,
+          "durationFrames": 90,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/d0860fa53260d712"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/carol-pie-phone"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:carol-pie-phone"
+      }
+    ],
+    "description": "Carol in the recliner, the landline cord around one finger, eating pie straight from the tin.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-13"
+          }
+        ]
+      }
+    ],
+    "name": "carol-pie-phone",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "hold",
+          "promptTemplate": "medium shot of {CAROL} in a recliner in a cozy living room, a beige corded landline phone at her ear with the cord twisted around one finger, eating pie with a fork straight from the aluminum pie tin, amused knowing look, walking boot propped up",
+          "castBindings": {
+            "CAROL": {
+              "identifier": [
+                {
+                  "identifierScope": "rph:christmas-facing-west",
+                  "identifierValue": "character/carol"
+                }
+              ]
+            }
+          },
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3029,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:carol-pie-phone"
+          },
+          "storyboard": {
+            "backdrop": "living-room",
+            "layers": [
+              {
+                "prop": "christmas-tree",
+                "box": [
+                  920,
+                  90,
+                  330,
+                  500
+                ]
+              },
+              {
+                "prop": "chair-teal",
+                "box": [
+                  370,
+                  270,
+                  490,
+                  420
+                ]
+              },
+              {
+                "character": {
+                  "identifier": [
+                    {
+                      "identifierScope": "rph:christmas-facing-west",
+                      "identifierValue": "character/carol"
+                    }
+                  ]
+                },
+                "pose": "sitting-right",
+                "box": [
+                  380,
+                  100,
+                  470,
+                  610
+                ],
+                "expression": "amused"
+              },
+              {
+                "prop": "phone",
+                "box": [
+                  710,
+                  230,
+                  65,
+                  100
+                ]
+              },
+              {
+                "prop": "pie",
+                "box": [
+                  510,
+                  470,
+                  210,
+                  130
+                ]
+              }
+            ],
+            "description": "Carol eats pie and chats with Dot. Behind her, the once-bare tree is now full, lit and decorated: Jess has brought life and Christmas back into the house.",
+            "provisional": true
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/13"
+              }
+            ]
+          },
+          "elementId": "13a",
+          "sequence": 37,
+          "framing": "MS(CAROL)",
+          "startFrame": 3756,
+          "durationFrames": 172,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/b314c352abc5ca8c"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+    "entityType": "Asset",
+    "identifier": [
+      {
+        "identifierScope": "rph:christmas-facing-west",
+        "identifierValue": "shot/tree-bokeh"
+      },
+      {
+        "identifierScope": "slugline",
+        "identifierValue": "shot:tree-bokeh"
+      }
+    ],
+    "description": "Black blooms into warm, out-of-focus tree lights. We never see the tree or the couple.",
+    "assetFC": {
+      "functionalType": "artwork.storyboard.frame"
+    },
+    "Context": [
+      {
+        "identifier": [
+          {
+            "identifierScope": "rph:christmas-facing-west",
+            "identifierValue": "context/scene-14"
+          }
+        ]
+      }
+    ],
+    "name": "tree-bokeh",
+    "customData": [
+      {
+        "domain": "rph",
+        "namespace": "rph.shot/1",
+        "value": {
+          "motion": "pull-out/slow",
+          "promptTemplate": "extreme close-up of warm golden Christmas tree lights completely out of focus, large soft round bokeh circles on black, glowing, no tree shape visible, no people",
+          "castBindings": [],
+          "generation": {
+            "model": "z-image-turbo",
+            "seed": 3030,
+            "steps": 8
+          },
+          "extras": {
+            "legacyImageId": "img:tree-bokeh"
+          },
+          "storyboard": {
+            "backdrop": "bokeh",
+            "layers": [],
+            "description": "Black blooms into warm, out-of-focus tree lights under the credits. We never see the tree or the couple."
+          },
+          "scene": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "scene/14"
+              }
+            ]
+          },
+          "elementId": "14b",
+          "sequence": 38,
+          "framing": "ECU(lights)",
+          "startFrame": 8156,
+          "durationFrames": 1350,
+          "media": {
+            "identifier": [
+              {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "media/f92710bdecf12cdf"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

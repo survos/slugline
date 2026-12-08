@@ -81,7 +81,18 @@ final class Script
 
     public function declaration(string $kind, string $id): ?Annotation
     {
-        return $this->declarations($kind)[$id] ?? null;
+        $declarations = $this->declarations($kind);
+
+        return $declarations[$id] ?? ('char' === $kind ? $declarations[self::cueId($id)] ?? null : null);
+    }
+
+    /**
+     * The ID a cue is declared under: a note token has no spaces, so `[[def char:PA-VOLUNTEER]]` declares the
+     * cue `PA VOLUNTEER`.
+     */
+    public static function cueId(string $cue): string
+    {
+        return (string) preg_replace('/\s+/', '-', trim($cue));
     }
 
     /** @return iterable<Element> */

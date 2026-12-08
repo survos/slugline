@@ -82,7 +82,7 @@ final class Linter
             if ('voice' === $kind && !isset($asset['draft']) && !isset($asset['final'])) {
                 $problems[] = new Problem(sprintf('Voice %s needs a draft preset or a final voice.', $key));
             }
-            if ('voice' !== $kind && !isset($asset['source'])) {
+            if ('voice' !== $kind && !isset($asset['source']) && !isset($asset['actions'])) {
                 $problems[] = new Problem(sprintf('Asset %s has no source.', $key), severity: Problem::WARNING);
             }
         }
@@ -106,7 +106,7 @@ final class Linter
                 }
             }
         }
-        $results[$catalog->path ?? 'catalog'] = $problems;
+        $results[$catalog->path ?? 'catalog'] = [...$catalog->problems, ...$problems];
 
         return $results;
     }
@@ -180,10 +180,13 @@ final class Linter
                 continue;
             }
             $seen[$speaker] = true;
+            $id = Script::cueId($speaker);
             if (isset($catalog?->characters[$speaker])) {
                 $used['character'][$speaker] = true;
-            } elseif ([] !== $characters && !isset($characters[$speaker])) {
-                $problems[] = new Problem(sprintf('Speaker %s has no [[def char:%s ...]]%s.', $speaker, $speaker, null === $catalog ? '' : ' or catalog character'), $element->line, Problem::WARNING);
+            } elseif (isset($catalog?->characters[$id])) {
+                $used['character'][$id] = true;
+            } elseif ([] !== $characters && !isset($characters[$speaker]) && !isset($characters[$id])) {
+                $problems[] = new Problem(sprintf('Speaker %s has no [[def char:%s ...]]%s.', $speaker, $id, null === $catalog ? '' : ' or catalog character'), $element->line, Problem::WARNING);
             }
         }
 
@@ -293,6 +296,8 @@ final class Linter
             'ref' === $type => array_map(static fn (string $id): array => [(string) $rule['kind'], $id], ($rule['list'] ?? false) ? Annotation::split($value) : [$value]),
             'image' === $type && 1 !== preg_match('~^(https?://|/)~', $value) => [['img', $value]],
             'music' === $type => array_map(static fn (string $cue): array => ['mus', explode(':', $cue)[0]], Annotation::split($value)),
+            'sounds' === $type => array_map(static fn (string $id): array => ['sfx', $id], Annotation::split($value)),
+            'beds' === $type => array_map(static fn (string $bed): array => ['amb', explode(':', $bed)[0]], Annotation::split($value)),
             default => [],
         };
         foreach ($refs as [$kind, $id]) {

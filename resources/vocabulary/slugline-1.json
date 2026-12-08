@@ -93,6 +93,13 @@
         "radio"
       ]
     },
+    "headline": {
+      "type": "text",
+      "scope": [
+        "element"
+      ],
+      "description": "The headline printed over a clipping (img=), as printed; the film marks it before the quote."
+    },
     "id": {
       "pattern": "^\\d{2}[a-z][\\w-]*$",
       "scope": [
@@ -233,6 +240,46 @@
             "diegetic"
           ]
         },
+        "url": {
+          "type": "location"
+        },
+        "source": {
+          "type": "location"
+        },
+        "credit": {
+          "type": "text"
+        },
+        "rights": {
+          "type": "text"
+        },
+        "license": {
+          "type": "text"
+        }
+      }
+    },
+    "sfx": {
+      "description": "A sound effect used by sfx=. The quoted text describes it until a recording is cataloged.",
+      "keys": {
+        "url": {
+          "type": "location"
+        },
+        "source": {
+          "type": "location"
+        },
+        "credit": {
+          "type": "text"
+        },
+        "rights": {
+          "type": "text"
+        },
+        "license": {
+          "type": "text"
+        }
+      }
+    },
+    "amb": {
+      "description": "An ambience bed used by amb=. The quoted text describes it until a recording is cataloged.",
+      "keys": {
         "url": {
           "type": "location"
         },
@@ -488,6 +535,13 @@
     "otioMotionNote": "Positions are absolute percentages of the frame (50 is centered), as survos/otio-bundle expects; omitted positions default to 50."
   },
   "catalogKinds": {
+    "sfx": [
+      "sfx"
+    ],
+    "amb": [
+      "audio",
+      "sfx"
+    ],
     "img": [
       "image",
       "page"

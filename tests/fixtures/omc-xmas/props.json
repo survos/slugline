@@ -1,0 +1,376 @@
+[
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/phone"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:phone"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Smartphone; work call on dashboard, turned face-down.",
+        "name": "Jess’s phone"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/laptop"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:laptop"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Office laptop, screen glow.",
+        "name": "Laptop"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/snowman"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:snowman"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Half-deflated in the snowy yard.",
+        "name": "Inflatable snowman"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/ladder"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:ladder"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Fallen aluminum ladder.",
+        "name": "Ladder"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/recliner"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:recliner"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Living-room recliner supporting Carol and her injured ankle.",
+        "name": "Carol’s recliner"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/walking-boot"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:walking-boot"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Carol's white leg cast, propped on a footstool when she welcomes Jess home.",
+        "name": "White leg cast"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/casseroles"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:casseroles"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Foil-covered dishes brought by neighbors.",
+        "name": "Casserole dishes"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/tv"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:tv"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Glowing off-screen; low indistinct sound.",
+        "name": "Television"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/sedan"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:sedan"
+            }
+        ],
+        "narrativeType": "narrativeVehicle",
+        "description": "White electric sedan; low battery leads to a charging stop. Rear suspension damaged in the snowplow collision.",
+        "name": "Jess’s electric sedan"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/plow-truck"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:plow-truck"
+            }
+        ],
+        "narrativeType": "narrativeVehicle",
+        "description": "Old pickup with yellow steel plow blade.",
+        "name": "Plow truck"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/coffee"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:coffee"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Paper cups; one becomes two during the doorway montage.",
+        "name": "Coffee cups"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/heater"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:heater"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Orange glowing heater in the garage.",
+        "name": "Space heater"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/radio"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:radio"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Radio on a garage shelf.",
+        "name": "Shop radio"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/creeper"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:creeper"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Rolls out from under the car.",
+        "name": "Mechanic’s creeper"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/rag"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:rag"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Red rag used by Ben to wipe his hands.",
+        "name": "Shop rag"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/sensor"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:sensor"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Collision-damaged suspension arm shown by Ben; replacement arrives December 26.",
+        "name": "Bent rear suspension arm"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/suitcase"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:suitcase"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Black suitcase, later on Jess’s childhood bed.",
+        "name": "Roller suitcase"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/ben-truck"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:ben-truck"
+            }
+        ],
+        "narrativeType": "narrativeVehicle",
+        "description": "Bench seat; dashboard; parked facing sunset, later empty at the square.",
+        "name": "Ben’s pickup"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/coffee-tray"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:coffee-tray"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Cardboard tray with two coffees, crushed in Jess’s hand.",
+        "name": "Coffee tray"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/landline"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:landline"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Garage office phone; Carol also uses a corded house phone.",
+        "name": "Landline phone"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/tree"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:tree"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Initially dark; later lights appear as warm bokeh.",
+        "name": "Town Christmas tree"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeObject",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "prop/pie"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "prop:pie"
+            }
+        ],
+        "narrativeType": "narrativeProp",
+        "description": "Carol eats pie directly from the tin.",
+        "name": "Pie tin"
+    }
+]

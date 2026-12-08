@@ -1,0 +1,556 @@
+[
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "Character",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "character/jess"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "char:JESS"
+            }
+        ],
+        "characterName": {
+            "scriptName": "JESS"
+        },
+        "profile": {
+            "physicalCharacteristics": {
+                "species": "Human",
+                "hairColor": "Dark brown",
+                "hairLength": "Long, worn in a loose updo",
+                "eyeColor": "Brown"
+            },
+            "background": [
+                {
+                    "title": "Character brief",
+                    "text": "Raised in Annville; now building a career in New York. Capable, funny and overcommitted. She mistakes being constantly needed for belonging. Returning for Carol reveals how much she misses being known without having to perform. Her impatience should expose worry, not contempt for the town."
+                }
+            ],
+            "gender": {
+                "gender": "female"
+            }
+        },
+        "description": "Raised in Annville; now building a career in New York. Capable, funny and overcommitted. She mistakes being constantly needed for belonging. Returning for Carol reveals how much she misses being known without having to perform. Her impatience should expose worry, not contempt for the town.",
+        "name": "JESS",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.character/1",
+                "value": {
+                    "voice": {
+                        "voice": "Samantha",
+                        "color": "#b35a41",
+                        "description": "A bright, warm American woman of 28. Mid register, clear consonants, lightly breathy at the ends of hurried phrases. New York working pace without an exaggerated city accent; a trace of central Pennsylvania ease returns with family. Speeds up when defensive, slows and softens when sincere. Conversational and appealing, never a permanently sarcastic scold.",
+                        "voicestudio": {
+                            "model": "omnivoice",
+                            "voice": "default",
+                            "design": "female, young adult, moderate pitch, american accent",
+                            "seed": 1201,
+                            "instructions": "Keep a youthful adult female identity, warm mid register and clear natural American diction. Consistent timbre across lines; let delivery direction change emotion, not apparent age or speaker."
+                        },
+                        "identityStatus": "reference-not-selected",
+                        "referenceAsset": null,
+                        "openai": {
+                            "model": "gpt-4o-mini-tts",
+                            "voice": "marin"
+                        },
+                        "castingStatus": "paid-candidate-pass",
+                        "candidateJob": "fsn1:xmas-r131"
+                    },
+                    "visualDescription": "Jess, 28: an appealing romantic-comedy lead with warm brown eyes, rosy cheeks, a soft oval face, and chestnut hair in a loose updo with face-framing wisps. A tailored camel coat and Christmas-red knitted scarf suggest New York polish; her easy, slightly shy smile reveals the small-town girl underneath. Frustration reads as flustered or vulnerable, never a permanent scowl.",
+                    "extras": {
+                        "source": "data/cast/christmas-facing-west.json"
+                    },
+                    "appearance": {
+                        "skin": "#e2b99a",
+                        "hair": "#594038",
+                        "clothing": "#bd956f",
+                        "faceShape": "oval",
+                        "glasses": false,
+                        "provisional": true,
+                        "faceStyle": "soft",
+                        "hairStyle": "loose-updo",
+                        "scarf": "#b84949"
+                    },
+                    "age": 28,
+                    "gender": "female",
+                    "biography": "Raised in Annville; now building a career in New York. Capable, funny and overcommitted. She mistakes being constantly needed for belonging. Returning for Carol reveals how much she misses being known without having to perform. Her impatience should expose worry, not contempt for the town.",
+                    "relationships": {
+                        "carol": "Mother; loves her deeply, worries, and slips into their old daughter/mother rhythms.",
+                        "ben": "High-school acquaintance rediscovered as a confident adult; attraction grows through attention and ordinary kindness.",
+                        "alex": "A man she is casually seeing in NYC, not an established boyfriend. She has promised to return for his New Year’s Eve party."
+                    },
+                    "outfits": [
+                        {
+                            "id": "winter-arrival",
+                            "description": "Tailored camel coat, red knitted scarf, practical winter shoes; chestnut loose updo with face-framing strands."
+                        },
+                        {
+                            "id": "christmas-at-home",
+                            "description": "Soft cream sweater and dark jeans; relaxed version of the same woman. Planned costume, not yet rendered."
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "Character",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "character/ben"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "char:BEN"
+            }
+        ],
+        "characterName": {
+            "scriptName": "BEN"
+        },
+        "profile": {
+            "physicalCharacteristics": {
+                "species": "Human",
+                "hairColor": "Brown",
+                "hairLength": "Short, tousled curls"
+            },
+            "background": [
+                {
+                    "title": "Character brief",
+                    "text": "An Annville mechanic with practical competence and an easy, dry sense of humor. More self-assured than the boy Jess remembers. Listens before speaking and helps without making a performance of it. His vulnerability is expecting Jess to leave, not social awkwardness."
+                }
+            ],
+            "gender": {
+                "gender": "male"
+            }
+        },
+        "description": "An Annville mechanic with practical competence and an easy, dry sense of humor. More self-assured than the boy Jess remembers. Listens before speaking and helps without making a performance of it. His vulnerability is expecting Jess to leave, not social awkwardness.",
+        "name": "BEN",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.character/1",
+                "value": {
+                    "voice": {
+                        "voice": "Alex",
+                        "color": "#527c96",
+                        "description": "A man of 30 with a warm low-to-mid baritone, lightly textured rather than gravelly. Relaxed American accent with understated central Pennsylvania coloring. Unhurried, grounded, quietly amused. Teasing lands with a small smile, never a nerdy punchline or a parental lecture.",
+                        "voicestudio": {
+                            "model": "omnivoice",
+                            "voice": "default",
+                            "design": "male, young adult, low pitch, american accent",
+                            "seed": 1202,
+                            "instructions": "Maintain a young adult male warm baritone, natural American speech and relaxed pace. Grounded confidence, small dry smiles; no exaggerated bass or elderly gravel."
+                        },
+                        "identityStatus": "reference-not-selected",
+                        "referenceAsset": null,
+                        "openai": {
+                            "model": "gpt-4o-mini-tts",
+                            "voice": "cedar"
+                        },
+                        "castingStatus": "paid-candidate-pass",
+                        "candidateJob": "fsn1:xmas-r131"
+                    },
+                    "visualDescription": "Ben, 30: an attractive, grounded romantic lead with warm hazel-brown eyes, a small natural nose, a defined but relaxed jaw, light stubble and tousled brown curls. His expressions can be guarded or hurt without a permanent scowl. Mechanic workwear with a BEN name patch in garage scenes; easy, unshowy confidence.",
+                    "extras": {
+                        "source": "data/cast/christmas-facing-west.json"
+                    },
+                    "appearance": {
+                        "skin": "#bc8f6f",
+                        "hair": "#574438",
+                        "clothing": "#567c94",
+                        "faceShape": "oval",
+                        "glasses": false,
+                        "provisional": true,
+                        "faceStyle": "natural",
+                        "hairStyle": "tousled"
+                    },
+                    "age": 30,
+                    "gender": "male",
+                    "biography": "An Annville mechanic with practical competence and an easy, dry sense of humor. More self-assured than the boy Jess remembers. Listens before speaking and helps without making a performance of it. His vulnerability is expecting Jess to leave, not social awkwardness.",
+                    "relationships": {
+                        "jess": "Knew her in high school; lends practical help and gradually lets her see his affection.",
+                        "uncle": "Older family member and confidant at the shop."
+                    },
+                    "outfits": [
+                        {
+                            "id": "garage",
+                            "description": "Blue denim work shirt, sleeves rolled, dark work trousers and boots; shop rag, modest grease marks, short tousled curls and stubble."
+                        },
+                        {
+                            "id": "evening",
+                            "description": "Dark winter jacket over a simple knit; practical and quietly attractive. Planned costume."
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "Character",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "character/carol"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "char:CAROL"
+            }
+        ],
+        "characterName": {
+            "scriptName": "CAROL"
+        },
+        "profile": {
+            "physicalCharacteristics": {
+                "species": "Human",
+                "hairColor": "Silver-blonde",
+                "hairLength": "Short bob"
+            },
+            "background": [
+                {
+                    "title": "Character brief",
+                    "text": "Jess’s mother, rooted in Annville. Warm and independent, with a deadpan ability to make alarming news sound ordinary. She wants her daughter home but does not guilt her into staying. A small ankle fracture and white cast limit her movement; they do not make her frail."
+                }
+            ],
+            "gender": {
+                "gender": "female"
+            }
+        },
+        "description": "Jess’s mother, rooted in Annville. Warm and independent, with a deadpan ability to make alarming news sound ordinary. She wants her daughter home but does not guilt her into staying. A small ankle fracture and white cast limit her movement; they do not make her frail.",
+        "name": "CAROL",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.character/1",
+                "value": {
+                    "voice": {
+                        "voice": "Victoria",
+                        "color": "#8a6d3b",
+                        "description": "A woman of 58 with a rounded, warm middle register, gentle chest resonance and a hint of dry texture. Clear American diction, unhurried phrasing and understated central Pennsylvania cadence. Affectionate and matter-of-fact, not breathless, tremulous or elderly. Humor is in the calm understatement.",
+                        "voicestudio": {
+                            "model": "omnivoice",
+                            "voice": "default",
+                            "design": "female, middle-aged, moderate pitch, american accent",
+                            "seed": 1203,
+                            "instructions": "Consistent mature female voice, age about 58, warm middle register and steady breath. Unhurried natural American conversation. Never a frail elderly voice; retain the same timbre for greetings and reassurance."
+                        },
+                        "identityStatus": "reference-not-selected",
+                        "referenceAsset": null,
+                        "openai": {
+                            "model": "gpt-4o-mini-tts",
+                            "voice": "sage"
+                        },
+                        "castingStatus": "paid-candidate-pass",
+                        "candidateJob": "fsn1:xmas-r131"
+                    },
+                    "visualDescription": "Carol, 58: silver-blonde bob, round reading glasses, warm face and red cardigan. Seated comfortably in a teal recliner with a white ankle/lower-leg cast supported on a footstool. Alert and cheerful. Cast is a temporary story condition, not part of every pose.",
+                    "extras": {
+                        "source": "data/cast/christmas-facing-west.json"
+                    },
+                    "appearance": {
+                        "skin": "#e1b99a",
+                        "hair": "#b7b1a5",
+                        "clothing": "#9b646f",
+                        "faceShape": "round",
+                        "glasses": true,
+                        "provisional": true
+                    },
+                    "age": 58,
+                    "gender": "female",
+                    "biography": "Jess’s mother, rooted in Annville. Warm and independent, with a deadpan ability to make alarming news sound ordinary. She wants her daughter home but does not guilt her into staying. A small ankle fracture and white cast limit her movement; they do not make her frail.",
+                    "relationships": {
+                        "jess": "Daughter; delighted by her presence and attentive to what she leaves unsaid.",
+                        "dot": "Local friend and phone confidante."
+                    },
+                    "outfits": [
+                        {
+                            "id": "home",
+                            "description": "Red cardigan over a light blouse, comfortable trousers. White lower-leg cast during the injury scenes."
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "Character",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "character/dot"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "char:DOT"
+            }
+        ],
+        "characterName": {
+            "scriptName": "DOT"
+        },
+        "profile": {
+            "physicalCharacteristics": {
+                "species": "Human"
+            },
+            "background": [
+                {
+                    "title": "Character brief",
+                    "text": "An observant Annville local who has seen enough winters and romantic disasters to be difficult to surprise. Economical with words, dry rather than cruel, loyal to Carol. A distinct person, not a generic eccentric-old-lady gag."
+                }
+            ],
+            "gender": {
+                "gender": "female"
+            }
+        },
+        "description": "An observant Annville local who has seen enough winters and romantic disasters to be difficult to surprise. Economical with words, dry rather than cruel, loyal to Carol. A distinct person, not a generic eccentric-old-lady gag.",
+        "name": "DOT",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.character/1",
+                "value": {
+                    "voice": {
+                        "voice": "Kathy",
+                        "color": "#c26a1b",
+                        "description": "Woman of 75, low female register with a lightly weathered, husky edge. Steady breath and crisp consonants. Plain central Pennsylvania American delivery, economical pauses and bone-dry humor. Age is texture, not a quavering caricature.",
+                        "voicestudio": {
+                            "model": "omnivoice",
+                            "voice": "default",
+                            "design": "female, elderly, low pitch, american accent",
+                            "seed": 1204,
+                            "instructions": "Older female, low register, lightly husky texture, steady natural American speech; dry and economical, not cartoonishly raspy."
+                        },
+                        "identityStatus": "reference-not-selected",
+                        "referenceAsset": null
+                    },
+                    "visualDescription": "a woman in her mid-seventies with a weathered face, a blaze-orange hunting cap and a brown canvas barn coat",
+                    "extras": {
+                        "source": "data/cast/christmas-facing-west.json"
+                    },
+                    "appearance": {
+                        "skin": "#c2987c",
+                        "hair": "#d1c4ad",
+                        "clothing": "#d87b37",
+                        "faceShape": "round",
+                        "glasses": true,
+                        "provisional": true
+                    },
+                    "age": 75,
+                    "gender": "female",
+                    "biography": "An observant Annville local who has seen enough winters and romantic disasters to be difficult to surprise. Economical with words, dry rather than cruel, loyal to Carol. A distinct person, not a generic eccentric-old-lady gag.",
+                    "relationships": {
+                        "carol": "Longtime local friend and confidante.",
+                        "jess": "Knows the family and sees through Jess’s frantic city pace."
+                    },
+                    "outfits": [
+                        {
+                            "id": "winter-outdoors",
+                            "description": "Blaze-orange hunting cap, brown canvas barn coat, sensible boots, takeaway coffee."
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "Character",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "character/pa-volunteer"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "char:PA VOLUNTEER"
+            }
+        ],
+        "characterName": {
+            "scriptName": "PA VOLUNTEER"
+        },
+        "profile": {
+            "physicalCharacteristics": {},
+            "background": [
+                {
+                    "title": "Character brief",
+                    "text": "A cheerful local volunteer leading the Annville tree-lighting countdown. Knows the crowd, enthusiastic without sounding like a professional announcer."
+                }
+            ],
+            "gender": {
+                "gender": "male"
+            }
+        },
+        "description": "A cheerful local volunteer leading the Annville tree-lighting countdown. Knows the crowd, enthusiastic without sounding like a professional announcer.",
+        "name": "PA VOLUNTEER",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.character/1",
+                "value": {
+                    "voice": {
+                        "voice": "Fred",
+                        "color": "#5b7f3a",
+                        "description": "Adult man, late 40s; friendly middle register and slightly overenthusiastic civic-event projection. Natural American speech. PA coloration belongs to the audio mix, not the underlying voice identity.",
+                        "voicestudio": {
+                            "model": "omnivoice",
+                            "voice": "default",
+                            "design": "male, middle-aged, moderate pitch, american accent",
+                            "seed": 1205,
+                            "instructions": "Friendly middle-aged male, clear middle register, welcoming local-volunteer energy. Speak cleanly; microphone and PA effects are applied separately."
+                        },
+                        "identityStatus": "reference-not-selected",
+                        "referenceAsset": null
+                    },
+                    "visualDescription": "Bundled local volunteer in a winter jacket, knitted hat and gloves, holding a microphone near the town Christmas tree; appearance provisional.",
+                    "extras": {
+                        "source": "data/cast/christmas-facing-west.json"
+                    },
+                    "appearance": {
+                        "skin": "#c9a88b",
+                        "hair": "#554b49",
+                        "clothing": "#6c8e89",
+                        "faceShape": "round",
+                        "glasses": false,
+                        "provisional": true
+                    },
+                    "age": 48,
+                    "gender": "male",
+                    "castingStatus": "provisional supporting role; age is a working choice",
+                    "biography": "A cheerful local volunteer leading the Annville tree-lighting countdown. Knows the crowd, enthusiastic without sounding like a professional announcer."
+                }
+            }
+        ]
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "Character",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "character/crowd"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "char:CROWD"
+            }
+        ],
+        "characterName": {
+            "scriptName": "CROWD"
+        },
+        "profile": {
+            "physicalCharacteristics": {},
+            "background": [
+                {
+                    "title": "Character brief",
+                    "text": "Families and neighbors at the Annville tree lighting, a mixture of adults and children. Their countdown should feel shared and slightly uneven."
+                }
+            ]
+        },
+        "description": "Families and neighbors at the Annville tree lighting, a mixture of adults and children. Their countdown should feel shared and slightly uneven.",
+        "name": "CROWD",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.character/1",
+                "value": {
+                    "voice": {
+                        "voice": "Ralph",
+                        "color": "#777777",
+                        "description": "An ensemble of several distinct adult and child voices, mixed registers, cheerful and slightly staggered. No single narrator should dominate. Current solo voice is only a placeholder.",
+                        "voicestudio": {
+                            "model": "omnivoice",
+                            "voice": "default",
+                            "design": "male, middle-aged, moderate pitch, american accent",
+                            "seed": 1206
+                        },
+                        "identityStatus": "ensemble-recording-needed",
+                        "referenceAsset": null
+                    },
+                    "visualDescription": "A varied group of neighbors in winter coats, scarves and hats, gathered around the tree; no single age, gender or face defines the crowd.",
+                    "extras": {
+                        "source": "data/cast/christmas-facing-west.json"
+                    },
+                    "appearance": {
+                        "skin": "#c9a88b",
+                        "hair": "#554b49",
+                        "clothing": "#6c8e89",
+                        "faceShape": "round",
+                        "glasses": false,
+                        "provisional": true
+                    },
+                    "age": null,
+                    "castingStatus": "ensemble; not an individual character",
+                    "biography": "Families and neighbors at the Annville tree lighting, a mixture of adults and children. Their countdown should feel shared and slightly uneven."
+                }
+            }
+        ]
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "Character",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "character/uncle"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "char:RAY"
+            }
+        ],
+        "characterName": {
+            "scriptName": "RAY"
+        },
+        "description": "Ben’s uncle, the person Ben addresses at the garage when he admits he expects Jess to leave. No spoken line or visible appearance is currently specified; do not invent a performance merely to fill the profile.",
+        "profile": {
+            "background": [
+                {
+                    "title": "Character brief",
+                    "text": "Ben’s uncle, the person Ben addresses at the garage when he admits he expects Jess to leave. No spoken line or visible appearance is currently specified; do not invent a performance merely to fill the profile."
+                }
+            ]
+        },
+        "name": "RAY",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.character/1",
+                "value": {
+                    "extras": {
+                        "sourceElement": "09b",
+                        "status": "definition-needed"
+                    },
+                    "appearance": {
+                        "skin": "#c9a88b",
+                        "hair": "#9b948a",
+                        "clothing": "#567c94",
+                        "faceShape": "round",
+                        "glasses": false,
+                        "provisional": true,
+                        "uniform": "mechanic",
+                        "namePatch": "RAY"
+                    },
+                    "age": 56,
+                    "gender": "male",
+                    "castingStatus": "Visible supporting role; no spoken dialogue in this scene.",
+                    "biography": "Ben’s uncle and coworker at Kreider’s Auto. An experienced mechanic and quiet listener; he notices Jess at the doorway before Ben does and gives them room.",
+                    "relationships": {
+                        "ben": "Nephew; trusted family listener."
+                    },
+                    "voice": {
+                        "description": "Uncast. If dialogue is added, choose a mature male identity clearly distinct from Ben; no voice generation required in the current cut.",
+                        "identityStatus": "not-required",
+                        "referenceAsset": null
+                    },
+                    "visualDescription": "Ray, 56, short greying hair and a calm face. Blue mechanic’s shirt with a cream RAY patch, dark work trousers. Passive, listening expression."
+                }
+            }
+        ]
+    }
+]

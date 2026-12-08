@@ -128,9 +128,18 @@ final class ExampleScriptsTest extends TestCase
     {
         $problems = array_map('strval', (new Linter())->lint((new Parser())->parseFile(self::FICTION)));
 
-        // The script's one real inconsistency: the cue says PA VOLUNTEER, the declaration PA-VOLUNTEER.
+        // The cue PA VOLUNTEER is declared as PA-VOLUNTEER: a note token cannot hold a space.
+        self::assertSame([], $problems);
+    }
+
+    public function testACueWithSpacesIsDeclaredWithHyphens(): void
+    {
+        $script = (new Parser())->parse("Title: Cue\n\n[[def char:PA-VOLUNTEER \"Mic too close.\"]]\n\nEXT. CREEK - NIGHT\n\nPA VOLUNTEER\nTesting.\n\nSTRANGER\nWho?");
+        $problems = array_map('strval', (new Linter())->lint($script));
+
+        self::assertSame('Mic too close.', $script->declaration('char', 'PA VOLUNTEER')?->text);
         self::assertCount(1, $problems);
-        self::assertStringContainsString('warning: Speaker PA VOLUNTEER has no [[def char:PA VOLUNTEER', $problems[0]);
+        self::assertStringContainsString('Speaker STRANGER has no [[def char:STRANGER', $problems[0]);
     }
 
     public function testLintReportsUnknownKeysAndUndeclaredIds(): void

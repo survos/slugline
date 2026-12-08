@@ -1,0 +1,178 @@
+[
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/office"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:office"
+            }
+        ],
+        "description": "A late-night office with a window facing a brick airshaft; laptop glow and cold fluorescent light.",
+        "name": "Manhattan office"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/route-422"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:route-422"
+            }
+        ],
+        "description": "A rural highway in sleet at night, seen through Jess’s windshield.",
+        "name": "Route 422"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/main-street"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:main-street"
+            }
+        ],
+        "description": "Pennsylvania brick storefronts, Christmas lights and snowy sidewalks.",
+        "name": "Annville Main Street"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/house-yard"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:house-yard"
+            }
+        ],
+        "description": "Half-deflated snowman, fallen ladder and partly hung lights.",
+        "name": "Hostetter house yard"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/living-room"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:living-room"
+            }
+        ],
+        "description": "Cozy cluttered living room; recliner, casseroles, television and storm door.",
+        "name": "Hostetter living room"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/turkey-hill"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:turkey-hill"
+            }
+        ],
+        "description": "Story setting: Turkey Hill convenience store and charging spaces on a slushy forecourt, with a parked snowplow nearby.",
+        "name": "Turkey Hill charging area"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/garage"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:garage"
+            }
+        ],
+        "description": "Snowy forecourt, KREIDER’S AUTO sign above two service bays and warm office windows. Interior: tools, heater and workbench.",
+        "name": "Kreider’s Auto"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/bedroom"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:bedroom"
+            }
+        ],
+        "description": "Narrow bed, quilted bedspread and high-school pennant.",
+        "name": "Jess’s childhood bedroom"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/farm-lane"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:farm-lane"
+            }
+        ],
+        "description": "Wide snowy field facing the low orange winter sun, seen from a pickup.",
+        "name": "Farm lane"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/garage-office"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:garage-office"
+            }
+        ],
+        "description": "Cramped office with a desk and landline; warm space-heater light.",
+        "name": "Garage office"
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeLocation",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "location/square"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "location:square"
+            }
+        ],
+        "description": "Bundled crowd, gazebo and Christmas tree, initially unlit.",
+        "name": "Annville town square"
+    }
+]

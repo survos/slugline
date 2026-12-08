@@ -100,6 +100,30 @@ FOUNTAIN);
         self::assertNotContains('warning: Catalog asset v is not used by any script.', $messages, 'NARRATOR speaks, so its voice is used.');
     }
 
+    public function testSoundEffectsAndBedsAreCatalogReferences(): void
+    {
+        $catalog = Catalog::fromArray(['assets' => [
+            'vehicle.siren' => ['kind' => 'sfx', 'source' => 'omc:media/1'],
+            'office-hvac' => ['kind' => 'audio', 'source' => 'omc:media/2'],
+        ]]);
+        $script = (new Parser())->parse("Title: Sounds\n\nINT. OFFICE - NIGHT\n\nA siren.[[sfx=vehicle.siren,door.chime amb=office-hvac:in]]\n\nQuiet.[[amb=office-hvac:out]]");
+
+        $results = (new Linter())->lintProject($catalog, ['one' => $script]);
+        self::assertCount(1, $results['one']);
+        self::assertStringContainsString('sfx=door.chime refers to door.chime', (string) $results['one'][0]);
+        self::assertSame([], $results['catalog'], 'Both cataloged sounds are used.');
+        self::assertSame([], (new Linter())->lint($script), 'Without a catalog, sounds are not checked.');
+    }
+
+    public function testSoundsCanBeDeclaredBeforeTheyAreRecorded(): void
+    {
+        $script = (new Parser())->parse("Title: Sounds\n\n[[def sfx:door.chime \"A shop bell. Not recorded yet.\"]]\n\n[[def amb:creek \"Water under ice.\"]]\n\nINT. SHOP - DAY\n\nThe door.[[sfx=door.chime amb=creek:in]]");
+
+        $results = (new Linter())->lintProject(new Catalog(), ['one' => $script]);
+        self::assertSame([], $results['one']);
+        self::assertSame('A shop bell. Not recorded yet.', $script->declaration('sfx', 'door.chime')?->text);
+    }
+
     public function testNarrationFilesAreNotReferences(): void
     {
         $script = (new Parser())->parse(".ONE #01#[[audio=/narration/01-036129795b5d.mp3]]\n\nWords.\n");

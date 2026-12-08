@@ -1,0 +1,130 @@
+[
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeWardrobe",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "wardrobe/jess-winter"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "wardrobe:jess-winter"
+            }
+        ],
+        "description": "Camel wool coat and chunky red knitted scarf. Office layer beneath; coat over chair in the office.",
+        "name": "jess-winter",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.wardrobe/1",
+                "value": {
+                    "character": {
+                        "identifier": [
+                            {
+                                "identifierScope": "rph:christmas-facing-west",
+                                "identifierValue": "character/jess"
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeWardrobe",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "wardrobe/ben-work"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "wardrobe:ben-work"
+            }
+        ],
+        "description": "Grease-smudged blue denim work shirt, sleeves rolled; work boots.",
+        "name": "ben-work",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.wardrobe/1",
+                "value": {
+                    "character": {
+                        "identifier": [
+                            {
+                                "identifierScope": "rph:christmas-facing-west",
+                                "identifierValue": "character/ben"
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeWardrobe",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "wardrobe/carol-home"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "wardrobe:carol-home"
+            }
+        ],
+        "description": "Red cardigan; reading glasses on a beaded chain.",
+        "name": "carol-home",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.wardrobe/1",
+                "value": {
+                    "character": {
+                        "identifier": [
+                            {
+                                "identifierScope": "rph:christmas-facing-west",
+                                "identifierValue": "character/carol"
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "schemaVersion": "https://movielabs.com/omc/json/schema/v2.8",
+        "entityType": "NarrativeWardrobe",
+        "identifier": [
+            {
+                "identifierScope": "rph:christmas-facing-west",
+                "identifierValue": "wardrobe/dot-winter"
+            },
+            {
+                "identifierScope": "slugline",
+                "identifierValue": "wardrobe:dot-winter"
+            }
+        ],
+        "description": "Brown canvas barn coat and blaze-orange hunting cap.",
+        "name": "dot-winter",
+        "customData": [
+            {
+                "domain": "rph",
+                "namespace": "rph.wardrobe/1",
+                "value": {
+                    "character": {
+                        "identifier": [
+                            {
+                                "identifierScope": "rph:christmas-facing-west",
+                                "identifierValue": "character/dot"
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+]

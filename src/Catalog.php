@@ -38,6 +38,10 @@ final class Catalog
         public array $sources = [],
         public ?string $project = null,
         public ?string $path = null,
+        /** @var array<string, array<string, array<string, mixed>>> other cataloged things by kind (locations, props, shots), from OMC */
+        public array $entries = [],
+        /** @var list<Problem> found while reading the catalog, reported by Linter::lintProject() */
+        public array $problems = [],
     ) {
     }
 
@@ -60,7 +64,13 @@ final class Catalog
     {
         $dir = \dirname($scriptPath);
         if (null !== $named = $script?->meta('assets')) {
-            return self::load(str_starts_with($named, '/') ? $named : $dir.'/'.$named);
+            // A pointer such as `omc:xmas` names a catalog the app reads itself (rph: its OMC database).
+            if (1 === preg_match('/^[a-z][a-z0-9+.-]*:(?!\/)/', $named)) {
+                return null;
+            }
+            $named = str_starts_with($named, '/') ? $named : $dir.'/'.$named;
+
+            return is_dir($named) ? Omc\OmcCatalog::fromDirectory($named) : self::load($named);
         }
         foreach (['assets.yaml', 'assets.yml', 'assets.json'] as $name) {
             if (is_file($dir.'/'.$name)) {

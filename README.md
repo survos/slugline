@@ -34,7 +34,13 @@ $story = (new StoryMapper())->toStory($script, $previous);   // Script → story
 
 One `*.assets.yaml` (or `.json`, format `slugline-assets/1`) per project sits beside its scripts. It holds `assets` (key → `kind` image|page|audio|interview|music|sfx|voice, `source` URL or pointer such as `harvest:`/`loc:`/`voice:`, `label`, `credit`, `rights`, `year`), `characters` (cue → `name`, `role`, `wikidata`, `portrait` asset key, `voice` asset key) and `sources` (ID → `label`, `url`, `license`). Voice assets have `draft` (a VoiceStudio preset) and `final` (the approved voice).
 
+Sound effects (`sfx=`) are kind `sfx`, ambience beds (`amb=`) kind `audio`, and a music cue (`mus=`) kind `music`, with any per-action recordings under `actions`.
+
 Scripts refer to entries by key, with W3C Media Fragments for a part: `img=nit-1868-p3#xywh=percent:3.5,52.7,13,4.3`, `audio=stone-msg#t=1.5,6`. Inline `[[def …]]` stays allowed; the catalog wins. `Catalog::forScript($path)` finds a script's catalog (title page `Assets:`, else `assets.yaml`, else the one `*.assets.yaml`); `MediaRef::parse()` reads fragments; `Linter::lintProject()` lints a catalog with its scripts (unknown keys, unused entries, malformed fragments).
+
+### OMC as the catalog
+
+A project can keep its catalog in MovieLabs OMC instead of a file. Its scripts say `Assets: omc:<work>` (`Catalog::forScript()` returns null for such a pointer; the app resolves it), and each entity a script names carries a second identifier in the `slugline` scope, `kind:id`: `img:office-airshaft`, `sfx:vehicle.siren-approach`, `char:JESS`, `src:loc-1868`. `Omc\OmcCatalog::fromEntities($entities)` (or `fromDirectory()` for exported JSON) builds the `Catalog`: `img`, `page`, `sfx`, `amb`, `audio`, `mus`, `interview` and `voice` become assets with the selected media file, credit, rights and provenance; `mus:<cue>-<action>` becomes that cue's `actions`; `char` becomes characters, `src` sources, and any other kind (`location`, `prop`, `shot`, …) is kept under `entries`. Duplicate and malformed keys go into `$catalog->problems`, which `lintProject()` reports. rph's Christmas, Facing West (`tests/fixtures/omc-xmas`) is the first user.
 
 ## Voicing
 
@@ -117,8 +123,8 @@ Documentary additions:
 - keys out of scope (`audio=` on a line);
 - missing required parts of a def;
 - duplicate defs and `id`s;
-- dialogue speakers with no `def char:` (a warning, and only once the script declares characters);
-- references to undeclared IDs. How these are checked depends on the kind's `refs` policy:
+- dialogue speakers with no `def char:` (a warning, and only once the script declares characters). A note token has no spaces, so a cue with spaces is declared with hyphens: `[[def char:PA-VOLUNTEER]]` declares `PA VOLUNTEER` (`Script::cueId()`);
+- references to undeclared IDs. With a catalog, every reference (`img=`, `audio=`, `mus=`, `sfx=`, `amb=`, `cite=`) must be in it or declared inline. Without one, it depends on the kind's `refs` policy:
   - `cite=`→`src` and `mus=`→`mus` must be declared in the script;
   - `img=` is checked when the script declares any `def img:`, or when the caller passes known image IDs (rph's media manifest);
   - `voice=` is checked only against IDs the caller passes.
