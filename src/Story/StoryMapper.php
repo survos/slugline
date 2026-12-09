@@ -556,7 +556,7 @@ final class StoryMapper
             'parenthetical' => null === $paren ? null : (string) preg_replace('/^\((.*)\)$/s', '$1', trim($paren->text)),
             'text' => $element->text,
             'spoken' => $a->get('spoken'),
-            'cite' => [] === $a->list('cite') ? null : $a->list('cite'),
+            'cite' => [] === $element->cites() ? null : $element->cites(),
             'quote' => $a->get('quote'),
             'attribution' => $a->get('attribution'),
             'portrait' => null === $portrait ? null : 'yes' === $portrait,
@@ -602,7 +602,7 @@ final class StoryMapper
             foreach ([...$a->list('img'), ...$a->list('audio')] as $ref) {
                 $assets[MediaRef::parse($ref)->key] = true;
             }
-            foreach ($a->list('cite') as $id) {
+            foreach ($element->cites() as $id) {
                 $cited[$id] = true;
             }
             if (null !== $element->speaker && isset($catalog->characters[$element->speaker])) {

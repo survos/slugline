@@ -116,6 +116,10 @@
     "move": {
       "pattern": "^(hold|push-in|pull-out|pan-left|pan-right|tilt-up|tilt-down)(/(slow|med|fast))?$"
     },
+    "footnote": {
+      "type": "text",
+      "description": "An explanatory footnote on the sentence before it, written inline with no id=: lettered a, b, c in the Notes."
+    },
     "mus": {
       "type": "music"
     },
@@ -125,6 +129,10 @@
     },
     "ovl": {
       "type": "seconds"
+    },
+    "page": {
+      "type": "text",
+      "description": "Where in the cited source: page, column or section (\"3, col. 2\"). Goes with cite= in an inline reference."
     },
     "pace": {
       "enum": [

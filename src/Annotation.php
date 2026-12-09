@@ -69,6 +69,17 @@ final class Annotation implements \Stringable
         return new self(self::normalize($attributes), $text, 'def', $kind, $id);
     }
 
+    /**
+     * An inline reference, Wikipedia style: a note that cites a source (`[[cite=I2 page="3, col. 2"]]`) or explains
+     * (`[[footnote="…"]]`) and carries no `id=`. It belongs to the sentence before it, not to the whole line, so it
+     * stays out of the line's merged attributes; Element::citations() places it.
+     */
+    public function isReference(): bool
+    {
+        return null === $this->directive && !$this->has('id') && ($this->has('cite') || $this->has('footnote'))
+            && [] === array_diff(array_keys($this->attributes), ['cite', 'page', 'quote', 'footnote']);
+    }
+
     public function isDeclaration(): bool
     {
         return 'def' === $this->directive;
@@ -176,7 +187,7 @@ final class Annotation implements \Stringable
                 continue;
             }
             $depth += match ($char) {
-                '(' => 1, ')' => -1, default => 0
+                '(' => 1, ')' => -1, default => 0,
             };
             $current .= $char;
         }

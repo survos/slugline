@@ -46,7 +46,7 @@ final class Parser
 
         for ($index = $start, $count = \count($lines); $index < $count; ++$index) {
             $lineNumber = $lineNumbers[$index];
-            [$line, $lineNotes, $lineBones] = $this->take($lines[$index], $notes, $boneyards);
+            [$line, $lineNotes, $lineBones, $lineAnchors] = $this->take($lines[$index], $notes, $boneyards);
             if ([] !== $lineBones) {
                 $target = $implicit && [] === $scene->elements ? $script : $scene;
                 array_push($target->boneyard, ...$lineBones);
@@ -118,7 +118,11 @@ final class Parser
             $elementSpeaker = $type->isSpoken() ? $speaker : null;
             $last = [] === $scene->elements ? null : $scene->elements[array_key_last($scene->elements)];
 
+            // Where this line's text starts in the element's text, and how much of the line its markup took.
+            $base = 0;
+            $shift = \strlen($line) - \strlen($text);
             if ($last && $last->type === $type && $last->speaker === $elementSpeaker && $last->centered === $centered && !$blankBefore) {
+                $base = \strlen($last->text) + 1;
                 $last->text .= "\n".$text;
                 $target = $last;
             } else {
@@ -138,7 +142,10 @@ final class Parser
                     $cue['open'] = false;
                 }
             }
-            array_push($target->notes, ...$lineNotes);
+            foreach ($lineNotes as $i => $note) {
+                $target->notes[] = $note;
+                $target->noteAnchors[\count($target->notes) - 1] = $base + max(0, min(\strlen($text), $lineAnchors[$i] - $shift));
+            }
 
             $blankBefore = false;
             if ($stageDirection) {
@@ -246,22 +253,29 @@ final class Parser
      * @param list<string> $notes
      * @param list<string> $boneyards
      *
-     * @return array{string, list<string>, list<string>} the line without markers, its notes and its boneyard blocks
+     * @return array{string, list<string>, list<string>, list<int>} the line without markers, its notes, its boneyard
+     *                                                              blocks, and where each note stood in the line (a byte offset)
      */
     private function take(string $line, array $notes, array $boneyards): array
     {
-        $foundNotes = $foundBones = [];
-        $line = (string) preg_replace_callback('/'.self::NOTE_OPEN.'(\d+)'.self::NOTE_CLOSE.'|'.self::BONE_OPEN.'(\d+)'.self::BONE_CLOSE.'/u', static function (array $match) use ($notes, $boneyards, &$foundNotes, &$foundBones): string {
-            if ('' !== $match[1]) {
-                $foundNotes[] = $notes[(int) $match[1]];
+        $foundNotes = $foundBones = $anchors = [];
+        $removed = 0;
+        $out = (string) preg_replace_callback('/'.self::NOTE_OPEN.'(\d+)'.self::NOTE_CLOSE.'|'.self::BONE_OPEN.'(\d+)'.self::BONE_CLOSE.'/u', static function (array $match) use ($notes, $boneyards, &$foundNotes, &$foundBones, &$anchors, &$removed): string {
+            if (isset($match[1]) && -1 !== $match[1][1]) {
+                $foundNotes[] = $notes[(int) $match[1][0]];
+                $anchors[] = $match[0][1] - $removed;
             } else {
-                $foundBones[] = $boneyards[(int) $match[2]];
+                $foundBones[] = $boneyards[(int) $match[2][0]];
             }
+            $removed += \strlen($match[0][0]);
 
             return '';
-        }, $line);
+        }, $line, flags: \PREG_OFFSET_CAPTURE);
+        $lead = \strlen($out) - \strlen(ltrim($out));
+        $trimmed = trim($out);
+        $anchors = array_map(static fn (int $a): int => max(0, min(\strlen($trimmed), $a - $lead)), $anchors);
 
-        return [trim($line), $foundNotes, $foundBones];
+        return [$trimmed, $foundNotes, $foundBones, $anchors];
     }
 
     /** @return list<Element> sections at the end of a scene, removed from it: they head the next scene */

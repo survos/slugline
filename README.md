@@ -106,7 +106,7 @@ Documentary additions:
 | `def src:ID` | `url=` `license=` `role=`, quoted label (required) | A credit or cited source |
 | `def img:ID` | `url=` `source=` `thumb=` `alt=` `credit=` `rights=` `license=` `type=`, `year=` or `when=` `when-label=` `precision=` `circa=`, quoted title | A story.v1 resource, an image unless `type=` says otherwise. Public archival media carries `url=`. Generated media has no URL, and a media manifest maps the ID to a file |
 | `def mus:ID` | `kind=score\|diegetic` | A music cue (rph) |
-| element | `cite=` | Sources the line rests on: `cite=I4,S` |
+| element | `cite=` | Sources the line rests on: `cite=I4,S`; inline after a sentence with `page=` `quote=`, and `footnote=` (see Citations) |
 | element | `quote=` `attribution=` | The exact words quoted and who printed them. A quote is highlighted whole, never word by word |
 | element | `portrait=yes` | Show the speaker's portrait during the line |
 | element | `spoken=` | What the voice says when it differs from the written line; the line stays the caption |
@@ -114,6 +114,48 @@ Documentary additions:
 | scene | `type=` `block=` | story.v1 block type (when not `media_text`) and block ID (when it can't be a scene number) |
 | scene/element | `audio=` | A catalog audio key with an optional fragment (`stone-msg#t=1.5,6`). A file path or URL is a lint warning: generated narration is found by line ID at build time |
 | scene/element | `dur=` | Planned seconds |
+
+## Citations
+
+Scripts cite the way Wikipedia does: a reference goes right after the sentence or quotation it supports, and covers the text back to the previous reference.
+
+```fountain
+NARRATOR (V.O.)
+It cost $2.9 million.[[cite=C]][[footnote="Project Des Moines also gives close to 375 million dollars, apparently in today's money."]] When the money ran out, the Capitol was still unfinished.[[cite=C page="4"]][[id=09b spoken="…"]]
+```
+
+| Inline key | Meaning |
+| --- | --- |
+| `cite=` | The source key or keys (`src:` in the catalog) |
+| `page=` | Where in the source. `3`, `3, col. 2` and `3–5` print as p. 3 and pp. 3–5; anything else (`9:55 PM, Elizabeth Crowley`) prints as written |
+| `quote=` | The source's exact words |
+| `footnote=` | An explanation, not a citation; lettered a, b, c under Notes. It may carry `cite=` too |
+
+An inline reference has no `id=`. It is not merged into the line's attributes, so its `quote=` is never the line's pull quote. `id=`, `spoken=` and the rest stay in the line's closing note, and a `cite=` there still counts, at the end of that line. Notes are never part of an element's text, so none of this reaches spoken or voiced text. The parser records where each note stood (`Element::$noteAnchors`), `Element::citations()` lists them in order, and the Writer puts inline references back where they were.
+
+`References` numbers sources by first use, and a source cited again keeps its number. `segments()` splits a line's text at its marks for superscripts, and `references()` and `notes()` are the two lists that end the page. The bundle's `Slugline:Script` component renders both, with ↩ links back to each use. A title page with `Citations: required` makes the linter warn about narration after a line's last citation; a lead-in ending in a colon is exempt.
+
+### Sources
+
+A source is a catalog `src:` entry. In OMC it is an Asset (`functionalType` creativeReferenceMaterial) with the identifier `src:<key>` in the `slugline` scope. Its fields go in a customData value with namespace `slugline.source/1`. `Citation::parts()` writes it out by `kind`:
+
+| `kind` | Fields | Renders as |
+| --- | --- | --- |
+| `news` | `title`, `author`, `publisher`, `place`, `date`, `page`, `url`, `archiveUrl`, `archiveDate` | Author. “Title”. *Publisher (Place)*. Date. p. N. Archived copy of date. |
+| `web` | `title`, `author`, `publisher`, `date`, `url`, `accessed`, `archiveUrl`, `archiveDate` | Author. “Title”. *Publisher*. Date. Archived copy. Retrieved date. |
+| `chat` | `title`, `author` (participants), `date`; usually no `url` | “Title” (chat). Date. |
+| `book` | `title`, `author`, `publisher`, `date`, `url` | Author. *Title*. Publisher, date. |
+
+Dates are ISO (`2026-12-09`, `2026-12`, `1868`) and print as December 9, 2026. The title links to `url`, and `license` prints last. A source without `title` prints its `label`, the whole citation as one string, as rut's newspaper pages do. Cite one message of a chat with `page=`: `[[cite=CHAT page="9:55 PM, Elizabeth Crowley"]]`.
+
+```json
+{"entityType": "Asset", "name": "Annville plans its Christmas walk",
+ "identifier": [{"identifierScope": "slugline", "identifierValue": "src:LDN-1202"}],
+ "assetFC": {"functionalType": "creativeReferenceMaterial"},
+ "customData": [{"domain": "slugline", "namespace": "slugline.source/1", "value": {
+   "kind": "news", "title": "Annville plans its Christmas walk", "publisher": "Lebanon Daily News", "place": "Lebanon, Pa.",
+   "date": "2026-12-02", "url": "https://…", "archiveUrl": "https://web.archive.org/…", "archiveDate": "2026-12-03"}}]}
+```
 
 ## Lint
 

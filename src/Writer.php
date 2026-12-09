@@ -119,7 +119,7 @@ final class Writer
         $blocks = [];
         $previous = null;
         foreach ($elements as $element) {
-            $text = $this->text($element).$this->notes($element->notes);
+            $text = $this->withInline($element);
             $continues = $element->type->isSpoken() && !$element->opensCue
                 && null !== $previous && $previous->type->isSpoken() && $previous->speaker === $element->speaker;
             if ($continues) {
@@ -173,6 +173,30 @@ final class Writer
             || null !== Syntax::centered($line)
             || Syntax::isTransition($line)
             || ($first && $more && Syntax::looksLikeCue($line));
+    }
+
+    /** The element's text with its inline references back where they stood, then its other notes. */
+    private function withInline(Element $element): string
+    {
+        $inline = $trailing = [];
+        foreach ($element->notes as $i => $note) {
+            if (isset($element->noteAnchors[$i]) && Annotation::parse($note)->isReference()) {
+                $inline[] = [$element->noteAnchors[$i], $note];
+            } else {
+                $trailing[] = $note;
+            }
+        }
+        if ([] === $inline) {
+            return $this->text($element).$this->notes($element->notes);
+        }
+        $copy = clone $element;
+        $body = $element->text;
+        foreach (array_reverse($inline) as [$at, $note]) {
+            $body = substr($body, 0, $at).$this->note($note).substr($body, $at);
+        }
+        $copy->text = $body;
+
+        return $this->text($copy).$this->notes($trailing);
     }
 
     /** @param list<string> $notes */

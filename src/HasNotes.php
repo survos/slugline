@@ -24,7 +24,7 @@ trait HasNotes
     }
 
     /**
-     * Attributes of every plain note (not a declaration), merged in order; later notes win.
+     * Attributes of every plain note (not a declaration, not an inline reference), merged in order; later notes win.
      *
      * @return array<string, string>
      */
@@ -32,7 +32,7 @@ trait HasNotes
     {
         $attributes = [];
         foreach ($this->annotations() as $annotation) {
-            if (null === $annotation->directive) {
+            if (null === $annotation->directive && !$annotation->isReference()) {
                 $attributes = [...$attributes, ...$annotation->attributes];
             }
         }
@@ -40,12 +40,29 @@ trait HasNotes
         return $attributes;
     }
 
+    /**
+     * Every source the notes cite, in order of first mention: the line's `cite=` and its inline references.
+     *
+     * @return list<string>
+     */
+    public function cites(): array
+    {
+        $ids = [];
+        foreach ($this->annotations() as $annotation) {
+            if (null === $annotation->directive) {
+                array_push($ids, ...$annotation->list('cite'));
+            }
+        }
+
+        return array_values(array_unique($ids));
+    }
+
     /** The plain notes merged into one annotation, for typed access: `$element->annotation()->list('cite')`. */
     public function annotation(): Annotation
     {
         $text = null;
         foreach ($this->annotations() as $annotation) {
-            if (null === $annotation->directive && null !== $annotation->text) {
+            if (null === $annotation->directive && !$annotation->isReference() && null !== $annotation->text) {
                 $text = $annotation->text;
             }
         }

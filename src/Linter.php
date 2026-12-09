@@ -15,6 +15,7 @@ namespace Survos\Slugline;
  *   (`img=`: rph maps IDs in a media manifest);
  * - external: checked only against IDs the caller passes (`voice=`).
  * With a catalog, every reference must resolve to the catalog or an inline `def`; the catalog wins.
+ * A title page with `Citations: required` also warns on narration that no citation covers (References::uncited).
  */
 final class Linter
 {
@@ -169,6 +170,17 @@ final class Linter
             }
         }
 
+        if (self::citationsRequired($script)) {
+            foreach ($script->elements() as $element) {
+                if (ElementType::Dialogue !== $element->type || $element->annotation()->has('attribution')) {
+                    continue;
+                }
+                if (null !== $rest = References::uncited($element)) {
+                    $problems[] = new Problem(sprintf('No citation covers "%s"; cite it inline ([[cite=...]]) after the sentence it rests on.', mb_strimwidth($rest, 0, 70, '…')), $element->line, Problem::WARNING);
+                }
+            }
+        }
+
         $characters = $declared['char'] ?? [];
         if (null !== $catalog) {
             $characters += array_fill_keys(array_keys($catalog->characters), true);
@@ -307,6 +319,18 @@ final class Linter
             }
             $references[] = [$kind, $id, $line, $key];
         }
+    }
+
+    /** The title page says `Citations: required`: every narrated sentence rests on a cited source. */
+    private static function citationsRequired(Script $script): bool
+    {
+        foreach ($script->titlePage as $key => $value) {
+            if ('citations' === strtolower((string) $key)) {
+                return 'required' === strtolower(trim(\is_array($value) ? implode(' ', $value) : (string) $value));
+            }
+        }
+
+        return false;
     }
 
     /** @return 'asset'|'character'|'source' */
