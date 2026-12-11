@@ -91,7 +91,7 @@ FOUNTAIN);
         self::assertContains('error: img=nowhere refers to nowhere, which is not in the catalog or declared with [[def img:nowhere ...]].', $messages);
         self::assertContains('error: cite=X refers to X, which is not in the catalog or declared with [[def src:X ...]].', $messages);
         self::assertContains('error: audio=page#t=4,2: Media fragment t=4,2 ends before it starts. In [[id=01a img=page#xywh=percent:3.5,52.7,13,4.3,nowhere audio=page#t=4,2]].', $messages);
-        self::assertContains('error: Asset odd has kind "poster"; use one of image, page, audio, interview, music, sfx, voice.', $messages);
+        self::assertContains('error: Asset odd has kind "poster"; use one of image, page, map, audio, interview, music, sfx, voice.', $messages);
         self::assertContains('error: Voice v needs a draft preset or a final voice.', $messages);
         self::assertContains('error: Character GHOST has portrait=missing, which is not a cataloged image or page.', $messages);
         self::assertContains('warning: Catalog asset spare is not used by any script.', $messages);

@@ -16,6 +16,7 @@ use Symfony\Component\Yaml\Yaml;
  * assets:                      # key → {kind, source, label, credit, rights, license, year, ...}
  *   nit-1868-p3: {kind: page, source: https://tile.loc.gov/..., label: ..., year: 1868}
  *   narrator: {kind: voice, draft: {engine: mlx-audio, voice: af_heart}, final: voice:narrator}
+ *   va-growth: {kind: map, source: /maps/us-counties-10m.json, map: {area: [51], counties: [51157, 51107], years: [1950, 2020], data: /maps/census/counties-51.json}}
  * characters:                  # Fountain cue → {name, role, wikidata, portrait (asset key), voice (asset key)}
  *   STONE: {name: William M. Stone, portrait: stone-portrait, voice: stone}
  * sources:                     # citation ID → {label, url, license, role}
@@ -25,7 +26,7 @@ use Symfony\Component\Yaml\Yaml;
 final class Catalog
 {
     public const string FORMAT = 'slugline-assets/1';
-    public const array KINDS = ['image', 'page', 'audio', 'interview', 'music', 'sfx', 'voice'];
+    public const array KINDS = ['image', 'page', 'map', 'audio', 'interview', 'music', 'sfx', 'voice'];
 
     /**
      * @param array<string, array<string, mixed>> $assets

@@ -43,6 +43,7 @@ final class Parser
         $cue = null;
         $stageDirection = false;
         $blankBefore = true;
+        $newCue = false;
 
         for ($index = $start, $count = \count($lines); $index < $count; ++$index) {
             $lineNumber = $lineNumbers[$index];
@@ -102,6 +103,7 @@ final class Parser
                 $speaker = $cue['speaker'];
                 $stageDirection = 'XXX' === $speaker;
                 $blankBefore = false;
+                $newCue = true; // a cue always starts a new speech, even when the same speaker spoke last
                 continue;
             }
 
@@ -121,7 +123,7 @@ final class Parser
             // Where this line's text starts in the element's text, and how much of the line its markup took.
             $base = 0;
             $shift = \strlen($line) - \strlen($text);
-            if ($last && $last->type === $type && $last->speaker === $elementSpeaker && $last->centered === $centered && !$blankBefore) {
+            if ($last && $last->type === $type && $last->speaker === $elementSpeaker && $last->centered === $centered && !$blankBefore && !$newCue) {
                 $base = \strlen($last->text) + 1;
                 $last->text .= "\n".$text;
                 $target = $last;
@@ -147,6 +149,7 @@ final class Parser
                 $target->noteAnchors[\count($target->notes) - 1] = $base + max(0, min(\strlen($text), $lineAnchors[$i] - $shift));
             }
 
+            $newCue = false;
             $blankBefore = false;
             if ($stageDirection) {
                 $stageDirection = false;

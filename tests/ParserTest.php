@@ -84,4 +84,25 @@ FOUNTAIN);
         self::assertTrue($script->scenes[0]->implicit);
         self::assertSame('JESS', $script->scenes[0]->elements[1]->speaker);
     }
+
+    public function testTheSameSpeakerTwiceInARowIsTwoSpeeches(): void
+    {
+        $script = (new Parser())->parse(<<<'FOUNTAIN'
+INT. HALL - DAY
+
+NARRATOR (V.O.)
+First speech.[[id=01a spoken="First speech, spoken."]]
+
+NARRATOR (V.O.)
+Second speech,
+over two lines.[[id=01b]]
+FOUNTAIN);
+
+        $speeches = array_values(array_filter(iterator_to_array($script->elements(), false), static fn ($e): bool => ElementType::Dialogue === $e->type));
+        self::assertCount(2, $speeches);
+        self::assertSame(['01a', '01b'], [$speeches[0]->id(), $speeches[1]->id()]);
+        self::assertSame('First speech.', $speeches[0]->text);
+        self::assertSame("Second speech,\nover two lines.", $speeches[1]->text);
+        self::assertSame('First speech, spoken.', $speeches[0]->attributes()['spoken']);
+    }
 }

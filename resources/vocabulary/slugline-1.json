@@ -70,6 +70,14 @@
         "crossfade"
       ]
     },
+    "draw": {
+      "type": "text",
+      "scope": [
+        "scene",
+        "element"
+      ],
+      "description": "What a generated picture should show when the line itself does not say it: the picture's prompt."
+    },
     "dur": {
       "type": "seconds",
       "description": "Planned seconds on screen (scene or element)."
@@ -111,10 +119,15 @@
       "type": "ref",
       "kind": "img",
       "list": true,
-      "description": "Picture asset key(s), optionally cropped with a media fragment: img=nit-1868-p3#xywh=percent:3.5,52.7,13,4.3."
+      "description": "Picture asset key(s), optionally cropped with a media fragment: img=nit-1868-p3#xywh=percent:3.5,52.7,13,4.3. A catalog asset of kind map is placed the same way and plays as a county map with population dots."
     },
     "move": {
-      "pattern": "^(hold|push-in|pull-out|pan-left|pan-right|tilt-up|tilt-down)(/(slow|med|fast))?$"
+      "pattern": "^(hold|push-in|pull-out|pan-left|pan-right|tilt-up|tilt-down)(/(slow|med|fast))?$",
+      "description": "The camera move on a picture: push-in, pull-out, pan or tilt, at /slow, /med (the default) or /fast. Aimed at focus=, else the picture's faces, else its centre."
+    },
+    "focus": {
+      "pattern": "^\\d{1,3}(\\.\\d+)?,\\d{1,3}(\\.\\d+)?$",
+      "description": "Where the camera aims on a picture, as x,y percent of the image from its top left: focus=45,20. Overrides the faces the camera would otherwise frame."
     },
     "footnote": {
       "type": "text",
@@ -177,6 +190,14 @@
       ],
       "description": "What the voice says when it differs from the written line (numbers and abbreviations spelled out, wording smoothed for the ear). The written line stays the caption and the citation text."
     },
+    "stage": {
+      "pattern": "^(none|[A-Z][A-Z0-9._-]*:[a-z][a-z-]*@(0(\\.\\d+)?|1(\\.0+)?)( [A-Z][A-Z0-9._-]*:[a-z][a-z-]*@(0(\\.\\d+)?|1(\\.0+)?))*)$",
+      "scope": [
+        "scene",
+        "element"
+      ],
+      "description": "Who is in the shot, how each one stands, and where across the frame (0 left, 1 right): stage=\"CAROL:ladder@0.35 JESS:stand@0.7\", or stage=none. Drawn as stick-figure blocking."
+    },
     "stress": {
       "pattern": "^[\\w'-]+(,[\\w'-]+)*$"
     },
@@ -202,6 +223,14 @@
         "x-loud"
       ],
       "source": "SSML prosody volume"
+    },
+    "where": {
+      "type": "text",
+      "scope": [
+        "scene",
+        "element"
+      ],
+      "description": "Where a shot takes place when that differs from its scene heading (an intercut or a montage), written as a scene heading: where=\"EXT. CAROL'S HOUSE - NIGHT\"."
     }
   },
   "defs": {
@@ -552,7 +581,8 @@
     ],
     "img": [
       "image",
-      "page"
+      "page",
+      "map"
     ],
     "audio": [
       "audio",

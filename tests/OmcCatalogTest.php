@@ -92,6 +92,25 @@ final class OmcCatalogTest extends TestCase
         self::assertSame('Governor Stone', $catalog->assets['stone-portrait']['label']);
     }
 
+    public function testAMapIsAPictureAScriptPlacesWithImg(): void
+    {
+        $catalog = OmcCatalog::fromEntities([
+            ['entityType' => 'Asset', 'description' => 'Rappahannock and Loudoun, 1950-2020', 'identifier' => [['identifierScope' => 'tour', 'identifierValue' => 'map/growth'], ['identifierScope' => 'slugline', 'identifierValue' => 'img:va-growth']],
+                'customData' => [['domain' => 'slugline', 'namespace' => 'slugline.asset/1', 'value' => [
+                    'kind' => 'map', 'url' => '/maps/us-counties-10m.json', 'credit' => 'U.S. Census Bureau',
+                    'map' => ['area' => ['51'], 'counties' => ['51157', '51107'], 'years' => [1950, 2020], 'data' => '/maps/census/counties-51.json'],
+                ]]]],
+        ]);
+        self::assertSame('map', $catalog->assets['va-growth']['kind']);
+        self::assertSame(['51157', '51107'], $catalog->assets['va-growth']['map']['counties']);
+        self::assertSame('/maps/us-counties-10m.json', $catalog->assets['va-growth']['source']);
+        self::assertSame(['51157', '51107'], Catalog::resourceFromAsset($catalog->assets['va-growth'])['map']['counties']);
+
+        $script = (new Parser())->parse("Title: A\n\nEXT. RAPPAHANNOCK - DAY\n\nLoudoun grew, and Rappahannock stayed. [[img=va-growth]]");
+        self::assertSame([], array_map('strval', (new Linter())->lint($script, [], $catalog)));
+        self::assertSame([], array_map('strval', (new Linter())->lintProject($catalog, [$script])['catalog'] ?? []));
+    }
+
     public function testDuplicateAndMalformedKeysAreReported(): void
     {
         $asset = static fn (string $id, string $key): array => ['entityType' => 'Asset', 'identifier' => [['identifierScope' => 'x', 'identifierValue' => $id], ['identifierScope' => 'slugline', 'identifierValue' => $key]]];
