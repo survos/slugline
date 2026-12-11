@@ -69,10 +69,44 @@ A trimmed example; the full schema is `resources/schema/slugline-1.rng`.
 | Picture or clipping | `<shot id img move focus headline quote attribution>caption</shot>` |
 | Spoken line | `<line id speaker ext pace pre>` |
 | Reading | `<say as="nineteen forty">1940</say>`, only on the words that change |
-| Source | `<cite ref="R16 R17"/>`, placed where the claim is |
+| Source | `<cite ref="R16"/><cite ref="R17"/>`, one per source, placed where the claim is |
 | Quote in narration | the quotation marks in the text; the clipping's `quote` is what gets highlighted |
 | Lower third | `<lower-third portrait="yes"><l>…</l></lower-third>` |
 | Planned timing | `dur`, `at`, `pre`, `ovl` and `pace` attributes; measured timing stays a build product |
+
+### Saved formatted
+
+The file is always saved in one canonical layout, so a diff shows exactly what changed:
+
+- Two-space indent. Each scene, shot and line starts on its own line.
+- Attributes are always in the same order: `id` first, then the order the schema lists them.
+- Text is broken one sentence per line. Inside a line's text, any run of whitespace counts as a
+  single space: the reader collapses it, and HTML does the same. Rewording one sentence changes
+  one line of the diff.
+- Long values that are really text, such as a clipping's headline and quote, are child elements
+  (`<headline>`, `<quote>`), not attributes, so they can be broken across lines too.
+- One writer, `XmlWriter`, produces this layout. `slugline:format` rewrites a file into it, and
+  `slugline:format --check` fails if a file isn't in it. Run the check in a pre-commit hook or in
+  CI, and have MCP tools always save through the writer.
+
+### Rendered with XSLT
+
+The research page comes from an XSLT stylesheet, not from PHP code. PHP's `xsl` extension (libxslt,
+XSLT 1.0) runs it on the server. The spike stylesheet, `resources/xslt/research-page.xsl`, is
+about 100 lines. It renders all of *Staying Rural* in about 2 ms: contents, 28 thumbnails, and
+sources numbered by first use, with reused sources keeping their number. The output matches the
+PHP spike renderer.
+
+- The stylesheet reads image URLs and source names from a small catalog view
+  (`<catalog><image key url/><source key name/></catalog>`) written from the OMC catalog. The script
+  itself never holds URLs.
+- Load the script and stylesheet with `DOMDocument`. `XSLTProcessor` given PHP 8.4's
+  `Dom\XMLDocument` saw none of the namespaced elements and returned an empty page.
+- Every app image that renders these pages needs the `xsl` extension (`apt install php-xsl`, or
+  `docker-php-ext-install xsl`).
+- Render on the server, never in the browser. Chrome removes XSLT on Stable in Chrome 158
+  (November 17, 2026), with an opt-out that ends August 2027. Firefox and WebKit plan to follow, so
+  `<?xml-stylesheet?>` pages will stop working.
 
 The other things the catalog holds — what `img`, `cite` and `speaker` point to, along with URLs,
 credits and rights — stay in the OMC catalog, not in the script.
@@ -86,9 +120,10 @@ credits and rights — stay in the OMC catalog, not in the script.
 2. **`XmlReader` → `Script`.** Check the file against the schema, then read it with sabre/xml.
    Lines and lower thirds mix text with elements, so use `Deserializer\mixedContent` for those; the
    default deserializer drops that text. The spike reader is `compare.php`.
-3. **`XmlWriter`.** Write a `Script` as canonical XML through sabre/xml's `Writer`: a fixed
-   attribute order and one shot or line per line, so edits make small diffs. Then
-   `slugline:convert staying-rural.fountain --to=xml`.
+3. **`XmlWriter` and `slugline:format`.** Write a `Script` through sabre/xml's `Writer` in the
+   saved layout described above. Add `slugline:format [--check]` and
+   `slugline:convert staying-rural.fountain --to=xml`. Writing the same script twice must give
+   identical bytes.
 4. **Round-trip test.** For each documentary: Fountain → `Script` → XML → `Script`, comparing
    `toArray()`. The spike already passes on *Staying Rural*. Its only differences are two pause marks
    that exist only in the spoken text; decide whether `say` should carry pauses.
@@ -101,9 +136,9 @@ credits and rights — stay in the OMC catalog, not in the script.
 7. **MCP tools edit through the reader and writer.** For example: set a shot's move, rewrite a line,
    add a source. Each tool checks the result against the schema before it writes the file, and the
    schema goes into the tools' descriptions.
-8. **Research page.** A PHP pass over the XML renders the page: shots as thumbnails from the catalog,
-   lines with their speaker, sources numbered, and readings shown on hover. The spike renderer is
-   `render.php`. No pandoc.
+8. **Research page.** Render it with `research-page.xsl` through PHP's `xsl` extension, using a
+   catalog view written from the OMC catalog. Cache the result by the hash of the script. No pandoc,
+   and no rendering code in PHP beyond loading the files and running the transform.
 9. **Move *Staying Rural* first.** Build its timeline from the `.xml` and compare it with the one from
    the `.fountain`; they should be identical. Voice takes are keyed by spoken text and voice, so
    nothing gets voiced again, and the draft should still run 6:32. Then *Fort Des Moines 1917*.
@@ -114,6 +149,7 @@ credits and rights — stay in the OMC catalog, not in the script.
 - *Staying Rural* builds the same timeline and the same 6:32 render from `staying-rural.xml`.
 - The same file renders as its research page.
 - An MCP edit with a bad value or a misspelled setting is refused, with the line number.
+- `slugline:format --check` passes on every documentary, and a one-sentence edit is a one-line diff.
 - The Christmas films build exactly as before.
 
 ## What happens to the wikitext work

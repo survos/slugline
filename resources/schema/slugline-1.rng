@@ -60,7 +60,7 @@
         <zeroOrMore>
           <choice>
             <element name="say"><attribute name="as"/><text/></element>
-            <element name="cite"><attribute name="ref"><list><oneOrMore><data type="token"><param name="pattern">[A-Z][A-Z0-9]*</param></data></oneOrMore></list></attribute><empty/></element>
+            <element name="cite"><attribute name="ref"><data type="token"><param name="pattern">[A-Z][A-Z0-9]*</param></data></attribute><empty/></element>
           </choice>
         </zeroOrMore>
       </mixed>
