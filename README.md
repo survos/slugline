@@ -177,6 +177,15 @@ vendor/bin/slugline-lint --known=voice:data/voices data/scripts/*.fountain
 
 It exits 1 if there is any error; warnings alone exit 0.
 
+## Lantern (strict XML)
+
+Lantern is the strict-XML form of the same stories (`.lantern.xml`): scripts, the catalog their relations
+point into, and a site manifest. The classes in `src/Lantern` are the schema: `Lantern::read()` streams a file
+into them through sabre/xml, `Lantern::write()` writes the one saved layout (so diffs stay small),
+`Lantern::validate()` checks the RelaxNG grammar generated from them, and `Lantern::unresolved()` checks the
+relations against `CatalogKeys::fromOmc()`. `FountainToLantern` converts annotated Fountain. See
+[docs/lantern-format.md](docs/lantern-format.md); slugline-bundle has the `lantern:*` commands.
+
 ## Moving rph and rut over
 
 This comes after the package is published and registered on Packagist; neither app uses it yet.

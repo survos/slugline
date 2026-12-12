@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site xmlns="https://survos.com/ns/lantern/1">
+  <title>Lantern</title>
+  <catalog-file id="staying-rural" href="catalog/staying-rural.lantern.xml"/>
+  <catalog-file id="xmas" href="catalog/xmas.lantern.xml"/>
+  <script-file id="staying-rural" href="scripts/staying-rural.lantern.xml"/>
+  <script-file id="harris-letter" href="scripts/harris-letter.lantern.xml"/>
+  <script-file id="zoning-hearing-1973" href="scripts/zoning-hearing-1973.lantern.xml"/>
+  <script-file id="christmas-facing-west" href="scripts/christmas-facing-west.lantern.xml"/>
+</site>

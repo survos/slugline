@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<script xmlns="https://survos.com/ns/lantern/1" vocabulary="slugline/1" assets="omc:xmas" status="draft" drafted="2026-11-23">
+  <title>Christmas, Facing West (Teaser)</title>
+  <credit>Teaser trailer, plain-dialogue draft</credit>
+  <part title="Stage 1: She refuses, then she has to come home">
+    <scene id="01" heading="INT. MANHATTAN OFFICE - NIGHT" place="office" at="0:00" dur="9">
+      <summary>Jess turns down Christmas; the siren answers for her.</summary>
+      <shot id="01a" img="black" framing="BLACK" dur="2">Black.</shot>
+      <amb ref="office-hvac" do="in"/>
+      <amb ref="keyboard" do="in"/>
+      <shot id="01b" img="office-airshaft" size="MS" on="JESS" move="push-in/slow">
+        Jess at her desk at nine at night.
+        Her window faces a brick airshaft lit by someone else's fluorescent light.
+      </shot>
+      <line id="01c" speaker="JESS" to="CAROL" act="placate">
+        <direction>still typing, apologizing</direction>
+        <emo worried="2" guilty="1"/>
+        Mom, I'm sorry.
+        I can't come home for Christmas this year.
+        Work is crazy.
+      </line>
+      <line id="01d" speaker="CAROL" to="JESS" act="disarm" fx="phone" pace="slow">
+        <direction>on the phone; warm, unhurried, a woman who has never once raised her voice to win</direction>
+        <emo affectionate="2"/>
+        Oh, honey.
+        I understand.
+      </line>
+      <sfx ref="vehicle.siren-approach" fx="phone"/>
+      <shot id="01e">A siren rises on Carol's end of the line only.</shot>
+      <amb ref="keyboard" do="out"/>
+      <line id="01f" speaker="JESS" act="probe" pre="0.6">
+        <direction>typing stops</direction>
+        <emo worried="2"/>
+        Mom?
+        Is that a siren?
+      </line>
+      <line id="01g" speaker="CAROL" act="reassure" fx="phone">
+        <direction>pleasant, as if it's the mailman</direction>
+        <emo content="2"/>
+        Don't worry, sweetheart.
+        I think it's for me.
+      </line>
+      <mus ref="theme" do="in" from="sfx:vehicle.siren-approach"/>
+      <amb ref="office-hvac" do="out"/>
+      <shot id="01h">The siren bends down in pitch and becomes a single piano note.</shot>
+    </scene>
+    <scene id="02" heading="INT./EXT. JESS'S TESLA, ROUTE 422 - NIGHT" place="route-422" at="0:09" dur="4">
+      <summary>She promises work: two days.</summary>
+      <mus ref="theme" do="play"/>
+      <shot id="02a" img="tesla-422-sleet" size="MCU" on="JESS" move="push-in/slow">
+        Sleet in the headlights.
+        Jess grips the wheel, still in her office clothes.
+      </shot>
+      <sfx ref="voice.murmur-indistinct" fx="car-speaker"/>
+      <shot id="02b">Her boss is a faint, impatient murmur over the car speaker.</shot>
+      <line id="02c" speaker="JESS" act="bargain">
+        <direction>hiding the panic</direction>
+        <emo confident="1" worried="2"/>
+        My mom's in the hospital.
+        Two days.
+        I'll be back in two days, I promise.
+      </line>
+    </scene>
+    <scene id="03" heading="INT./EXT. HOSTETTER HOUSE, ANNVILLE - NIGHT" place="house-yard" at="0:13" dur="7">
+      <summary>She comes home. The injury is real, small and funny.</summary>
+      <shot id="03a" img="annville-main-street" size="ELS" move="pan-right/slow">Main Street, lights strung across it.</shot>
+      <card id="03b" kind="lower-third">ANNVILLE, PENNSYLVANIA</card>
+      <shot id="03c" img="yard-snowman-ladder" size="LS">In the yard, an inflatable snowman lies half-deflated beside a fallen ladder.</shot>
+      <sfx ref="door.storm-door-bang"/>
+      <amb ref="tv-low" do="in"/>
+      <shot id="03d" img="carol-recliner" size="MS" on="CAROL">
+        The storm door bangs open and lets snow in.
+        Carol in her recliner, walking boot propped up, surrounded by neighbors' casseroles.
+        Jess in the doorway, coat on, bag in hand.
+      </shot>
+    </scene>
+  </part>
+</script>

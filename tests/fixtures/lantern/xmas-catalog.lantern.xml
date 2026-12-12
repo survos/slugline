@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog xmlns="https://survos.com/ns/lantern/1" id="xmas" title="Christmas, Facing West">
+  <character key="BEN" name="BEN">
+    An Annville mechanic with practical competence and an easy, dry sense of humor.
+    More self-assured than the boy Jess remembers.
+    Listens before speaking and helps without making a performance of it.
+    His vulnerability is expecting Jess to leave, not social awkwardness.
+  </character>
+  <character key="CAROL" name="CAROL">
+    Jess’s mother, rooted in Annville.
+    Warm and independent, with a deadpan ability to make alarming news sound ordinary.
+    She wants her daughter home but does not guilt her into staying.
+    A small ankle fracture and white cast limit her movement; they do not make her frail.
+  </character>
+  <character key="CROWD" name="CROWD">
+    Families and neighbors at the Annville tree lighting, a mixture of adults and children.
+    Their countdown should feel shared and slightly uneven.
+  </character>
+  <character key="DOT" name="DOT">
+    An observant Annville local who has seen enough winters and romantic disasters to be difficult to surprise.
+    Economical with words, dry rather than cruel, loyal to Carol.
+    A distinct person, not a generic eccentric-old-lady gag.
+  </character>
+  <character key="JESS" name="JESS">
+    Raised in Annville; now building a career in New York. Capable, funny and overcommitted.
+    She mistakes being constantly needed for belonging.
+    Returning for Carol reveals how much she misses being known without having to perform.
+    Her impatience should expose worry, not contempt for the town.
+  </character>
+  <character key="PA VOLUNTEER" name="PA VOLUNTEER">
+    A cheerful local volunteer leading the Annville tree-lighting countdown.
+    Knows the crowd, enthusiastic without sounding like a professional announcer.
+  </character>
+  <character key="RAY" name="RAY">
+    Ben’s uncle, the person Ben addresses at the garage when he admits he expects Jess to leave.
+    No spoken line or visible appearance is currently specified; do not invent a performance merely to fill the profile.
+  </character>
+  <location key="bedroom" name="Jess’s childhood bedroom">Narrow bed, quilted bedspread and high-school pennant.</location>
+  <location key="farm-lane" name="Farm lane">Wide snowy field facing the low orange winter sun, seen from a pickup.</location>
+  <location key="garage" name="Kreider’s Auto">
+    Snowy forecourt, KREIDER’S AUTO sign above two service bays and warm office windows.
+    Interior: tools, heater and workbench.
+  </location>
+  <location key="garage-office" name="Garage office">Cramped office with a desk and landline; warm space-heater light.</location>
+  <location key="house-yard" name="Hostetter house yard">Half-deflated snowman, fallen ladder and partly hung lights.</location>
+  <location key="living-room" name="Hostetter living room">Cozy cluttered living room; recliner, casseroles, television and storm door.</location>
+  <location key="main-street" name="Annville Main Street">Pennsylvania brick storefronts, Christmas lights and snowy sidewalks.</location>
+  <location key="office" name="Manhattan office">A late-night office with a window facing a brick airshaft; laptop glow and cold fluorescent light.</location>
+  <location key="route-422" name="Route 422">A rural highway in sleet at night, seen through Jess’s windshield.</location>
+  <location key="square" name="Annville town square">Bundled crowd, gazebo and Christmas tree, initially unlit.</location>
+  <location key="turkey-hill" name="Turkey Hill charging area">Story setting: Turkey Hill convenience store and charging spaces on a slushy forecourt, with a parked snowplow nearby.</location>
+  <image key="annville-main-street" kind="image">img:annville-main-street</image>
+  <image key="bag-on-bed" kind="image">img:bag-on-bed</image>
+  <image key="ben-caught" kind="image">img:ben-caught</image>
+  <image key="ben-wiping-hands" kind="image">img:ben-wiping-hands</image>
+  <image key="black" kind="image">img:black</image>
+  <image key="bumper-plow" kind="image">img:bumper-plow</image>
+  <image key="carol-pie-phone" kind="image">img:carol-pie-phone</image>
+  <image key="carol-recliner" kind="image">img:carol-recliner</image>
+  <image key="cracked-sensor" kind="image">img:cracked-sensor</image>
+  <image key="doorway-1" kind="image">img:doorway-1</image>
+  <image key="doorway-2" kind="image">img:doorway-2</image>
+  <image key="doorway-3" kind="image">img:doorway-3</image>
+  <image key="dot-blaze-cap" kind="image">img:dot-blaze-cap</image>
+  <image key="field-last-light" kind="image">img:field-last-light</image>
+  <image key="garage-boots" kind="image">img:garage-boots</image>
+  <image key="hand-on-cheek" kind="image">img:hand-on-cheek</image>
+  <image key="jess-backing-out" kind="image">img:jess-backing-out</image>
+  <image key="jess-coffee-tray" kind="image">img:jess-coffee-tray</image>
+  <image key="jess-in-crowd" kind="image">img:jess-in-crowd</image>
+  <image key="jess-profile-sunset" kind="image">img:jess-profile-sunset</image>
+  <image key="jess-thin-coat" kind="image">img:jess-thin-coat</image>
+  <image key="jess-tray-crunch" kind="image">img:jess-tray-crunch</image>
+  <image key="office-airshaft" kind="image">img:office-airshaft</image>
+  <image key="phone-tyler" kind="image">img:phone-tyler</image>
+  <image key="ref-ben" kind="image">img:ref-ben</image>
+  <image key="ref-carol" kind="image">img:ref-carol</image>
+  <image key="ref-jess" kind="image">img:ref-jess</image>
+  <image key="square-crowd" kind="image">img:square-crowd</image>
+  <image key="tesla-422-sleet" kind="image">img:tesla-422-sleet</image>
+  <image key="tree-bokeh" kind="image">img:tree-bokeh</image>
+  <image key="truck-empty" kind="image">img:truck-empty</image>
+  <image key="truck-rear-window" kind="image">img:truck-rear-window</image>
+  <image key="turkey-hill-dawn" kind="image">img:turkey-hill-dawn</image>
+  <image key="yard-snowman-ladder" kind="image">img:yard-snowman-ladder</image>
+  <sound key="comedy" kind="mus">mus:comedy</sound>
+  <sound key="comedy-resolve" kind="mus">mus:comedy-resolve</sound>
+  <sound key="comedy-sting" kind="mus">mus:comedy-sting</sound>
+  <sound key="store-carol" kind="mus">mus:store-carol</sound>
+  <sound key="tannenbaum" kind="mus">mus:tannenbaum</sound>
+  <sound key="theme-drop" kind="mus">mus:theme-drop</sound>
+  <sound key="theme-hold" kind="mus">mus:theme-hold</sound>
+  <sound key="theme-in" kind="mus">mus:theme-in</sound>
+  <sound key="theme-play" kind="mus">mus:theme-play</sound>
+  <sound key="theme-resolve" kind="mus">mus:theme-resolve</sound>
+  <sound key="theme-swell" kind="mus">mus:theme-swell</sound>
+  <sound key="crowd-murmur" kind="amb">amb:crowd-murmur</sound>
+  <sound key="crows-distant" kind="amb">amb:crows-distant</sound>
+  <sound key="heater-fan" kind="amb">amb:heater-fan</sound>
+  <sound key="keyboard" kind="amb">amb:keyboard</sound>
+  <sound key="office-hvac" kind="amb">amb:office-hvac</sound>
+  <sound key="shop-radio" kind="amb">amb:shop-radio</sound>
+  <sound key="space-heater" kind="amb">amb:space-heater</sound>
+  <sound key="truck-idle" kind="amb">amb:truck-idle</sound>
+  <sound key="tv-low" kind="amb">amb:tv-low</sound>
+  <sound key="wind-field" kind="amb">amb:wind-field</sound>
+  <sound key="bells.sleigh" kind="sfx">sfx:bells.sleigh</sound>
+  <sound key="crowd.cheer-ooh" kind="sfx">sfx:crowd.cheer-ooh</sound>
+  <sound key="debris.ice-fall" kind="sfx">sfx:debris.ice-fall</sound>
+  <sound key="door.store-chime" kind="sfx">sfx:door.store-chime</sound>
+  <sound key="door.storm-door-bang" kind="sfx">sfx:door.storm-door-bang</sound>
+  <sound key="electric.relay-clunk" kind="sfx">sfx:electric.relay-clunk</sound>
+  <sound key="foley.cardboard-crunch" kind="sfx">sfx:foley.cardboard-crunch</sound>
+  <sound key="foley.creeper-roll" kind="sfx">sfx:foley.creeper-roll</sound>
+  <sound key="impact.bumper-plow" kind="sfx">sfx:impact.bumper-plow</sound>
+  <sound key="phone.vibrate-dash" kind="sfx">sfx:phone.vibrate-dash</sound>
+  <sound key="tool.impact-wrench" kind="sfx">sfx:tool.impact-wrench</sound>
+  <sound key="vehicle.engine-off" kind="sfx">sfx:vehicle.engine-off</sound>
+  <sound key="vehicle.engine-tick" kind="sfx">sfx:vehicle.engine-tick</sound>
+  <sound key="vehicle.ev-pedestrian-hum" kind="sfx">sfx:vehicle.ev-pedestrian-hum</sound>
+  <sound key="vehicle.siren-approach" kind="sfx">sfx:vehicle.siren-approach</sound>
+  <sound key="voice.murmur-indistinct" kind="sfx">sfx:voice.murmur-indistinct</sound>
+</catalog>

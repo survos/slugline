@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<script xmlns="https://survos.com/ns/lantern/1" vocabulary="slugline/1" assets="staying-rural" story="rutado:rappahannock:staying-rural" status="draft" author="Claude Opus 5.5" drafted="2026-12-08">
+  <title>Staying rural</title>
+  <subtitle>Rappahannock County, Virginia</subtitle>
+  <dek>How a county at the foot of the Blue Ridge chose to stay farm country, told through the Rappahannock News</dek>
+  <note>
+    <p>
+      Each fact comes from a cited source: Rappahannock News articles read from the archive's text (rappnews4909), checked line by line, and the U.S. Census.
+      The Rappahannock News is under copyright and is used by permission: its pages, its photographs and its reporting.
+      The other pictures are public-domain photographs from the Library of Congress (Farm Security Administration, 1936 and 1940; Historic American Buildings Survey).
+    </p>
+    <p>
+      The people quoted speak in simulated voices; no recordings of them exist.
+      Their words are as printed.
+    </p>
+    <p>Each picture dates from the years the narration is describing: Rappahannock News photographs and pages for 1965–2007, a 1940 Farm Security Administration photograph where the narration names it, and a census map and a 2010 aerial of Loudoun County for the closing.</p>
+    <p>Two shorts are cut from this film: <link to="script:harris-letter">Vinyl honky-tonks</link>, the Harris letter read over its page, and <link to="script:zoning-hearing-1973">The 1973 hearing</link>.</p>
+  </note>
+  <scene id="01" title="Staying rural">
+    <shot id="01m" img="map-1866">
+      Map of Rappahannock County, Virginia, drawn by Jed. Hotchkiss in March 1866.
+      Library of Congress.
+    </shot>
+    <shot id="01c" img="clip-2026" headline="Congressman makes his case" quote="Rappahannock County doesn’t have a stoplight. Loudoun County is the data center capital of the world." attribution="Rappahannock News, October 22, 2026">"Congressman makes his case", Rappahannock News, October 22, 2026.</shot>
+    <line id="01d" speaker="NARRATOR" ext="V.O.">
+      Rappahannock County has more cattle than people.
+      This fall the front page of the Rappahannock News put it this way: "Rappahannock County doesn’t have a stoplight.
+      Loudoun County is the data center capital of the world."<cite ref="R16"/><cite ref="R17"/>
+    </line>
+    <shot id="01a" img="farmland">
+      Farmland in Rappahannock County, January 1940.
+      Photograph by Arthur Rothstein.
+    </shot>
+    <line id="01b" speaker="NARRATOR" ext="V.O.">
+      In <say as="nineteen forty">1940</say> the county was farmland, and much of it still is.
+      That did not happen by accident.<cite ref="L1"/>
+    </line>
+  </scene>
+  <scene id="02" title="Standing room only">
+    <shot id="02a" img="paper-1965">
+      Moving day at the courthouse: the County Agent's office moves out, February 1965.
+      Rappahannock News.
+    </shot>
+    <line id="02b" speaker="NARRATOR" ext="V.O.">
+      In January <say as="of nineteen sixty-five,">1965</say> the county held a hearing on its first zoning law.
+      The paper reported a crowd too big for the room.
+      The courtroom was full, with standing room only.
+      More people spilled down the steps into the hall below.<cite ref="R1"/>
+    </line>
+    <shot id="02c" img="clip-1965" headline="Large Assembly Debates Pros, Cons Of County Zoning Proposal" quote="infringed too deeply on the rights of landowners and residents" attribution="Rappahannock News, February 4, 1965">"Large Assembly Debates Pros, Cons Of County Zoning Proposal", Rappahannock News, February 4, 1965.</shot>
+    <line id="02d" speaker="NARRATOR" ext="V.O.">
+      Most who spoke agreed the county needed some regulations.
+      But this ordinance, they said, "infringed too deeply on the rights of landowners and residents."<cite ref="R1"/>
+    </line>
+  </scene>
+  <scene id="03" title="Vinyl honky-tonks">
+    <shot id="03a" img="clip-harris" headline="Letter To Editor" quote="Surely in time lack of zoning will also bring us smudgey smokestacks, foul acrid air, vinyl honky-tonks, cheap signboards and dusty rock quarries." attribution="Rappahannock News, October 28, 1965">
+      A letter to the editor, Rappahannock News, October 28, 1965.
+      The quote is marked, then lifted out as he speaks.
+    </shot>
+    <line id="03b" speaker="NARRATOR" ext="V.O.">
+      By fall nothing had passed.
+      Edward A. Harris of Huntly wrote to the paper.<cite ref="R2"/>
+    </line>
+    <line id="03c" speaker="HARRIS" ext="V.O.">
+      Surely in time lack of zoning will also bring us smudgey smokestacks, foul acrid air, vinyl honky-tonks, cheap signboards and dusty rock quarries.
+      <lower-third portrait="yes">
+        <l>Edward A. Harris, Huntly</l>
+        <l>Letter to the editor, Oct. 28, 1965</l>
+        <l><i>simulated voice</i></l>
+      </lower-third>
+    </line>
+    <shot id="03p" img="quarry-1965" move="pan-right/slow">
+      The Flint Hill Stone Company quarry pit, November 1965, a week after the letter.
+      Rappahannock News.
+    </shot>
+    <line id="03d" speaker="NARRATOR" ext="V.O.">There was already a quarry near Flint Hill.<cite ref="R2"/></line>
+  </scene>
+  <scene id="04" title="Around the table">
+    <shot id="04a" img="paper-1966">
+      The Zoning and Planning Commission at the courthouse, March 1966: E. M. Jones, J. Newbill Miller, George H. Davis Jr. and C. E. Johnson among them.
+      Rappahannock News.
+    </shot>
+    <line id="04b" speaker="NARRATOR" ext="V.O.">
+      By March <say as="of nineteen sixty-six,">1966</say> the Zoning and Planning Commission was finishing the ordinances.
+      Two of the men at that meeting, George H. Davis <say as="Junior,">Jr.</say> and C. E. Johnson, come back later in this story.<cite ref="R13"/>
+    </line>
+  </scene>
+  <scene id="05" title="Five to one">
+    <shot id="05a" img="clip-1966" headline="Supervisors Adopt Zoning Ordinances" quote="most present spoke in favor of the ordinances" attribution="Rappahannock News, July 7, 1966">"Supervisors Adopt Zoning Ordinances", Rappahannock News, July 7, 1966.</shot>
+    <line id="05b" speaker="NARRATOR" ext="V.O.">
+      A year before, the paper said, the public had generally rejected the ordinances.
+      At the July hearing, most present spoke in favor of the ordinances.
+      Five Supervisors voted to adopt them.
+      One voted against.<cite ref="R3"/>
+    </line>
+  </scene>
+  <scene id="06" title="Stricter rules">
+    <shot id="06a" img="paper-1973" move="push-in/slow" focus="40,22">
+      Fanning Baumgardner, adviser to the planning commission, explains the amendments at the hearing, September 1973.
+      Rappahannock News.
+    </shot>
+    <line id="06b" speaker="NARRATOR" ext="V.O.">
+      By <say as="nineteen seventy-three,">1973</say> the county was writing stricter rules.
+      At a hearing that September, Fanning Baumgardner walked the crowd through them.
+      The smallest lot would be five acres in the farm zone.
+      Twenty-five in the conservation zone, on the steeper land.<cite ref="R4"/><cite ref="R14"/>
+    </line>
+    <line id="06d" speaker="NARRATOR" ext="V.O.">He told them what the rules were for.<cite ref="R4"/></line>
+    <line id="06e" speaker="BAUMGARDNER" ext="V.O.">
+      These ordinances are not just a bunch of regulations, but are intended to achieve the purpose of providing for the health, safety and welfare of the community, and of avoiding congestion and to protect property values.
+      <lower-third portrait="yes">
+        <l>Fanning Baumgardner, planning adviser</l>
+        <l>Hearing, Sept. 1973</l>
+        <l><i>simulated voice</i></l>
+      </lower-third>
+    </line>
+  </scene>
+  <scene id="07" title="A month in Arlington">
+    <shot id="07p" img="davis-1973" move="push-in/slow" focus="46,24">
+      George H. Davis Jr., Commonwealth's Attorney, prepares to testify at the Vepco hearing in Washington, April 1973.
+      Rappahannock News.
+    </shot>
+    <line id="07b" speaker="NARRATOR" ext="V.O.">
+      George H. Davis <say as="Junior">Jr.</say> was now the Commonwealth's Attorney.
+      He told the hearing why it could not wait.<cite ref="R4"/>
+    </line>
+    <line id="07d" speaker="DAVIS" ext="V.O.">
+      The same pressures are now hitting Rappahannock, and they're increasing every day.
+      It practically amounts to an emergency situation.<cite ref="R4"/>
+      <lower-third portrait="yes">
+        <l>George H. Davis Jr., Commonwealth's Attorney</l>
+        <l>Hearing, Sept. 1973</l>
+        <l><i>simulated voice</i></l>
+      </lower-third>
+    </line>
+    <shot id="07a" img="clip-davis" headline="Rappahannock zoning" quote="Property that costs you $150 a year here would cost you $150 a month in Arlington and Fairfax." attribution="Rappahannock News, September 6, 1973">"Rappahannock zoning", Rappahannock News, September 6, 1973.</shot>
+    <line id="07e" speaker="NARRATOR" ext="V.O.">To those who complained about county taxes, he said:<cite ref="R4"/></line>
+    <line id="07c" speaker="DAVIS" ext="V.O.">
+      Property that costs you <say as="a hundred and fifty dollars">$150</say> a year here would cost you <say as="a hundred and fifty dollars">$150</say> a month in Arlington and Fairfax.
+      <lower-third portrait="yes">
+        <l>George H. Davis Jr., Commonwealth's Attorney</l>
+        <l>Hearing, Sept. 1973</l>
+        <l><i>simulated voice</i></l>
+      </lower-third>
+    </line>
+  </scene>
+  <scene id="08" title="Five acres">
+    <shot id="08p" img="hay-1972" move="push-in/slow" focus="50,35">
+      Baled hay on Herbert Foster's seven-acre plot in Flint Hill, August 1972.
+      Rappahannock News.
+    </shot>
+    <line id="08b" speaker="NARRATOR" ext="V.O.">
+      Then came the questions.
+      A man from Chester Gap had one.<cite ref="R5"/>
+    </line>
+    <line id="08c" speaker="CHESTER GAP MAN" ext="V.O.">Could I buy one acre and build on it?</line>
+    <shot id="08a" img="clip-chestergap" quote="Otherwise, you'd have to have five acres!" attribution="Rappahannock News, September 6, 1973">"Zoning, subdivision hearing", Rappahannock News, September 6, 1973.</shot>
+    <line id="08d" speaker="DAVIS" ext="V.O.">
+      Not unless it was recorded already.
+      Otherwise, you'd have to have five acres!
+      <lower-third portrait="yes">
+        <l>George H. Davis Jr., answering</l>
+        <l>Hearing, Sept. 1973</l>
+        <l><i>simulated voice</i></l>
+      </lower-third>
+    </line>
+  </scene>
+  <scene id="09" title="Buy a tractor">
+    <shot id="09p" img="tractor-1973" move="push-in/slow" focus="45,45">
+      Roy Lee Knighting on his tractor, helping a neighbor bring in a hay crop, June 1973.
+      Rappahannock News.
+    </shot>
+    <line id="09b" speaker="NARRATOR" ext="V.O.">
+      The man thought an acre was enough.
+      Mrs. Alice Wood thought twenty-five acres an awkward size for a house.<cite ref="R5"/><cite ref="R6"/>
+    </line>
+    <line id="09c" speaker="WOOD" ext="V.O.">
+      You'd have to buy a tractor and machinery to keep it down.
+      <lower-third portrait="yes">
+        <l>Mrs. Alice Wood</l>
+        <l>Hearing, Sept. 1973</l>
+        <l><i>simulated voice</i></l>
+      </lower-third>
+    </line>
+  </scene>
+  <scene id="10" title="The exception the rule">
+    <shot id="10a" img="paper-1975-race">
+      A barn below the mountains at a point-to-point race, March 1975.
+      Photograph by Ray Dilley, Rappahannock News.
+    </shot>
+    <line id="10b" speaker="NARRATOR" ext="V.O.">
+      In <say as="nineteen seventy-five,">1975</say> the heirs of J. L. Williams asked to divide their <say as="thirty-seven-acre">37-acre</say> homeplace among the family.
+      The farm zone's smallest lot was now <say as="twenty-five">25</say> acres.
+      A parent could give a two-acre lot to as many as five children.
+      There were six heirs.<cite ref="R7"/><cite ref="R8"/>
+    </line>
+    <shot id="10g" img="paper-1975">
+      Cutting corn for silage on the Ada Road, October 1975.
+      Photograph by Tom Hill, Rappahannock News.
+    </shot>
+    <line id="10f" speaker="NARRATOR" ext="V.O.">
+      Their attorney, T. C. Lea, said their ancestors "were here as slaves and have helped to bring this county forward."
+      Davis warned that the Supervisors were in danger of "making the exception the rule."<cite ref="R7"/><cite ref="R8"/>
+    </line>
+    <shot id="11a" img="clip-luke" headline="Williams rezoning is denied" quote="We made our compromise when we allowed parents to give as many as five lots to their children." attribution="Rappahannock News, December 11, 1975">"Williams rezoning is denied", Rappahannock News, December 11, 1975.</shot>
+    <line id="11b" speaker="NARRATOR" ext="V.O.">
+      In December the Supervisors said no.
+      Supervisor Pete Luke explained.<cite ref="R8"/>
+    </line>
+    <line id="11c" speaker="LUKE" ext="V.O.">
+      We made our compromise when we allowed parents to give as many as five lots to their children.
+      <lower-third portrait="yes">
+        <l>Pete Luke, Supervisor</l>
+        <l>Dec. 1975</l>
+        <l><i>simulated voice</i></l>
+      </lower-third>
+    </line>
+  </scene>
+  <scene id="11" title="687 to 257">
+    <shot id="12a" img="paper-1974">
+      Sheep farmer Tom Lee, August 1974.
+      Photograph by Pekay Pettus, Rappahannock News.
+    </shot>
+    <line id="12b" speaker="NARRATOR" ext="V.O.">
+      Rules alone could not keep the farms.
+      In <say as="nineteen seventy-four,">1974</say> the paper found Tom Lee still raising sheep.
+      But sheep farmers were dwindling, it said.<cite ref="R15"/>
+    </line>
+    <shot id="12c" img="clip-1979" quote="the total number of farms in Rappahannock" attribution="Rappahannock News, April 26, 1979">The draft comprehensive plan's chapter on agriculture, Rappahannock News, April 26, 1979.</shot>
+    <line id="12d" speaker="NARRATOR" ext="V.O.">
+      A <say as="nineteen seventy-nine">1979</say> draft of the county plan counted the total number of farms in Rappahannock.
+      In <say as="nineteen forty-nine,">1949</say> there were <say as="six hundred and eighty-seven.">687.</say>
+      By <say as="nineteen seventy-four,">1974</say> there were <say as="two hundred and fifty-seven.">257.</say><cite ref="R9"/>
+    </line>
+  </scene>
+  <scene id="12" title="Its second century">
+    <shot id="13c" img="clip-1980" headline="Supervisors Approve First AFD and Comprehensive Plan" quote="heavy emphasis on preserving farming and farm land from the pressures of urban sprawl" attribution="Rappahannock News, July 10, 1980">"Supervisors Approve First AFD and Comprehensive Plan", Rappahannock News, July 10, 1980.</shot>
+    <line id="13b" speaker="NARRATOR" ext="V.O.">
+      In July <say as="of nineteen eighty,">1980</say> the Supervisors adopted the county's first comprehensive plan.
+      The vote was unanimous.
+      The plan, the paper said, put "heavy emphasis on preserving farming and farm land from the pressures of urban sprawl."<cite ref="R10"/>
+    </line>
+    <shot id="13a" img="paper-1980-apples">
+      The apple harvest begins, September 1980.
+      Photograph by S. Latham, Rappahannock News.
+    </shot>
+    <line id="13d" speaker="NARRATOR" ext="V.O.">
+      They also approved C. E. Johnson's <say as="seven-hundred-and-fifty-acre">750-acre</say> agricultural and forestal district.
+      It helped keep the Johnson family farm in farming, for its second century.<cite ref="R10"/>
+    </line>
+    <shot id="13e" img="paper-1980-stand">
+      Emma Swindler's Hy-Way Fruit Stand near Sperryville, October 1980.
+      Photograph by S. Latham, Rappahannock News.
+    </shot>
+  </scene>
+  <scene id="13" title="Forty square miles">
+    <shot id="14a" img="paper-2007-irwin">
+      Phil Irwin on his land at Caledonia Farm, September 2007.
+      Photograph by Matt Peikey, Rappahannock News.
+    </shot>
+    <line id="14b" speaker="NARRATOR" ext="V.O.">
+      Then landowners began to give up the right to build.
+      A conservation easement keeps land open for good.
+      In <say as="two thousand seven,">2007</say> the estate of Charles E. Johnson <say as="the Fourth">IV</say> gave one on <say as="three hundred">300</say> acres.<cite ref="R11"/>
+    </line>
+    <shot id="14c" img="clip-2007" headline="40 square miles now easement protected" quote="just over 40 square miles" attribution="Rappahannock News, December 6, 2007">"40 square miles now easement protected", Rappahannock News, December 6, 2007.</shot>
+    <line id="14d" speaker="NARRATOR" ext="V.O.">
+      By that December, easements covered <say as="twenty-five thousand, seven hundred and seventy-three">25,773</say> acres.
+      That is just over forty square miles.
+      Nearly a fifth of the county's private land.<cite ref="R12"/>
+    </line>
+  </scene>
+  <scene id="14" title="Darker skies">
+    <shot id="14p" img="milky-way-2026" move="tilt-up/slow">
+      The Milky Way over Rappahannock County.
+      Rappahannock News, March 2026.
+    </shot>
+    <line id="14q" speaker="NARRATOR" ext="V.O.">
+      The same argument came back over the lights.
+      In <say as="twenty fifteen,">2015</say> a hearing on darker skies packed the house again.
+      People spoke on both sides, and the Supervisors took no action.
+      In <say as="twenty nineteen,">2019</say> the county park became an International Dark Sky Park. In <say as="twenty twenty-six,">2026</say> the state's attorney general said the county could not make anyone change the lights they already had.
+      But it could protect the night sky the way it had protected the land: through its zoning ordinance.<cite ref="R18"/><cite ref="R19"/><cite ref="R20"/>
+    </line>
+  </scene>
+  <scene id="15" title="Vote by vote">
+    <shot id="15a" img="va-growth">Rappahannock and Loudoun counties, one dot for every 1,000 people, U.S. Census 1950 to 2020.</shot>
+    <line id="15b" speaker="NARRATOR" ext="V.O.">
+      In <say as="nineteen fifty,">1950</say> Rappahannock had <say as="six thousand, one hundred and twelve">6,112</say> people.
+      In <say as="twenty twenty,">2020</say> it had <say as="seven thousand, three hundred and forty-eight.">7,348.</say><cite ref="K"/>
+    </line>
+    <shot id="15p" img="loudoun-2010">
+      Brambleton, Loudoun County: subdivisions spreading over farm fields, 2010.
+      Photograph by La Citta Vita, Wikimedia Commons (CC BY-SA 2.0).
+    </shot>
+    <line id="15c" speaker="NARRATOR" ext="V.O.">
+      Loudoun County, closer to Washington, grew from <say as="twenty-one thousand">21,147</say> to <say as="more than four hundred and twenty thousand.">420,959.</say>
+      Rappahannock did not stop time.
+      It chose, vote by vote, what to keep.<cite ref="K"/>
+    </line>
+  </scene>
+</script>

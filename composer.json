@@ -11,6 +11,10 @@
     ],
     "require": {
         "php": "^8.4",
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "ext-xmlreader": "*",
+        "sabre/xml": "^4.0",
         "symfony/yaml": "^7.4 || ^8.0"
     },
     "autoload": {
