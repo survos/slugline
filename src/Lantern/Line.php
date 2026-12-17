@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 namespace Survos\Slugline\Lantern;
 
-use Survos\Slugline\Xml\Mapping\Attr;
-use Survos\Slugline\Xml\Mapping\Child;
-use Survos\Slugline\Xml\Mapping\Element;
-use Survos\Slugline\Xml\Mapping\MixedContent;
-use Survos\Slugline\Xml\Mapping\Ref;
-use Survos\Slugline\Xml\Mapping\TextChild;
+use Survos\XmlMapper\Mapping\Attr;
+use Survos\XmlMapper\Mapping\Child;
+use Survos\XmlMapper\Mapping\Element;
+use Survos\XmlMapper\Mapping\MixedContent;
+use Survos\XmlMapper\Mapping\Ref;
+use Survos\XmlMapper\Mapping\TextChild;
 
 /** Something said: a cue and its speech, with performance directions before the words. */
 #[Element('line')]

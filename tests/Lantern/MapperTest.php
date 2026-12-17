@@ -8,7 +8,7 @@ use PHPUnit\Framework\TestCase;
 use Survos\Slugline\Lantern\Catalog;
 use Survos\Slugline\Lantern\Lantern;
 use Survos\Slugline\Lantern\Script;
-use Survos\Slugline\Xml\Mapper;
+use Survos\XmlMapper\Mapper;
 
 /** The Mapper's own guarantees, apart from any one file. */
 final class MapperTest extends TestCase

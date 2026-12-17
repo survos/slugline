@@ -1,5 +1,7 @@
 # Fountain and story.v1
 
+> Legacy compatibility reference. Fountain authoring is deprecated in Bardado and Scriptado. See the [Lantern workflow](../README.md).
+
 **Status:** proposal for Tac. Nothing here changes [story-contract](https://github.com/tacman/story-contract) yet. Every field proposed below is allowed today, because story.v1 has `additionalProperties: true` on the story, block, credit and ref objects. The proposal is to document these fields and add them to the schema, so readers can rely on them.
 
 `Survos\Slugline\Story\StoryMapper` converts both ways:

@@ -1,7 +1,6 @@
-# Plan: documentaries in strict XML, fiction in Fountain
+# Historical proposal for documentary XML
 
-Status: decided 2026-12-11 (Tac: "Strict XML"). Replaces the wikitext proposal from earlier that
-day.
+**Superseded.** [Lantern](lantern-format.md) is now used for both documentary and fiction scripts. This December 2026 design note describes the earlier prototype, including its hand-written schema. See the [current API](../README.md) for implementation guidance.
 
 ## Decision
 

@@ -4,11 +4,11 @@ declare(strict_types=1);
 
 namespace Survos\Slugline\Lantern;
 
-use Survos\Slugline\Xml\Mapping\Attr;
-use Survos\Slugline\Xml\Mapping\Children;
-use Survos\Slugline\Xml\Mapping\Element;
-use Survos\Slugline\Xml\Mapping\Ref;
-use Survos\Slugline\Xml\Mapping\TextChild;
+use Survos\XmlMapper\Mapping\Attr;
+use Survos\XmlMapper\Mapping\Children;
+use Survos\XmlMapper\Mapping\Element;
+use Survos\XmlMapper\Mapping\Ref;
+use Survos\XmlMapper\Mapping\TextChild;
 
 /** A scene. Documentaries give it a title; fiction a heading (INT. OFFICE - NIGHT) and a place. */
 #[Element('scene')]

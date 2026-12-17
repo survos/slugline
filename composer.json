@@ -1,9 +1,12 @@
 {
     "name": "survos/slugline",
-    "description": "Annotated Fountain screenplays: parse, write and lint [[key=value]] notes against a versioned vocabulary.",
+    "description": "Read, write and validate Lantern XML scripts, catalogs and site manifests. Import, parse and lint annotated Fountain screenplays.",
     "type": "library",
     "license": "MIT",
     "keywords": [
+        "lantern",
+        "xml",
+        "relax-ng",
         "fountain",
         "screenplay",
         "script",
@@ -14,7 +17,7 @@
         "ext-dom": "*",
         "ext-libxml": "*",
         "ext-xmlreader": "*",
-        "sabre/xml": "^4.0",
+        "survos/xml-mapper": "^2.47.29",
         "symfony/yaml": "^7.4 || ^8.0"
     },
     "autoload": {

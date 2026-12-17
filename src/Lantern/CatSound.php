@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Survos\Slugline\Lantern;
 
-use Survos\Slugline\Xml\Mapping\Attr;
-use Survos\Slugline\Xml\Mapping\Element;
-use Survos\Slugline\Xml\Mapping\MixedContent;
+use Survos\XmlMapper\Mapping\Attr;
+use Survos\XmlMapper\Mapping\Element;
+use Survos\XmlMapper\Mapping\MixedContent;
 
 #[Element('sound')]
 final class CatSound

@@ -1,29 +1,24 @@
-# Lantern: our own story format
+# Lantern XML
 
-Name decided 2026-12-11 (Tac: "Yes, Lantern"). Lantern is one strict XML format for films, slideshows and
-linked wiki pages. It is named after the magic lantern show, where slides, a narrator and music told a
-story together.
+Lantern is the editable story format for fiction and documentaries in Scriptado. Bardado exports plays directly into Lantern scripts and cast catalogs. Rutado supplies tour and place data to Scriptado. Existing Fountain originals remain archival inputs.
 
-- Files are `*.lantern.xml`, in the namespace `https://survos.com/ns/lantern/1`. The schema is
-  `lantern-1.rng`, generated from the PHP classes.
-- `vocabulary="slugline/1"` stays. It names the shared vocabulary of keys and values
-  (`resources/vocabulary/slugline-1.json`), which the Fountain linter also reads.
-- The PHP library stays survos/slugline. It reads and writes both Fountain and Lantern.
-- The demo is the repo `~/sites/slugline-xml` (local, no remote): four Lantern files and two catalogs. `build.sh`
-  validates them with `xmllint` and renders them with one XSLT stylesheet into linked pages, with a
-  sidebar, a contents page for each catalog, and "what links here" on every page.
+## Current implementation
 
-Status: proposal, 2026-12-11. It follows `plan-xml-documentaries.md` and widens it. Tac wants strict XML
-for fiction as well: "our fountain already has too many ad-hoc directives."
+- Files use `.lantern.xml` and namespace `https://survos.com/ns/lantern/1`. The supported roots are script, catalog and site.
+- [Lantern](../src/Lantern/Lantern.php) reads and writes typed objects. Its [model classes](../src/Lantern) define the grammar. Generate it with `Lantern::schema()` or `bin/console lantern:schema` in a Symfony app with the bundle installed.
+- The hand-written `resources/schema/slugline-1.rng` belongs to an older prototype with a different namespace. Use the generated grammar for Lantern.
+- `vocabulary="slugline/1"` identifies the shared [direction vocabulary](../resources/vocabulary/slugline-1.json).
+- For a Fountain import, run `bin/console lantern:convert input.fountain output.lantern.xml --report`. Review unsupported annotations and check the result with `lantern:check`.
+- [Tests](../tests/Lantern) cover conversion, schema checks, references and round trips. The [README](../README.md) shows the current API.
 
-The code is in `lib/slugline/src/Lantern` (the classes, which are the schema), `src/Xml` (the Mapper and its
-mapping attributes) and the `lantern:*` commands of slugline-bundle. `Lantern::read()`, `write()`,
-`validate()` and `schema()` are the entry points. Tests: `tests/Lantern/`.
+## Design history, December 2026
+
+The following design discussion records the original prototype. Its samples and proposed features reflect that point in time. Consult the classes and generated grammar for current field names and support.
 
 ## Recommendation
 
 1. **One XML format for every script, documentary and fiction alike.** Elements are short, and we name them
-   ourselves. Fountain becomes an import format only, through `slugline:convert x.fountain --to=xml`.
+   ourselves. Fountain becomes an import format only, through `lantern:convert x.fountain`.
 2. **The schema is a set of PHP classes.** Mapping attributes (`#[Element]`, `#[Attr]`, `#[Ref]` and the
    rest) say how each class appears in XML. One `Mapper` reads them by reflection and does four jobs:
    - streams a file into typed objects through sabre/xml;
@@ -278,21 +273,3 @@ shot on its region of the page, using the media fragment the vocabulary already 
 
 The `KEY` pattern on `img` needs to allow the `#xywh=` fragment. A highlighted-transcription overlay,
 with words lit as they are read, would need `<l>`-level regions; leave that until a film asks for it.
-
-## Steps
-
-1. Done (2026-12-12): the classes are in `src/Lantern` and `src/Xml`, with tests for the round trip,
-   the schema, the planted mistakes and the relations. `FountainToLantern` and `OmcToLantern` convert,
-   and slugline-bundle has `lantern:convert`, `lantern:format [--check]`, `lantern:check`,
-   `lantern:schema` and `lantern:catalog`. Bard writes its plays with `bard:lantern`. All 17 rph
-   scripts and all 43 Bard works convert valid and byte-stable.
-2. Generate the enums from `slugline-1.json`, or check them against it in a test. Replace the
-   hand-written `resources/schema/slugline-1.rng` with the generated one.
-3. Write `LanternToFountain` (the other direction), so the renderer and the timeline can read Lantern
-   before they are moved over.
-4. Convert *Staying Rural* and compare timelines (it should still run 6:32). Then *Fort Des Moines
-   1917*, then the Christmas films.
-5. Build the links index as a disposable build product, and expose a `what_links_here` MCP tool.
-6. Decide the open points:
-   - the music catalog keys (`theme` vs `theme-in`)
-   - clipping text as attributes or child elements.

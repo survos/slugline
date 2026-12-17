@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Survos\Slugline\Lantern;
 
-use Survos\Slugline\Xml\Mapper;
+use Survos\XmlMapper\Mapper;
 
 /**
  * Lantern, the strict-XML story format: a script (film, slideshow, documentary, fiction), the catalog its
@@ -64,7 +64,7 @@ final class Lantern
         $start = [];
         foreach (self::ROOTS as $root) {
             $defs += self::mapper($root)->defines();
-            $start[] = (new \ReflectionClass($root))->getAttributes(\Survos\Slugline\Xml\Mapping\Element::class)[0]->newInstance()->name;
+            $start[] = (new \ReflectionClass($root))->getAttributes(\Survos\XmlMapper\Mapping\Element::class)[0]->newInstance()->name;
         }
 
         return Mapper::grammar(self::NS, $defs, $start);
@@ -105,7 +105,7 @@ final class Lantern
      */
     public static function unresolved(Script $script, array $known): array
     {
-        return self::mapper()->unresolved($script, $known);
+        return self::mapper()->unresolved($script, $known, 'catalog');
     }
 
     private static function rootName(string $xml): string
